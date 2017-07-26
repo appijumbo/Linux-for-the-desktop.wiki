@@ -14,7 +14,7 @@ A fantastic version of Linux, which features a 'software boutique' which is a gr
 If your completely unsure, just pick [Linux Mint Cinnamon](http://blog.linuxmint.com/?p=3289) for now.
 
 ## Do you know what a desktop is?
-Joe Collins has produced a really good explanation of what is a [Linux desktop](https://youtu.be/WzhNDlz8X2s). And if you REALLY want to have a good look at different desktops Linux youtuber 'Quids' has reviewed [every single Linux desktop](https://youtu.be/OpjaV7G-J-k?list=PLzZ0JczEkZfmfHe-jSz7lepwu9q2R_0IR) !
+Joe Collins has produced a really good explanation of what is a [Linux desktop](https://youtu.be/WzhNDlz8X2s). And if you REALLY want to have a good look at different desktops Linux youtuber Quidsup has reviewed [every single Linux desktop](https://youtu.be/OpjaV7G-J-k?list=PLzZ0JczEkZfmfHe-jSz7lepwu9q2R_0IR) !
 
 ## Always try to get experience of Linux 
 Often the advice is to dual boot, but that often can cause problems and you don't want to experiment with your current setup, so I would not dual boot unless your very confident and its ok if things go very wrong!
