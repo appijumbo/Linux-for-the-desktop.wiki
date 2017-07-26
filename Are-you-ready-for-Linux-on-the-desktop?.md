@@ -30,7 +30,7 @@ Ways to learn without changing your main machines hardisk i.e. dual booting incl
 You can mess this up as much ass you like
 
 2. A USB stick installation (a very good option)
-A full install onto say a 32GB USB stick using for example (https://unetbootin.github.io/) will allow for an excellent feel for Linux. You can always unplug your USB stick (when the machine is off) and then you PC should just return to your current OS. You may however have to get your machine to boot of the USB stick when its turning on. This is done by changing the bios. When your machine is turning on it typically asks you to press f2 or similar. Then change the boot order.
+A full install onto say a 32GB USB stick using for example [Unebootin](https://unetbootin.github.io/) or say [Pendrive Linux](https://www.pendrivelinux.com/what-is-persistent-linux/) will allow for an excellent feel for Linux. You can always unplug your USB stick (when the machine is off) and then you PC should just return to your current OS. You may however have to get your machine to boot of the USB stick when its turning on. This is done by changing the bios. When your machine is turning on it typically asks you to press f2 or similar. Then change the boot order.
  
 
 3. A virtual machine (worst option but better than nothing)
