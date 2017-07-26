@@ -1,7 +1,7 @@
 ## Some things to consider
-Personally I own a mac but now run Linux on my desktop 95% of the time (KDE Neon LTS if your interested) However if your switching from Windows to Linux I would take a pause to check how ready to go you are. Have you used open source apps on your mac like LibreOffice, Thunderbird, Gimp etc?.  
+If your switching from Windows to Linux I would take a pause to check how ready to go you are. Have you used open source apps on your mac like LibreOffice, Thunderbird, Gimp etc?.  
 
-If you are a complete newcomer to Linux I would recommend just 2 distros for new users
+If you are a complete newcomer to Linux I would recommend just 2 version or distributions ('distros') for new users
 
 ### [Linux Mint](https://www.linuxmint.com/)
 This comes in 4 desktop flavours and if your a traditional Windows 7 person go for Cinnamon or Mate, if you have a machine with less than 8GB go for Mint XFCE and if you like something more 'Linuxy' try Mint KDE. 
