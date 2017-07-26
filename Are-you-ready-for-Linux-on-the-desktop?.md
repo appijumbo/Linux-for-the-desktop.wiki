@@ -16,8 +16,8 @@ If your completely unsure, just pick [Linux Mint Cinnamon](http://blog.linuxmint
 ## Do you know what a desktop is?
 Joe Collins has produced a really good explanation of what is a [Linux desktop](https://youtu.be/WzhNDlz8X2s). And if you REALLY want to have a good look at different desktops Linux youtuber Quidsup has reviewed [every single Linux desktop](https://youtu.be/OpjaV7G-J-k?list=PLzZ0JczEkZfmfHe-jSz7lepwu9q2R_0IR) !
 
-## Always try to get experience of Linux 
-Often the advice is to dual boot, but that often can cause problems and you don't want to experiment with your current setup, so I would not dual boot unless your very confident and its ok if things go very wrong!
+## Always try to get experience of Linux before switching
+Often the advice is to 'dual boot', but that often can cause problems and you don't want to experiment with your current setup, so I would not dual boot unless your very confident and its ok if things go very wrong!
 
 Ways to learn without changing your main machines hardisk i.e. dual booting include
 
