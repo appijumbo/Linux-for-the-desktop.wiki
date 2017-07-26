@@ -9,7 +9,7 @@ This comes in 4 desktop flavours and if your a traditional Windows 7 person go f
 ### [Ubuntu Mate](https://ubuntu-mate.org/) 
 A great version of Linux, which features a 'software boutique' which is a great place to learn about the quality Linux software.
 
-There is a really good FB page called Linux users group https://www.facebook.com/groups/822286747871993/ who have a number of files you may wish to look at including choosing a Linux distro. https://www.facebook.com/groups/822286747871993/files/ 
+There is a really good FB page the [Linux users group](https://www.facebook.com/groups/822286747871993/) who have a number of [useful articles](https://www.facebook.com/groups/822286747871993/files/)
 
 Joe Collins at [Eeze Linux](https://www.facebook.com/EzeeLinux/) his [youtube guides](https://www.youtube.com/user/BadEditPro) are excellent .  
 
