@@ -4,7 +4,7 @@ If your switching from Windows to Linux I would take a pause to check how ready 
 If you are a complete newcomer to Linux I would recommend just two version or distributions ('distros') for new users
 
 ### [Linux Mint](https://www.linuxmint.com/)
-This comes in 4 desktop flavours and if your a traditional Windows 7 person go for Cinnamon or Mate, if you have a machine with less than 8GB go for Mint XFCE and if you like something more 'Linuxy' try Mint KDE. 
+This comes in four desktop flavours and if your a traditional Windows 7 person go for Cinnamon or Mate, if you have a machine with less than 8GB go for Mint XFCE and if you like something more 'Linuxy' try Mint KDE. 
 
 ### [Ubuntu Mate](https://ubuntu-mate.org/) 
 A fantastic version of Linux, which features a 'software boutique' which is a great place to learn about the quality Linux software.
