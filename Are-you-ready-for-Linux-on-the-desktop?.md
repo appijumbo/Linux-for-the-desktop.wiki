@@ -1,5 +1,4 @@
-# Are you ready for Linux and Linux Mint?
-Some things to consider
+## Some things to consider
 
 
 ## What open source tools have you used already?
