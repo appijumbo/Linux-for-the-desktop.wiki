@@ -39,15 +39,15 @@ An excellent magazine for Linux desktop is [OMGUbuntu](http://www.omgubuntu.co.u
 
 Also [Freedom Penguin](https://freedompenguin.com/) is a good resource for new and experienced users alike.
 
-Linux Podcasts include
-[Late night Linux](https://latenightlinux.com/)
-[Destination Linux](https://destinationlinux.org/)
-[Sunday Morning Linux Review](http://smlr.us/)
-[Going Linux](http://goinglinux.com/)
-[Linux Unplugged](http://www.jupiterbroadcasting.com/show/linuxun/)
-[Linux Voice Podcast](https://www.linuxvoice.com/category/podcasts/)
+## Linux Podcasts include
+* [Late night Linux](https://latenightlinux.com/)
+* [Destination Linux](https://destinationlinux.org/)
+* [Sunday Morning Linux Review](http://smlr.us/)
+* [Going Linux](http://goinglinux.com/)
+* [Linux Unplugged](http://www.jupiterbroadcasting.com/show/linuxun/)
+* [Linux Voice Podcast](https://www.linuxvoice.com/category/podcasts/)
 
-Facebook
+## Facebook Linux
 [Linux users group](https://www.facebook.com/groups/822286747871993/) who have a number of [useful articles](https://www.facebook.com/groups/822286747871993/files/)
 
 Joe Collins at [Eeze Linux](https://www.facebook.com/EzeeLinux/) and his [youtube guides](https://www.youtube.com/user/BadEditPro) are excellent and geared for newbies to Linux.  
