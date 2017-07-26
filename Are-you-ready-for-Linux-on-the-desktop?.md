@@ -7,7 +7,7 @@ If you are a complete newcomer to Linux I would recommend just 2 distros for new
 This comes in 4 desktop flavours and if your a traditional Windows 7 person go for Cinnamon or Mate, if you have a machine with less than 8GB go for Mint XFCE and if you like something more 'Linuxy' try Mint KDE. 
 
 ### [Ubuntu Mate](https://ubuntu-mate.org/) 
-A great version of Linux, which features a 'software boutique' which is a great place to learn about the quality Linux software.
+A fantastic version of Linux, which features a 'software boutique' which is a great place to learn about the quality Linux software.
 
 
 ## Do you know what a desktop is?
