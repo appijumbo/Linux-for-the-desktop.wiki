@@ -53,3 +53,7 @@ Joe Collins at [Eeze Linux](https://www.facebook.com/EzeeLinux/) and his [youtub
 ## Where can I find more info about different Linux distribution or 'distro'?
 Answer [Distrowatch](https://distrowatch.com/)
 This is purely for the geeks. Its like going to a supermarket, it can be a bit overwhelming at first so just stick to a few well know brands for now and don't worry about it.
+
+## Im a geek is Linux Mint for me?
+Short answer, yep it can be. Loger answer; if your more technically inclined here's a good video for you if your new to Linux on the desktop from [BeginLinux Guru](https://www.youtube.com/watch?v=lLjZrUKhh78&list=PL6IQ3nFZzWfpvsGBcSATIntBA740LADxW)
+(note 'distro' is distribution in otherwords the flavour of Linux)
