@@ -10,13 +10,11 @@ This comes in 4 desktop flavours and if your a traditional Windows 7 person go f
 A fantastic version of Linux, which features a 'software boutique' which is a great place to learn about the quality Linux software.
 
 
+## Just want to know which one to pick ?
+If your completely unsure, just pick [Linux Mint Cinnamon](http://blog.linuxmint.com/?p=3289) for now.
+
 ## Do you know what a desktop is?
-
-
-
-## Do you know what a distribution is?
-
-
+Joe Collins has produced a really good explanation of what is a [Linux desktop](https://youtu.be/WzhNDlz8X2s). Andi if you REALLY want to have a good look at different desktops Linux youtuber 'Quids' has reviewed [every single Linux desktop](https://youtu.be/OpjaV7G-J-k?list=PLzZ0JczEkZfmfHe-jSz7lepwu9q2R_0IR) !
 
 ## Always try to get experience of Linux 
 Often the advice is to dual boot, but that often can cause problems and you don't want to experiment with your current setup, so I would not dual boot unless your very confident and its ok if things go very wrong!
@@ -51,3 +49,7 @@ Also [Freedom Penguin](https://freedompenguin.com/) is a good resource for new a
 [Linux users group](https://www.facebook.com/groups/822286747871993/) who have a number of [useful articles](https://www.facebook.com/groups/822286747871993/files/)
 
 Joe Collins at [Eeze Linux](https://www.facebook.com/EzeeLinux/) and his [youtube guides](https://www.youtube.com/user/BadEditPro) are excellent and geared for newbies to Linux.  
+
+## Where can I find more info about different Linux distribution or 'distro'?
+Answer [Distrowatch](https://distrowatch.com/)
+This is purely for the geeks. Its like going to a supermarket, it can be a bit overwhelming at first so just stick to a few well know brands for now and don't worry about it.
