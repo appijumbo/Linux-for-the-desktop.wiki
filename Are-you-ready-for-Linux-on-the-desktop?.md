@@ -33,7 +33,7 @@ Virtual machines is a good stepping point but if your ready to switch its not id
 
 
 ## Learn about the Linux world
-An excellent magazine for Linux desktop is [OMGUbuntu](http://www.omgubuntu.co.uk/) and they do cover other non-Ubuntu Linux.
+An excellent magazine for Linux desktop is [OMGUbuntu](http://www.omgubuntu.co.uk/) and they do cover other non-Ubuntu Linux items too.
 
 Also [Freedom Penguin](https://freedompenguin.com/) is a good resource for new and experienced users alike.
 
