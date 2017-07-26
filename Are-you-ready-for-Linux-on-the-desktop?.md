@@ -9,9 +9,6 @@ This comes in 4 desktop flavours and if your a traditional Windows 7 person go f
 ### [Ubuntu Mate](https://ubuntu-mate.org/) 
 A great version of Linux, which features a 'software boutique' which is a great place to learn about the quality Linux software.
 
-There is a really good FB page the [Linux users group](https://www.facebook.com/groups/822286747871993/) who have a number of [useful articles](https://www.facebook.com/groups/822286747871993/files/)
-
-Joe Collins at [Eeze Linux](https://www.facebook.com/EzeeLinux/) his [youtube guides](https://www.youtube.com/user/BadEditPro) are excellent .  
 
 ## Do you know what a desktop is?
 
@@ -35,3 +32,22 @@ A full install onto say a 32GB USB stick using for example [Unebootin](https://u
 
 3. A virtual machine (worst option but better than nothing)
 Virtual machines is a good stepping point but if your ready to switch its not ideal because some distros are not geared for a VM and assume you are running 'on the metal')
+
+
+## Learn about the Linux world
+An excellent magazine for Linux desktop is [OMGUbuntu](http://www.omgubuntu.co.uk/) and they do cover other non-Ubuntu Linux.
+
+Also [Freedom Penguin](https://freedompenguin.com/) is a good resource for new and experienced users alike.
+
+Linux Podcasts include
+[Late night Linux](https://latenightlinux.com/)
+[Destination Linux](https://destinationlinux.org/)
+[Sunday Morning Linux Review](http://smlr.us/)
+[Going Linux](http://goinglinux.com/)
+[Linux Unplugged](http://www.jupiterbroadcasting.com/show/linuxun/)
+[Linux Voice Podcast](https://www.linuxvoice.com/category/podcasts/)
+
+Facebook
+[Linux users group](https://www.facebook.com/groups/822286747871993/) who have a number of [useful articles](https://www.facebook.com/groups/822286747871993/files/)
+
+Joe Collins at [Eeze Linux](https://www.facebook.com/EzeeLinux/) and his [youtube guides](https://www.youtube.com/user/BadEditPro) are excellent and geared for newbies to Linux.  
