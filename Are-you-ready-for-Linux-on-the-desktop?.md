@@ -33,11 +33,12 @@ Virtual machines is a good stepping point but if your ready to switch its not id
 
 
 ## Learn about the Linux world
+### Linux Magazines
 An excellent magazine for Linux desktop is [OMGUbuntu](http://www.omgubuntu.co.uk/) and they do cover other non-Ubuntu Linux items too.
 
 Also [Freedom Penguin](https://freedompenguin.com/) is a good resource for new and experienced users alike.
 
-## Linux Podcasts include
+### Linux Podcasts
 * [Late night Linux](https://latenightlinux.com/)
 * [Destination Linux](https://destinationlinux.org/)
 * [Sunday Morning Linux Review](http://smlr.us/)
@@ -45,15 +46,15 @@ Also [Freedom Penguin](https://freedompenguin.com/) is a good resource for new a
 * [Linux Unplugged](http://www.jupiterbroadcasting.com/show/linuxun/)
 * [Linux Voice Podcast](https://www.linuxvoice.com/category/podcasts/)
 
-## Facebook Linux
+### Facebook
 [Linux users group](https://www.facebook.com/groups/822286747871993/) who have a number of [useful articles](https://www.facebook.com/groups/822286747871993/files/)
 
 Joe Collins at [Eeze Linux](https://www.facebook.com/EzeeLinux/) and his [youtube guides](https://www.youtube.com/user/BadEditPro) are excellent and geared for newbies to Linux.  
 
-## Where can I find more info about different Linux distribution or 'distro'?
+### Where can I find more info about different Linux distribution or 'distro'?
 Answer [Distrowatch](https://distrowatch.com/)
 This is purely for the geeks. Its like going to a supermarket, it can be a bit overwhelming at first so just stick to a few well know brands for now and don't worry about it.
 
-## Im a geek is Linux Mint for me?
+### Im a geek is Linux Mint for me?
 Short answer, yep it can be. Longer answer; if your more technically inclined here's a good video for you if your new to Linux on the desktop from [BeginLinux Guru](https://www.youtube.com/watch?v=lLjZrUKhh78&list=PL6IQ3nFZzWfpvsGBcSATIntBA740LADxW)
 (note 'distro' is distribution in other-words the flavour of Linux)
