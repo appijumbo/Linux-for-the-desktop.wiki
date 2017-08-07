@@ -1,9 +1,15 @@
-Pre-installation
+[Who is this guide for](https://github.com/appijumbo/linux_mint_installation_recipe/wiki/Who-is-this-guide-for)
 
-Installation
+[Are you ready for Linux on the desktop?](https://github.com/appijumbo/linux_mint_installation_recipe/wiki/Are-you-ready-for-Linux-on-the-desktop%3F)
 
-Post-Installation
+[Before you install](https://github.com/appijumbo/linux_mint_installation_recipe/wiki/Before-you-install)
 
-Testing and learning
+[Installation](https://github.com/appijumbo/linux_mint_installation_recipe/wiki/Installation)
 
-Extras
+[What to do when you've installed Linux](https://github.com/appijumbo/linux_mint_installation_recipe/wiki/What-to-do-when-youv'e-installed-Linux)
+
+[Testing and learning phase](https://github.com/appijumbo/linux_mint_installation_recipe/wiki/Testing-and-learning-phase)
+
+[Extras](https://github.com/appijumbo/linux_mint_installation_recipe/wiki/Extras)
+
+
