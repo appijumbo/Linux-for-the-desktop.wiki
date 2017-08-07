@@ -13,12 +13,13 @@ Eeze Linux : Bash Basics series https://www.youtube.com/playlist?list=PLTXMX1FE5
 
 * Backing up more for more than one machine
 
-EEze Linux 
+Eeze Linux 
 * Working with PPA's  https://youtu.be/t8YgNfgdjAc
 * Use a Script to Make Re-installing Easier https://youtu.be/hBbvuiLoemk
 * Anti-Virus and Firewall Software for Linux https://youtu.be/4Ofj2hBlo3Q
 * Linux File Types and File Permissions https://youtu.be/SdgiYoOi0CY
 * How to Add a Hard Drive to a Linux https://youtu.be/AeR8Rk5LwWU
+* Trouble shooting hardware problems https://youtu.be/tolwNquHk8A
 
 
 
