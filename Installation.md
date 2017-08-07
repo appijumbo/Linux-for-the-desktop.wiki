@@ -1,5 +1,3 @@
-## Installation
-
 * Make screen copies of current system to remember layout and design style of desktop and important software used regularly by user.
 
 * Make a list of main software used. This is especially useful if moving from one Linux desktop to another
