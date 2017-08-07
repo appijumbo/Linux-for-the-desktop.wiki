@@ -1,5 +1,3 @@
-## Pre-installation
-
 Before you start ensure you have
 
   * a 32GB  USB stick for a persistent install
