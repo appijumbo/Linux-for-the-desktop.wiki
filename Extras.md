@@ -60,12 +60,12 @@ YouTube resources
 
 ### Trouble shooting hardware problems 
 
-https://youtu.be/tolwNquHk8A
+[Eeze Linux : Trouble shooting hardware problems](https://youtu.be/tolwNquHk8A)
 
 
-## Giving Back to Linux
+## Why its best to become part of the community
 
-https://youtu.be/xAFQ2zDjyJ0
+[Eze Linux: Giving Back to Linux](https://youtu.be/xAFQ2zDjyJ0)
 
 
 
