@@ -206,6 +206,8 @@ Opensource.com Redhat Magazine
 
 ----------------
 Easy Linux Tips
+Not to be confused with Eeze Linux, this is a text based site with many many hints and tip. 
+here are just a few
 
 [Easy Linux tips for beginners and for advanced users](https://sites.google.com/site/easylinuxtipsproject/Home)
 
