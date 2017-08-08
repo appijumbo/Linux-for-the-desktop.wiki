@@ -204,4 +204,18 @@ Opensource.com Redhat Magazine
 
 > Open source vendors aren't obligated to work in the public domain for the public. It's enough to work with our partners for our collective customers and deliver to them all the wonderful benefits of enterprise open source solutions. We don't make software for free, we make it for freedom.
 
+----------------
+Easy Linux Tips
+[Easy Linux tips for beginners and for advanced users](https://sites.google.com/site/easylinuxtipsproject/Home)
 
+[10 things to do first in Linux Mint 18.2 Cinnamon](https://sites.google.com/site/easylinuxtipsproject/mint-cinnamon-first)
+
+[How to create a strong password that's easy to remember](https://sites.google.com/site/easylinuxtipsproject/password)
+
+[Wireless security: four popular myths and 12 tips](https://sites.google.com/site/easylinuxtipsproject/securitywireless)
+
+[Security in Ubuntu, Linux Mint and Debian: an explanation and some tips](https://sites.google.com/site/easylinuxtipsproject/security)
+
+[Printers and scanners: how to install them in Linux Mint and Ubuntu](https://sites.google.com/site/easylinuxtipsproject/17)
+
+[How to install software in Ubuntu and Linux Mint](https://sites.google.com/site/easylinuxtipsproject/applications)
