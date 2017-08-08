@@ -114,25 +114,71 @@ How to Create a Bootable Linux USB Drive From Windows 10 https://youtu.be/yS4qZG
 
 
 Average Linux User
- Linux Mint Installation Guide for Beginners 
-https://youtu.be/xbQu4QRud6g
+[Linux Mint Installation Guide for Beginners](https://youtu.be/xbQu4QRud6g)
 
-15 Things To Do First in Linux Mint 
-https://youtu.be/RXV6FXVL6xI
+[15 Things To Do First in Linux Mint](https://youtu.be/RXV6FXVL6xI)
 
-Linux Mint 18 Cinnamon Themes and Icons beyond the default  
-https://youtu.be/osA-ZEEz6Zw
+[Linux Mint 18 Cinnamon Themes and Icons beyond the default](https://youtu.be/osA-ZEEz6Zw)
 
-4 Ways to Uninstall Software in Linux Mint 
-https://youtu.be/VvFySmPKabg
+[4 Ways to Uninstall Software in Linux Mint](https://youtu.be/VvFySmPKabg)
 
-Backup and Restore Your Linux System with rsync 
-https://youtu.be/oS5uH0mzMTg
+[Backup and Restore Your Linux System with rsync](https://youtu.be/oS5uH0mzMTg)
 
-Make a bootable USB drive on any Linux distro 
-https://youtu.be/rpGgTTFKwiU
+[Make a bootable USB drive on any Linux distro](https://youtu.be/rpGgTTFKwiU)
 
-How to shrink a partition without losing data? 
-https://youtu.be/ribKSCX85w4
+[How to shrink a partition without losing data?](https://youtu.be/ribKSCX85w4)
+
+
+LearnLinux.tv : [Getting started with Syncthing](https://www.youtube.com/playlist?list=PLT98CRl2KxKFMQmAAUuw44WH7KUyUlTjX) (4 part series approx.  10min per video)
+
+> Syncthing replaces proprietary sync and cloud services with something open, trustworthy and decentralized. Your data is your data alone and you deserve to choose where it is stored, if it is shared with some third party and how it's transmitted over the Internet.
+
+
+LearnLinux.tv : 
+[Ubuntu Beginners Guide](https://www.youtube.com/playlist?list=PLT98CRl2KxKFe944ihcvInwRy1gime5nn) (much of this is suitable for Linux Mint users)
+
+It covers
+
+ * [Getting Started](https://youtu.be/1dQTEw8n9yc?list=PLT98CRl2KxKFe944ihcvInwRy1gime5nn)
+
+ * [Testing the Live Media]()
+
+ * [Installing Ubuntu]()
+
+ * [Unity Desktop Walkthrough]()
+
+ * [Network Manager]()
+
+ * [Managing Software]()
+
+ * [Installing Third Party Applications]()
+
+ * [Managing Users]()
+
+ * [Enjoying Multimedia]()
+
+ * [Gaming on Ubuntu]()
+
+ * [Directory Structure]()
+
+ * [Introduction to the Terminal]()
+
+ * [The nano text editor]()
+
+ * [Using sudo]()
+
+ * [Managing Applications via apt-get]()
+
+ * [Installing snap Packages]()
+
+ * [Linux Permissions Overview]()
+
+ * [Managing services with systemd]()
+
+ * [Networking]()
+
+ * [OpenSSH Overview]()
+
+ * [Other Flavors of Ubuntu]()
 
 
