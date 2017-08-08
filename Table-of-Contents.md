@@ -12,4 +12,6 @@
 
 [Extras](https://github.com/appijumbo/linux_mint_installation_recipe/wiki/Extras)
 
+[References and Quality Links](https://github.com/appijumbo/linux_mint_installation_recipe/wiki/References-and-Quality-Links)
+
 
