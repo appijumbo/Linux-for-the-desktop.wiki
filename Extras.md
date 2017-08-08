@@ -90,6 +90,7 @@ Linux Leech
 ------
 
 Lawrence Systems
+
 Tom Lawrence owner of Lawrence Technology Services / PC Pickup : has a computer business building and setting up all sorts of PC's, is a huge linux fan and podacter. Hes at the pro end; a somewhat quick speaker but worth listening to
 
 [Getting Started with Linux using Ubuntu 16.10 , Installing Packages, & Connecting to Servers](https://youtu.be/_3tx_83jnt0?list=PLjGQNuuUzvmu37SBjmN56kTB6XzKm5akd)
@@ -119,6 +120,7 @@ Ezee Linux
 ------
 
 Quidsup: 
+
 [Uncomplicated Firewall UFW / GUFW Setup Guide](https://youtu.be/zp0tg6popQ0)
 
 [How to Create Random Passwords in Linux Terminal](https://youtu.be/5uDoo6_d5Qs)
@@ -151,7 +153,7 @@ Average Linux User
 LearnLinux.tv 
 
 [Linux Commands for Beginners](https://www.youtube.com/playlist?list=PLT98CRl2KxKHaKA9-4_I38sLzK134p4GJ)
-(novice to intemrediate 32 part course)
+(novice to intermediate 32 part course)
 
 
 [Introduction to Bash Scripting](https://www.youtube.com/playlist?list=PLT98CRl2KxKG2RCPkG6EPOA-g1FmLfcZl)
