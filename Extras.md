@@ -113,6 +113,7 @@ Quidsup:
 
 
 Average Linux User
+
 [Linux Mint Installation Guide for Beginners](https://youtu.be/xbQu4QRud6g)
 
 [15 Things To Do First in Linux Mint](https://youtu.be/RXV6FXVL6xI)
