@@ -182,3 +182,28 @@ It covers
  * [Other Flavors of Ubuntu]()
 
 
+Opensource.com Redhat Magazine
+
+[What is Linux?](https://opensource.com/resources/what-is-linux)
+
+[Open source alternatives](https://opensource.com/alternatives)
+
+[22 open source tools for creatives](https://opensource.com/life/16/7/22-open-source-tools-creatives)
+
+[Top open source creative tools in 2016 ](https://opensource.com/article/16/12/yearbook-top-open-source-creative-tools-2016)
+
+[]()
+
+[20 Linux commands every sysadmin should know](https://opensource.com/article/17/7/20-sysadmin-commands)
+
+[15 ways to empower students with open source tools](https://opensource.com/article/17/7/empower-students-open-source-tools)
+
+[Best of Opensource.com: Art and design](https://opensource.com/article/16/12/best-of-art-design)
+
+[Linux to the rescue: How I introduced my organization to Linux](https://opensource.com/article/17/7/how-introduced-organization-linux?utm_campaign=intrel)
+
+[We don't make software for free, we make it for freedom](https://opensource.com/article/17/8/software-freedom)
+
+> Open source vendors aren't obligated to work in the public domain for the public. It's enough to work with our partners for our collective customers and deliver to them all the wonderful benefits of enterprise open source solutions. We don't make software for free, we make it for freedom.
+
+
