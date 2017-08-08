@@ -205,8 +205,9 @@ Opensource.com Redhat Magazine
 > Open source vendors aren't obligated to work in the public domain for the public. It's enough to work with our partners for our collective customers and deliver to them all the wonderful benefits of enterprise open source solutions. We don't make software for free, we make it for freedom.
 
 ----------------
-Easy Linux Tips
-Not to be confused with Eeze Linux, this is a text based site with many many hints and tip. 
+Easy Linux 
+
+Not to be confused with 'Eeze Linux', this is a text based site with many many hints and tip. 
 here are just a few
 
 [Easy Linux tips for beginners and for advanced users](https://sites.google.com/site/easylinuxtipsproject/Home)
