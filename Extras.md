@@ -192,8 +192,6 @@ Opensource.com Redhat Magazine
 
 [Top open source creative tools in 2016 ](https://opensource.com/article/16/12/yearbook-top-open-source-creative-tools-2016)
 
-[]()
-
 [20 Linux commands every sysadmin should know](https://opensource.com/article/17/7/20-sysadmin-commands)
 
 [15 ways to empower students with open source tools](https://opensource.com/article/17/7/empower-students-open-source-tools)
