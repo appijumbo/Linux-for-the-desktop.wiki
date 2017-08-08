@@ -69,48 +69,47 @@ YouTube resources
 
 --------
 
-tutorialLinux: Linux basic course https://www.youtube.com/playlist?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK
+tutorialLinux: 
+[Linux basic course](https://www.youtube.com/playlist?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
 (pro grade )
 
 
 Steven Gordon 
-Intoduction to Command Lin
-https://www.youtube.com/playlist?list=PLvifRcqOOwF9PznrFzbysm0tTxgOOcGTx
+[Introduction to Command Line](https://www.youtube.com/playlist?list=PLvifRcqOOwF9PznrFzbysm0tTxgOOcGTx)
 (Pro grade)
-Linux Command review
-https://www.youtube.com/playlist?list=PLvifRcqOOwF9anz3YfdeZsaC_YGbyiUkN
+
+[Linux Command review](https://www.youtube.com/playlist?list=PLvifRcqOOwF9anz3YfdeZsaC_YGbyiUkN)
 (pro grade)
 
 LearLinux.tv 
-Linux Commands for Beginners https://www.youtube.com/playlist?list=PLT98CRl2KxKHaKA9-4_I38sLzK134p4GJ
+[Linux Commands for Beginners](https://www.youtube.com/playlist?list=PLT98CRl2KxKHaKA9-4_I38sLzK134p4GJ)
 (novice to intemrediate 32 part course)
 
- Introduction to Bash Scripting  https://www.youtube.com/playlist?list=PLT98CRl2KxKG2RCPkG6EPOA-g1FmLfcZl
+[Introduction to Bash Scripting](https://www.youtube.com/playlist?list=PLT98CRl2KxKG2RCPkG6EPOA-g1FmLfcZl)
 
 
 Lawrence Systems
-(Tom Lawrence owner of Lawrence Technology Services / PC Pickup : has a computer business building and setting up all sorts of PC's, is a huge linux fan and podacter. Hes at the pro end; a somewhat quick speaker but worth listening to)
-Getting Started with Linux using Ubuntu 16.10 , Installing Packages, & Connecting to Servers 
-https://youtu.be/_3tx_83jnt0?list=PLjGQNuuUzvmu37SBjmN56kTB6XzKm5akd
+Tom Lawrence owner of Lawrence Technology Services / PC Pickup : has a computer business building and setting up all sorts of PC's, is a huge linux fan and podacter. Hes at the pro end; a somewhat quick speaker but worth listening to
+
+[Getting Started with Linux using Ubuntu 16.10 , Installing Packages, & Connecting to Servers](https://youtu.be/_3tx_83jnt0?list=PLjGQNuuUzvmu37SBjmN56kTB6XzKm5akd)
 
 
 Ezee Linux
-Learning the Linux File System  https://youtu.be/HIXzJ3Rz9po
+[Learning the Linux File System](https://youtu.be/HIXzJ3Rz9po)
 
- Making Backups with Grsync  https://youtu.be/6nOojLe_CI0
-
+[Making Backups with Grsync](https://youtu.be/6nOojLe_CI0)
 
 
 Quidsup: 
-Uncomplicated Firewall UFW / GUFW Setup Guide  https://youtu.be/zp0tg6popQ0
+[Uncomplicated Firewall UFW / GUFW Setup Guide](https://youtu.be/zp0tg6popQ0)
 
-How to Create Random Passwords in Linux Terminal   https://youtu.be/5uDoo6_d5Qs
+[How to Create Random Passwords in Linux Terminal](https://youtu.be/5uDoo6_d5Qs)
 
-Cracking 12+ Character Passwords   https://youtu.be/1ijKZ9IPWZg
+[Cracking 12+ Character Passwords](https://youtu.be/1ijKZ9IPWZg)
 
-Linux Mint vs Ubuntu  https://youtu.be/wWjX3TltfKg
+[Linux Mint vs Ubuntu](https://youtu.be/wWjX3TltfKg)
 
-How to Create a Bootable Linux USB Drive From Windows 10 https://youtu.be/yS4qZGb0-V4
+[How to Create a Bootable Linux USB Drive From Windows 10](https://youtu.be/yS4qZGb0-V4)
 
 
 Average Linux User
