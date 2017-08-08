@@ -1,1 +1,189 @@
-re ertr 
+
+
+tutorialLinux: 
+[Linux basic course](https://www.youtube.com/playlist?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
+(pro grade )
+
+----
+
+Steven Gordon 
+[Introduction to Command Line](https://www.youtube.com/playlist?list=PLvifRcqOOwF9PznrFzbysm0tTxgOOcGTx)
+(Pro grade)
+
+[Linux Command review](https://www.youtube.com/playlist?list=PLvifRcqOOwF9anz3YfdeZsaC_YGbyiUkN)
+(pro grade)
+
+------
+
+Linux Leech
+
+[Linux Command Line Basics](https://www.youtube.com/playlist?list=PLCAF7D691FFA25555)
+
+------
+
+Lawrence Systems
+
+Tom Lawrence owner of Lawrence Technology Services / PC Pickup : has a computer business building and setting up all sorts of PC's, is a huge linux fan and podacter. Hes at the pro end; a somewhat quick speaker but worth listening to
+
+[Getting Started with Linux using Ubuntu 16.10 , Installing Packages, & Connecting to Servers](https://youtu.be/_3tx_83jnt0?list=PLjGQNuuUzvmu37SBjmN56kTB6XzKm5akd)
+
+-----
+
+Ezee Linux
+
+[Learning the Linux File System](https://youtu.be/HIXzJ3Rz9po)
+
+[Making Backups with Grsync](https://youtu.be/6nOojLe_CI0)
+
+[Giving Back to Linux](https://youtu.be/xAFQ2zDjyJ0)
+
+[How to Add a Hard Drive to a Linux](https://youtu.be/AeR8Rk5LwWU)
+
+[Trouble shooting hardware problems](https://youtu.be/tolwNquHk8A)
+
+[Working with PPA's](https://youtu.be/t8YgNfgdjAc)
+
+[Bash Basics series](https://www.youtube.com/playlist?list=PLTXMX1FE5Hj5ZJDt_WMbioFpdWO5SGy8r)
+
+[Beginner's Guide to the Bash Terminal](https://youtu.be/oxuRxtrO2Ag)
+
+[Use a Script to Make Re-installing Easier](https://youtu.be/hBbvuiLoemk)
+
+------
+
+Quidsup: 
+
+[Uncomplicated Firewall UFW / GUFW Setup Guide](https://youtu.be/zp0tg6popQ0)
+
+[How to Create Random Passwords in Linux Terminal](https://youtu.be/5uDoo6_d5Qs)
+
+[Cracking 12+ Character Passwords](https://youtu.be/1ijKZ9IPWZg)
+
+[Linux Mint vs Ubuntu](https://youtu.be/wWjX3TltfKg)
+
+[How to Create a Bootable Linux USB Drive From Windows 10](https://youtu.be/yS4qZGb0-V4)
+
+------
+Average Linux User
+
+[Linux Mint Installation Guide for Beginners](https://youtu.be/xbQu4QRud6g)
+
+[15 Things To Do First in Linux Mint](https://youtu.be/RXV6FXVL6xI)
+
+[Linux Mint 18 Cinnamon Themes and Icons beyond the default](https://youtu.be/osA-ZEEz6Zw)
+
+[4 Ways to Uninstall Software in Linux Mint](https://youtu.be/VvFySmPKabg)
+
+[Backup and Restore Your Linux System with rsync](https://youtu.be/oS5uH0mzMTg)
+
+[Make a bootable USB drive on any Linux distro](https://youtu.be/rpGgTTFKwiU)
+
+[How to shrink a partition without losing data?](https://youtu.be/ribKSCX85w4)
+
+-----
+
+LearnLinux.tv 
+
+[Linux Commands for Beginners](https://www.youtube.com/playlist?list=PLT98CRl2KxKHaKA9-4_I38sLzK134p4GJ)
+(novice to intermediate 32 part course)
+
+
+[Introduction to Bash Scripting](https://www.youtube.com/playlist?list=PLT98CRl2KxKG2RCPkG6EPOA-g1FmLfcZl)
+
+
+[Getting started with Syncthing](https://www.youtube.com/playlist?list=PLT98CRl2KxKFMQmAAUuw44WH7KUyUlTjX) (4 part series approx.  10min per video)
+
+> Syncthing replaces proprietary sync and cloud services with something open, trustworthy and decentralized. Your data is your data alone and you deserve to choose where it is stored, if it is shared with some third party and how it's transmitted over the Internet.
+
+
+------
+
+[Ubuntu Beginners Guide](https://www.youtube.com/playlist?list=PLT98CRl2KxKFe944ihcvInwRy1gime5nn) (much of this is suitable for Linux Mint users)
+
+It covers
+
+ * [Getting Started](https://youtu.be/1dQTEw8n9yc?list=PLT98CRl2KxKFe944ihcvInwRy1gime5nn)
+
+ * [Testing the Live Media]()
+
+ * [Installing Ubuntu]()
+
+ * [Unity Desktop Walkthrough]()
+
+ * [Network Manager]()
+
+ * [Managing Software]()
+
+ * [Installing Third Party Applications]()
+
+ * [Managing Users]()
+
+ * [Enjoying Multimedia]()
+
+ * [Gaming on Ubuntu]()
+
+ * [Directory Structure]()
+
+ * [Introduction to the Terminal]()
+
+ * [The nano text editor]()
+
+ * [Using sudo]()
+
+ * [Managing Applications via apt-get]()
+
+ * [Installing snap Packages]()
+
+ * [Linux Permissions Overview]()
+
+ * [Managing services with systemd]()
+
+ * [Networking]()
+
+ * [OpenSSH Overview]()
+
+ * [Other Flavors of Ubuntu]()
+
+---------
+
+Opensource.com Redhat Magazine
+
+[What is Linux?](https://opensource.com/resources/what-is-linux)
+
+[Open source alternatives](https://opensource.com/alternatives)
+
+[22 open source tools for creatives](https://opensource.com/life/16/7/22-open-source-tools-creatives)
+
+[Top open source creative tools in 2016 ](https://opensource.com/article/16/12/yearbook-top-open-source-creative-tools-2016)
+
+[20 Linux commands every sysadmin should know](https://opensource.com/article/17/7/20-sysadmin-commands)
+
+[15 ways to empower students with open source tools](https://opensource.com/article/17/7/empower-students-open-source-tools)
+
+[Best of Opensource.com: Art and design](https://opensource.com/article/16/12/best-of-art-design)
+
+[Linux to the rescue: How I introduced my organization to Linux](https://opensource.com/article/17/7/how-introduced-organization-linux?utm_campaign=intrel)
+
+[We don't make software for free, we make it for freedom](https://opensource.com/article/17/8/software-freedom)
+
+> Open source vendors aren't obligated to work in the public domain for the public. It's enough to work with our partners for our collective customers and deliver to them all the wonderful benefits of enterprise open source solutions. We don't make software for free, we make it for freedom.
+
+----------------
+Easy Linux 
+
+Not to be confused with 'Eeze Linux', this is a text based site with many many hints and tip. 
+here are just a few
+
+[Easy Linux tips for beginners and for advanced users](https://sites.google.com/site/easylinuxtipsproject/Home)
+
+[10 things to do first in Linux Mint 18.2 Cinnamon](https://sites.google.com/site/easylinuxtipsproject/mint-cinnamon-first)
+
+[How to create a strong password that's easy to remember](https://sites.google.com/site/easylinuxtipsproject/password)
+
+[Wireless security: four popular myths and 12 tips](https://sites.google.com/site/easylinuxtipsproject/securitywireless)
+
+[Security in Ubuntu, Linux Mint and Debian: an explanation and some tips](https://sites.google.com/site/easylinuxtipsproject/security)
+
+[Printers and scanners: how to install them in Linux Mint and Ubuntu](https://sites.google.com/site/easylinuxtipsproject/17)
+
+[How to install software in Ubuntu and Linux Mint](https://sites.google.com/site/easylinuxtipsproject/applications)
