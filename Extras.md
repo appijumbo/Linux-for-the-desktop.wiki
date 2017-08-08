@@ -55,17 +55,16 @@ YouTube resources
 
 ### Adding a Hard Drive 
 
-[Eeze Linux: How to Add a Hard Drive to a Linux](https://youtu.be/AeR8Rk5LwWU)
+[How to Add a Hard Drive to a Linux](https://youtu.be/AeR8Rk5LwWU)
 
 
 ### Trouble shooting hardware problems 
 
-[Eeze Linux : Trouble shooting hardware problems](https://youtu.be/tolwNquHk8A)
+[Trouble shooting hardware problems](https://youtu.be/tolwNquHk8A)
 
 
 ## Why its best to become part of the community
-
-[Eze Linux: Giving Back to Linux](https://youtu.be/xAFQ2zDjyJ0)
+[Giving Back to Linux](https://youtu.be/xAFQ2zDjyJ0)
 
 --------
 
@@ -73,6 +72,7 @@ tutorialLinux:
 [Linux basic course](https://www.youtube.com/playlist?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
 (pro grade )
 
+----
 
 Steven Gordon 
 [Introduction to Command Line](https://www.youtube.com/playlist?list=PLvifRcqOOwF9PznrFzbysm0tTxgOOcGTx)
@@ -81,24 +81,41 @@ Steven Gordon
 [Linux Command review](https://www.youtube.com/playlist?list=PLvifRcqOOwF9anz3YfdeZsaC_YGbyiUkN)
 (pro grade)
 
-LearLinux.tv 
-[Linux Commands for Beginners](https://www.youtube.com/playlist?list=PLT98CRl2KxKHaKA9-4_I38sLzK134p4GJ)
-(novice to intemrediate 32 part course)
+------
 
-[Introduction to Bash Scripting](https://www.youtube.com/playlist?list=PLT98CRl2KxKG2RCPkG6EPOA-g1FmLfcZl)
+Linux Leech
 
+[Linux Command Line Basics](https://www.youtube.com/playlist?list=PLCAF7D691FFA25555)
+
+------
 
 Lawrence Systems
 Tom Lawrence owner of Lawrence Technology Services / PC Pickup : has a computer business building and setting up all sorts of PC's, is a huge linux fan and podacter. Hes at the pro end; a somewhat quick speaker but worth listening to
 
 [Getting Started with Linux using Ubuntu 16.10 , Installing Packages, & Connecting to Servers](https://youtu.be/_3tx_83jnt0?list=PLjGQNuuUzvmu37SBjmN56kTB6XzKm5akd)
 
+-----
 
 Ezee Linux
 [Learning the Linux File System](https://youtu.be/HIXzJ3Rz9po)
 
 [Making Backups with Grsync](https://youtu.be/6nOojLe_CI0)
 
+[Giving Back to Linux](https://youtu.be/xAFQ2zDjyJ0)
+
+[How to Add a Hard Drive to a Linux](https://youtu.be/AeR8Rk5LwWU)
+
+[Trouble shooting hardware problems](https://youtu.be/tolwNquHk8A
+
+[Working with PPA's](https://youtu.be/t8YgNfgdjAc)
+
+[Bash Basics series](https://www.youtube.com/playlist?list=PLTXMX1FE5Hj5ZJDt_WMbioFpdWO5SGy8r)
+
+[Beginner's Guide to the Bash Terminal](https://youtu.be/oxuRxtrO2Ag)
+
+[Use a Script to Make Re-installing Easier](https://youtu.be/hBbvuiLoemk)
+
+------
 
 Quidsup: 
 [Uncomplicated Firewall UFW / GUFW Setup Guide](https://youtu.be/zp0tg6popQ0)
@@ -111,7 +128,7 @@ Quidsup:
 
 [How to Create a Bootable Linux USB Drive From Windows 10](https://youtu.be/yS4qZGb0-V4)
 
-
+------
 Average Linux User
 
 [Linux Mint Installation Guide for Beginners](https://youtu.be/xbQu4QRud6g)
@@ -128,13 +145,24 @@ Average Linux User
 
 [How to shrink a partition without losing data?](https://youtu.be/ribKSCX85w4)
 
+-----
 
-LearnLinux.tv : [Getting started with Syncthing](https://www.youtube.com/playlist?list=PLT98CRl2KxKFMQmAAUuw44WH7KUyUlTjX) (4 part series approx.  10min per video)
+LearnLinux.tv 
+
+[Linux Commands for Beginners](https://www.youtube.com/playlist?list=PLT98CRl2KxKHaKA9-4_I38sLzK134p4GJ)
+(novice to intemrediate 32 part course)
+
+
+[Introduction to Bash Scripting](https://www.youtube.com/playlist?list=PLT98CRl2KxKG2RCPkG6EPOA-g1FmLfcZl)
+
+
+[Getting started with Syncthing](https://www.youtube.com/playlist?list=PLT98CRl2KxKFMQmAAUuw44WH7KUyUlTjX) (4 part series approx.  10min per video)
 
 > Syncthing replaces proprietary sync and cloud services with something open, trustworthy and decentralized. Your data is your data alone and you deserve to choose where it is stored, if it is shared with some third party and how it's transmitted over the Internet.
 
 
-LearnLinux.tv : 
+------
+
 [Ubuntu Beginners Guide](https://www.youtube.com/playlist?list=PLT98CRl2KxKFe944ihcvInwRy1gime5nn) (much of this is suitable for Linux Mint users)
 
 It covers
@@ -181,6 +209,7 @@ It covers
 
  * [Other Flavors of Ubuntu]()
 
+---------
 
 Opensource.com Redhat Magazine
 
