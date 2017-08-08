@@ -105,7 +105,7 @@ Ezee Linux
 
 [How to Add a Hard Drive to a Linux](https://youtu.be/AeR8Rk5LwWU)
 
-[Trouble shooting hardware problems](https://youtu.be/tolwNquHk8A
+[Trouble shooting hardware problems](https://youtu.be/tolwNquHk8A)
 
 [Working with PPA's](https://youtu.be/t8YgNfgdjAc)
 
