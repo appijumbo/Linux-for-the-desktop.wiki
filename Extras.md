@@ -206,6 +206,7 @@ Opensource.com Redhat Magazine
 
 ----------------
 Easy Linux Tips
+
 [Easy Linux tips for beginners and for advanced users](https://sites.google.com/site/easylinuxtipsproject/Home)
 
 [10 things to do first in Linux Mint 18.2 Cinnamon](https://sites.google.com/site/easylinuxtipsproject/mint-cinnamon-first)
