@@ -1,0 +1,1 @@
+[Table of Contents](https://github.com/appijumbo/linux_mint_installation_recipe/wiki/Table-of-Contents)
