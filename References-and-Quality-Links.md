@@ -206,19 +206,19 @@ Taken from [Linux Kernel Archives](https://www.kernel.org/linux.html)
 
 [The Linux Foundation](https://www.linuxfoundation.org/)
 
->     Of the top one million domains, Linux is the operating system for over 95% of them  
+> Of the top one million domains, Linux is the operating system for over 95% of them.
 
->     Over 80% of smartphones run Android, which is based on the Linux kernel 
+> Over 80% of smartphones run Android, which is based on the Linux kernel.
 
->     Of the top 500 fastest supercomputers in the world, more than 98% of them run on Linux
+> Of the top 500 fastest supercomputers in the world, more than 98% of them run on Linux.
 
->     Most of the global markets are running on Linux, including NYSE, NASDAQ, London Exchange, Tokyo Stock Exchange, and more
+> Most of the global markets are running on Linux, including NYSE, NASDAQ, London Exchange, Tokyo Stock Exchange, and more.
 
->     The majority of consumer electronic devices use Linux for its small footprint
+> The majority of consumer electronic devices use Linux for its small footprint.
 
->     More than 75% of cloud-enabled enterprises report using Linux as their primary cloud platform
+> More than 75% of cloud-enabled enterprises report using Linux as their primary cloud platform.
 
->     Linux is the go-to infrastructure supporting the world’s e-commerce leaders, including Amazon, Ebay, Paypal, Walmart, and others
+> Linux is the go-to infrastructure supporting the world’s e-commerce leaders, including Amazon, Ebay, Paypal, Walmart, and others.
 
-> The operating system has seen massive acceptance in almost every sector, including financial, government, education, and even film production. Linux is also the operating system of choice to support cutting-edge technologies such as  the Internet of Things, cloud computing, and big data. It is helping to transform industries and disrupt the status quo. 
+> The operating system has seen massive acceptance in almost every sector, including financial, government, education, and even film production. Linux is also the operating system of choice to support cutting-edge technologies such as  the Internet of Things, cloud computing, and big data. It is helping to transform industries and disrupt the status quo.
 
