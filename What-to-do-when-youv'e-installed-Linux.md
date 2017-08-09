@@ -50,3 +50,6 @@
 
 * Install older systems folders
 
+----
+
+[OMGUbuntu: 10 things to do after installing ubuntu](http://www.omgubuntu.co.uk/2016/04/10-things-to-do-after-installing-ubuntu-16-04-lts)
