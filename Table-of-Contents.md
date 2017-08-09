@@ -10,6 +10,8 @@
 
 [Testing and learning phase](https://github.com/appijumbo/linux_mint_installation_recipe/wiki/Testing-and-learning-phase)
 
+[Fixing Problems](https://github.com/appijumbo/linux_mint_installation_recipe/wiki/Fixing-Issues)
+
 [Extras](https://github.com/appijumbo/linux_mint_installation_recipe/wiki/Extras)
 
 [References and Quality Links](https://github.com/appijumbo/linux_mint_installation_recipe/wiki/References-and-Quality-Links)
