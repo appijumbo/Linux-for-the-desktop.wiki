@@ -4,6 +4,8 @@
 
 [Linux Mint Hardware Compatibility search](https://community.linuxmint.com/hardware/search)
 
+[7 ways to ensure Linux Compatability](http://goinglinux.com/articles/7WaysToEnsureLinuxCompatibleHardware_en.htm)
+
 [Hardware compatibility with Linux](https://youtu.be/xbQu4QRud6g?t=1m21)
 
 
