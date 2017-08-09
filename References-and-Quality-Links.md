@@ -206,11 +206,11 @@ Taken from [Linux Kernel Archives](https://www.kernel.org/linux.html)
 
 [The Linux Foundation](https://www.linuxfoundation.org/)
 
-> Of the top one million domains, Linux is the operating system for over 95% of them.
+* Of the top one million domains, Linux is the operating system for over 95% of them.
 
-> Over 80% of smartphones run Android, which is based on the Linux kernel.
+* Over 80% of smartphones run Android, which is based on the Linux kernel.
 
-> Of the top 500 fastest supercomputers in the world, more than 98% of them run on Linux.
+* Of the top 500 fastest supercomputers in the world, more than 98% of them run on Linux.
 
-> The majority of consumer electronic devices use Linux for its small footprint
+* The majority of consumer electronic devices use Linux for its small footprint
 
