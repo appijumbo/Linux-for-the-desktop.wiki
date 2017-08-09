@@ -1,4 +1,31 @@
-Before you start ensure you have
+# Before you start ensure you have: 
+
+### Checked you machine for Linux compatibility issues
+
+[Linux Mint Hardware Compatibility search](https://community.linuxmint.com/hardware/search)
+
+[Hardware compatibility with Linux](https://youtu.be/xbQu4QRud6g?t=1m21)
+
+
+### 64 or 32bit version of Linux?
+
+[Whether 64-bit or 32-bit](https://youtu.be/xbQu4QRud6g?t=2m54s)
+
+
+### Make a bootable USB
+
+[Make a bootable USB](https://youtu.be/xbQu4QRud6g?t=4m34s) 
+ 
+
+### Check your machines hard disk settings so it can see your USB stick
+
+[BIOS settings - Secure boot, UEFI](https://youtu.be/xbQu4QRud6g?t=10m22s)
+
+
+### Back up everything !
+
+[Back up your data](https://youtu.be/xbQu4QRud6g?t=11m29s)
+
 
   * a 32GB  USB stick for a persistent install
 
