@@ -53,7 +53,7 @@ Ezee Linux
 
 ------
 
-Quidsup: 
+Quidsup
 
 [Uncomplicated Firewall UFW / GUFW Setup Guide](https://youtu.be/zp0tg6popQ0)
 
@@ -66,6 +66,7 @@ Quidsup:
 [How to Create a Bootable Linux USB Drive From Windows 10](https://youtu.be/yS4qZGb0-V4)
 
 ------
+
 Average Linux User
 
 [Linux Mint Installation Guide for Beginners](https://youtu.be/xbQu4QRud6g)
@@ -96,7 +97,6 @@ LearnLinux.tv
 [Getting started with Syncthing](https://www.youtube.com/playlist?list=PLT98CRl2KxKFMQmAAUuw44WH7KUyUlTjX) (4 part series approx.  10min per video)
 
 > Syncthing replaces proprietary sync and cloud services with something open, trustworthy and decentralized. Your data is your data alone and you deserve to choose where it is stored, if it is shared with some third party and how it's transmitted over the Internet.
-
 
 ------
 
