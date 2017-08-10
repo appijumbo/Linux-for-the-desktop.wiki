@@ -1,12 +1,14 @@
 
 
-tutorialLinux: 
+tutorialLinux
+
 [Linux basic course](https://www.youtube.com/playlist?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
 (pro grade )
 
 ----
 
-Steven Gordon 
+Steven Gordon
+
 [Introduction to Command Line](https://www.youtube.com/playlist?list=PLvifRcqOOwF9PznrFzbysm0tTxgOOcGTx)
 (Pro grade)
 
