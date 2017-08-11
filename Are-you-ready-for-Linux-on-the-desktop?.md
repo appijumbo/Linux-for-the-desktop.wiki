@@ -42,7 +42,8 @@ One of the key differences between Windows/Mac and Linux is that in the Linux wo
 
 In Linux Mint for example there are four desktops to choose from Cinnamon, Mate, XFCE and KDE. Where as say [Fedora](https://getfedora.org/en/workstation/) focuses on just the Gnome 3 desktop.
 
-Indeed Joe Collins has produced a really good explanation of what is a [Linux desktop](https://youtu.be/WzhNDlz8X2s). And if you REALLY want to have a good look at different desktops Linux youtuber Quidsup has reviewed [every single Linux desktop !](https://youtu.be/OpjaV7G-J-k?list=PLzZ0JczEkZfmfHe-jSz7lepwu9q2R_0IR)
+
+
 ----
 
 ## Choosing a Linux distribution for a beginner
