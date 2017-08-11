@@ -1,4 +1,4 @@
-## Some things to consider
+## What open source software do you now use?
 If your looking into switching from Windows or Mac to Linux I would take a pause to check how ready to go you are. On your current Windows or Mac do you regularly use open source apps such as:-
 
 * [LibreOffice](https://www.libreoffice.org/) A professional office suite, used by governments and businesses around the world
@@ -24,7 +24,11 @@ If your looking into switching from Windows or Mac to Linux I would take a pause
 * [Handbrake](https://handbrake.fr/) Video compression and conversion
 
 
-If you are a complete newcomer to Linux I recommend not delving deep into Linux until you have tried out some of these tools such as [LibreOffice](https://www.libreoffice.org/) or [Thunderbird](https://www.mozilla.org/en-US/thunderbird/) because changing from Windows to Linux means there will be some programs you may be use to using that simply don't exist for Linux. The good news is however that there are programs in Linux that don't exist in Windows such as [Darktable](http://www.darktable.org/about/features/) or [Flowblade](http://jliljebl.github.io/flowblade/) and some that often work better in Linux eg [Kdenlive](https://kdenlive.org/), [Krita](https://krita.org/en/).
+If you are a complete newcomer to Linux I suggest you 
+
+> don't delving deep into Linux until you have tried out some of these tools such as [LibreOffice](https://www.libreoffice.org/) or [Thunderbird](https://www.mozilla.org/en-US/thunderbird/) 
+
+because changing from Windows to Linux means _there will be some programs you may be use to using that simply don't exist for Linux_ and vice versa. Some programs don't exist in Windows such as [Darktable](http://www.darktable.org/about/features/) or [Flowblade](http://jliljebl.github.io/flowblade/) and some that do often work better in Linux eg [Kdenlive](https://kdenlive.org/), [Krita](https://krita.org/en/).
 
 
 ## Choosing a Linux distribution for a beginner
