@@ -34,6 +34,7 @@ If you are a complete newcomer to Linux I suggest you **don't delve deep into Li
 
 Because changing from Windows to Linux means **there will be some programs you may be use to using that simply don't exist for Linux.** But there are **many apps that don't exist in Windows** such as [Darktable](http://www.darktable.org/about/features/) or [Flowblade](http://jliljebl.github.io/flowblade/) and some that do often work better in Linux eg [Kdenlive](https://kdenlive.org/), [Krita](https://krita.org/en/).
 
+----
 
 ## Choosing a Linux distribution for a beginner
 
@@ -53,6 +54,9 @@ A fantastic version of Linux, which features a 'software boutique' which is a gr
 
 **If your completely unsure, just pick [Linux Mint Cinnamon](http://blog.linuxmint.com/?p=3289) for now.**
 
+
+----
+
 ## Do you know what a desktop is?
 Joe Collins has produced a really good explanation of what is a [Linux desktop](https://youtu.be/WzhNDlz8X2s). And if you REALLY want to have a good look at different desktops Linux youtuber Quidsup has reviewed [every single Linux desktop](https://youtu.be/OpjaV7G-J-k?list=PLzZ0JczEkZfmfHe-jSz7lepwu9q2R_0IR) !
 
@@ -71,6 +75,7 @@ A full install onto say a 32GB USB stick using for example [Unebootin](https://u
 3. A virtual machine (worst option but better than nothing)
 Virtual machines is a good stepping point but if your ready to switch its not ideal because some distros are not geared for a VM and assume you are running 'on the metal')
 
+----
 
 ## Learn about the Linux world
 ### Linux Magazines
@@ -95,6 +100,8 @@ Joe Collins at [Eeze Linux](https://www.facebook.com/EzeeLinux/) and his [youtub
 Answer [Distrowatch](https://distrowatch.com/)
 This is purely for the geeks. Its like going to a supermarket, it can be a bit overwhelming at first so just stick to a few well know brands for now and don't worry about it.
 
+
+-----
 
 ## Kali Linux for the newbie
 
