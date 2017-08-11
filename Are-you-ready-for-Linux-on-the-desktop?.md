@@ -25,7 +25,7 @@ If your looking into switching from Windows or Mac to Linux I would take a pause
 
 
 If you are a complete newcomer to Linux I suggest you 
-**don't delve deep into Linux until you have tried out some of these tools such as** [LibreOffice] (https://www.libreoffice.org/) ** or**[Thunderbird](https://www.mozilla.org/en-US/thunderbird/)
+**don't delve deep into Linux until you have tried out some of these tools such as [LibreOffice] (https://www.libreoffice.org/) ** or**[Thunderbird](https://www.mozilla.org/en-US/thunderbird/)
 
 Because changing from Windows to Linux means _there will be some programs you may be use to using that simply don't exist for Linux_ and vice versa. Some programs don't exist in Windows such as [Darktable](http://www.darktable.org/about/features/) or [Flowblade](http://jliljebl.github.io/flowblade/) and some that do often work better in Linux eg [Kdenlive](https://kdenlive.org/), [Krita](https://krita.org/en/).
 
