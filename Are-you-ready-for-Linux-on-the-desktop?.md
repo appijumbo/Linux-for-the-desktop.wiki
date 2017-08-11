@@ -36,6 +36,15 @@ Because changing from Windows to Linux means **there will be some programs you m
 
 ----
 
+## Do you know what a desktop is?
+
+One of the key differences between Windows/Mac and Linux is that in the Linux world there are many desktops to choose from. In the Windows world you have a choice of precisely 1 ! In fact its hard for people to understand what a desktop is because they have never had the choice. The desktop is bascly the thing you see on the screen, the graphical user interface. The underlying operating system isn't the pretty colors, or the spinning windows and icons, thats the desktop.
+
+In Linux Mint for example there are four desktops to choose from Cinnamon, Mate, XFCE and KDE. Where as say Fedora focuses on just the Gnome 3 desktop.
+
+Indeed Joe Collins has produced a really good explanation of what is a [Linux desktop](https://youtu.be/WzhNDlz8X2s). And if you REALLY want to have a good look at different desktops Linux youtuber Quidsup has reviewed [every single Linux desktop](https://youtu.be/OpjaV7G-J-k?list=PLzZ0JczEkZfmfHe-jSz7lepwu9q2R_0IR) !
+----
+
 ## Choosing a Linux distribution for a beginner
 
 Going to Linux is like stepping into a large supermarket for the first time and being confronted with a vast array of choice. It can be overwhelming. The good news as its open source, so you can always change your mind. Indeed 'distro hopping' is a popular pastime with some Linux users. However for complete newbies for at least a few weeks its probably best to settle on just one version.
@@ -54,11 +63,7 @@ A fantastic version of Linux, which features a 'software boutique' which is a gr
 
 **If your completely unsure, just pick [Linux Mint Cinnamon](http://blog.linuxmint.com/?p=3289) for now.**
 
-
-----
-
-## Do you know what a desktop is?
-Joe Collins has produced a really good explanation of what is a [Linux desktop](https://youtu.be/WzhNDlz8X2s). And if you REALLY want to have a good look at different desktops Linux youtuber Quidsup has reviewed [every single Linux desktop](https://youtu.be/OpjaV7G-J-k?list=PLzZ0JczEkZfmfHe-jSz7lepwu9q2R_0IR) !
+-----
 
 ## Always try to get experience of Linux before switching
 Often the advice is to 'dual boot', but that often can cause problems and you don't want to experiment with your current setup, so I would not dual boot unless your very confident and its ok if things go very wrong!
