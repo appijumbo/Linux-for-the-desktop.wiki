@@ -44,6 +44,14 @@ A fantastic version of Linux, which features a 'software boutique' which is a gr
 ## Just want to know which one to pick ?
 If your completely unsure, just pick [Linux Mint Cinnamon](http://blog.linuxmint.com/?p=3289) for now.
 
+
+### Kali Linux :this is for the technical geeks
+
+Do you believe Kali Linux is what you should start with because it's what all the cool kids are using...not Linux Mint? then think again...
+
+If your more technically inclined you may be aware about a Linux distribution called Kali Linux. IT is not advisable to begin learning about Linux from this distro. There are many reasons, but for one it is _Kali Linux to the novice is probably less secure than say Linux Mint or Ubuntu Mate because it gives access to root_. In short don't confuse the security of an operating system with its ability to test out security.  You-tuber 'Begin Linux' has made two excellent videos discussing [Is Kali Linux for Linux Beginners?](https://youtu.be/D-9hIjxBVpI) and and [Which Linux Distro for Beginners?](https://youtu.be/lLjZrUKhh78) aimed at the the geeks of the world.
+
+
 ## Do you know what a desktop is?
 Joe Collins has produced a really good explanation of what is a [Linux desktop](https://youtu.be/WzhNDlz8X2s). And if you REALLY want to have a good look at different desktops Linux youtuber Quidsup has reviewed [every single Linux desktop](https://youtu.be/OpjaV7G-J-k?list=PLzZ0JczEkZfmfHe-jSz7lepwu9q2R_0IR) !
 
@@ -86,6 +94,3 @@ Joe Collins at [Eeze Linux](https://www.facebook.com/EzeeLinux/) and his [youtub
 Answer [Distrowatch](https://distrowatch.com/)
 This is purely for the geeks. Its like going to a supermarket, it can be a bit overwhelming at first so just stick to a few well know brands for now and don't worry about it.
 
-### Im a geek is Linux Mint for me?
-Short answer, yep it can be. Longer answer; if your more technically inclined here's a good video for you if your new to Linux on the desktop from [BeginLinux Guru](https://www.youtube.com/watch?v=lLjZrUKhh78&list=PL6IQ3nFZzWfpvsGBcSATIntBA740LADxW)
-(note 'distro' is distribution in other-words the flavour of Linux)
