@@ -24,9 +24,8 @@ If your looking into switching from Windows or Mac to Linux I would take a pause
 * [Handbrake](https://handbrake.fr/) Video compression and conversion
 
 
-If you are a complete newcomer to Linux I suggest you 
-**don't delve deep into Linux until you have tried out some of these tools such as** 
-[LibreOffice] (https://www.libreoffice.org/) 
+If you are a complete newcomer to Linux I suggest you **don't delve deep into Linux until you have tried out some of this software such as** 
+[LibreOffice](https://www.libreoffice.org/) 
 ** or **
 [Thunderbird](https://www.mozilla.org/en-US/thunderbird/)
 
