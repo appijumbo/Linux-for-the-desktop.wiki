@@ -38,9 +38,9 @@ Because changing from Windows to Linux means **there will be some programs you m
 
 ## Do you know what a desktop is?
 
-One of the key differences between Windows/Mac and Linux is that in the Linux world there are many desktops to choose from. In the Windows world you have a choice of precisely 1 ! In fact its hard for people to understand what a desktop is because they have never had the choice. The desktop is bascly the thing you see on the screen, the graphical user interface. The underlying operating system isn't the pretty colors, or the spinning windows and icons, thats the desktop.
+One of the key differences between Windows/Mac and Linux is that in the Linux world there are many desktops to choose from. In the Windows world you have a choice of precisely 1 ! In fact its hard for people to understand what a desktop is because they have never had the choice. The desktop is basicly the thing you see on the screen, the graphical user interface. The underlying operating system isn't the pretty colors, or the spinning windows and icons, that's the desktop.
 
-In Linux Mint for example there are four desktops to choose from Cinnamon, Mate, XFCE and KDE. Where as say Fedora focuses on just the Gnome 3 desktop.
+In Linux Mint for example there are four desktops to choose from Cinnamon, Mate, XFCE and KDE. Where as say [Fedora](https://getfedora.org/en/workstation/) focuses on just the Gnome 3 desktop.
 
 Indeed Joe Collins has produced a really good explanation of what is a [Linux desktop](https://youtu.be/WzhNDlz8X2s). And if you REALLY want to have a good look at different desktops Linux youtuber Quidsup has reviewed [every single Linux desktop](https://youtu.be/OpjaV7G-J-k?list=PLzZ0JczEkZfmfHe-jSz7lepwu9q2R_0IR) !
 ----
