@@ -11,9 +11,9 @@ If your looking into switching from Windows or Mac to Linux I would take a pause
 
 * [Audacity]() For multi-track recording and editing audio
 
-* [Inkscape](https://inkscape.org/en/) Vector graphics editor
+* [Inkscape](https://inkscape.org/en/) Vector graphics editor, for engineers and logo creators alike
 
-* [Gimp](https://www.gimp.org/)  Image editor
+* [Gimp](https://www.gimp.org/)  A powerful image editor, with many plug-ins an filters available
 
 * [Krita](https://krita.org/en/)  Painting program, very popular with professional artists
 
