@@ -1,7 +1,28 @@
 ## Some things to consider
-If your switching from Windows or Mac to Linux I would take a pause to check how ready to go you are. Have you used open source apps like LibreOffice, Thunderbird, Gimp etc?.  
+If your looking into switching from Windows or Mac to Linux I would take a pause to check how ready to go you are. On your current Windows or Mac do you regularly use open source apps such as:-
 
-If you are a complete newcomer to Linux I would recommend just two version or distributions ('distros') for new users
+* [LibreOffice](https://www.libreoffice.org/) office suite
+
+* [Thunderbird](https://www.mozilla.org/en-US/thunderbird/) email application 
+
+* [Audacity]() for multi-track recording and editing audio
+
+* [Inkscape](https://inkscape.org/en/) a professional vector graphics editor
+
+* [Gimp](https://www.gimp.org/)  image editor 
+
+* [Krita](https://krita.org/en/)  painting program
+
+* [Kdenlive](https://kdenlive.org/) Video edito
+
+* [Handbrake](https://handbrake.fr/) Convert video from nearly any format
+
+
+If you are a complete newcomer to Linux I would recommend not delving deep into Linux until you have tried out some of these tools because changing from Windows to Linux means there will be some programs you may be use to using that simply don't exist for Linux. The good news is however that there are programs in Linux that don't exist in Windows and some that often work better in Linux eg Kdenlive or Krita.
+
+
+
+just two version or distributions ('distros') for new users
 
 ### [Linux Mint](https://www.linuxmint.com/)
 This comes in four desktop flavours and if your a traditional Windows 7 person go for Cinnamon or Mate, if you have a machine with less than 8GB go for Mint XFCE and if you like something more 'Linuxy' try Mint KDE. 
