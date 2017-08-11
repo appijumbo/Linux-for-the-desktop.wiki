@@ -45,11 +45,13 @@ A fantastic version of Linux, which features a 'software boutique' which is a gr
 If your completely unsure, just pick [Linux Mint Cinnamon](http://blog.linuxmint.com/?p=3289) for now.
 
 
-### Kali Linux :this is for the technical geeks
+## Kali Linux for the newbie
+
+**Warning - this is for the technical geeks only**
 
 Do you believe Kali Linux is what you should start with because it's what all the cool kids are using...not Linux Mint? then think again...
 
-If your more technically inclined you may be aware about a Linux distribution called Kali Linux. IT is not advisable to begin learning about Linux from this distro. There are many reasons, but for one it is _Kali Linux to the novice is probably less secure than say Linux Mint or Ubuntu Mate because it gives access to root_. In short don't confuse the security of an operating system with its ability to test out security.  You-tuber 'Begin Linux' has made two excellent videos discussing [Is Kali Linux for Linux Beginners?](https://youtu.be/D-9hIjxBVpI) and and [Which Linux Distro for Beginners?](https://youtu.be/lLjZrUKhh78) aimed at the the geeks of the world.
+If your more technically inclined you may be aware about a Linux distribution called Kali Linux. It is not advisable to begin learning about Linux from this distro. There are many reasons, but for one it is that Kali Linux, to the novice, is probably less secure than say Linux Mint or Ubuntu Mate because it gives access to root. In short _don't confuse the security of an operating system with its ability to test out security_.  You-tuber 'Begin Linux' has made two excellent videos discussing this [Is Kali Linux for Linux Beginners?](https://youtu.be/D-9hIjxBVpI) and and [Which Linux Distro for Beginners?](https://youtu.be/lLjZrUKhh78) aimed at the the geeks of the world.
 
 
 ## Do you know what a desktop is?
