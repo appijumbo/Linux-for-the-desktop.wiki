@@ -1,5 +1,5 @@
 ## Some things to consider
-If your switching from Windows to Linux I would take a pause to check how ready to go you are. Have you used open source apps on your mac like LibreOffice, Thunderbird, Gimp etc?.  
+If your switching from Windows or Mac to Linux I would take a pause to check how ready to go you are. Have you used open source apps like LibreOffice, Thunderbird, Gimp etc?.  
 
 If you are a complete newcomer to Linux I would recommend just two version or distributions ('distros') for new users
 
