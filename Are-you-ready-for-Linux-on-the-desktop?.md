@@ -97,4 +97,4 @@ If your more technically inclined you may be aware about a Linux distribution ca
 In short 
 > don't confuse the security of an operating system with its ability to test out security.  
 
-You-tuber 'Begin Linux' has made two excellent videos discussing this [Is Kali Linux for Linux Beginners?](https://youtu.be/D-9hIjxBVpI) and and [Which Linux Distro for Beginners?](https://youtu.be/lLjZrUKhh78) aimed at the the geeks of the world.
+You-tuber 'Begin Linux' has made two excellent videos discussing this; [Is Kali Linux for Linux Beginners?](https://youtu.be/D-9hIjxBVpI) and and [Which Linux Distro for Beginners?](https://youtu.be/lLjZrUKhh78) aimed at the the geeks of the world.
