@@ -1,11 +1,11 @@
 ## Some things to consider
 If your looking into switching from Windows or Mac to Linux I would take a pause to check how ready to go you are. On your current Windows or Mac do you regularly use open source apps such as:-
 
-* [LibreOffice](https://www.libreoffice.org/) Office suite
+* [LibreOffice](https://www.libreoffice.org/) A professional office suite, used by governments and businesses around the world
 
-* [Blender](https://www.blender.org/) 3D creation suite for animation, simulation, motion tracking, video editing and game creation.
+* [Blender](https://www.blender.org/) An extremely powerful 3D creation suite for animation, simulation video editing game creation etc.
 
-* [Thunderbird](https://www.mozilla.org/en-US/thunderbird/) Email client
+* [Thunderbird](https://www.mozilla.org/en-US/thunderbird/) A reliable email client. This can be [themed in Linux to look more modern.](http://www.omgubuntu.co.uk/2017/04/a-modern-thunderbird-theme-font)
 
 * [Telegram](https://telegram.org/) Messenger app (very popular with Linux users)
 
@@ -13,22 +13,26 @@ If your looking into switching from Windows or Mac to Linux I would take a pause
 
 * [Inkscape](https://inkscape.org/en/) Vector graphics editor
 
-* [Gimp](https://www.gimp.org/)  Image editor 
+* [Gimp](https://www.gimp.org/)  Image editor
 
-* [Krita](https://krita.org/en/)  Painting program
+* [Krita](https://krita.org/en/)  Painting program, very popular with professional artists
 
-* [Kdenlive](https://kdenlive.org/) Video editor
+* [Kdenlive](https://kdenlive.org/) Video editor, very popular with Linux youtubers
 
 * [Shotcut](https://www.shotcutapp.com/) Video editor
 
-* [Handbrake](https://handbrake.fr/) Converts video format
+* [Handbrake](https://handbrake.fr/) Video compression and conversion
 
 
 If you are a complete newcomer to Linux I recommend not delving deep into Linux until you have tried out some of these tools such as [LibreOffice](https://www.libreoffice.org/) or [Thunderbird](https://www.mozilla.org/en-US/thunderbird/) because changing from Windows to Linux means there will be some programs you may be use to using that simply don't exist for Linux. The good news is however that there are programs in Linux that don't exist in Windows such as [Darktable](http://www.darktable.org/about/features/) or [Flowblade](http://jliljebl.github.io/flowblade/) and some that often work better in Linux eg [Kdenlive](https://kdenlive.org/), [Krita](https://krita.org/en/).
 
 
+## Choosing a Linux distribution for a beginner
 
-just two version or distributions ('distros') for new users
+Going to Linux is like stepping into a large supermarket for the first time and being confronted with a vast array of choice. It can be overwhelming. The good news as its open source, so you can always change your mind. Indeed 'distro hopping' is a popular pastime with some Linux users. However for complete newbies for at least a few weeks its probably best to settle on just one version.
+
+There are two version in particular that are very well suited for beginners (and experts), Linux Mint and Ubuntu Mate.
+
 
 ### [Linux Mint](https://www.linuxmint.com/)
 This comes in four desktop flavours and if your a traditional Windows 7 person go for Cinnamon or Mate, if you have a machine with less than 8GB go for Mint XFCE and if you like something more 'Linuxy' try Mint KDE. 
