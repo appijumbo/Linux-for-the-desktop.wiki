@@ -1,24 +1,30 @@
 ## Some things to consider
 If your looking into switching from Windows or Mac to Linux I would take a pause to check how ready to go you are. On your current Windows or Mac do you regularly use open source apps such as:-
 
-* [LibreOffice](https://www.libreoffice.org/) office suite
+* [LibreOffice](https://www.libreoffice.org/) Office suite
 
-* [Thunderbird](https://www.mozilla.org/en-US/thunderbird/) email application 
+* [Blender](https://www.blender.org/) 3D creation suite for animation, simulation, motion tracking, video editing and game creation.
 
-* [Audacity]() for multi-track recording and editing audio
+* [Thunderbird](https://www.mozilla.org/en-US/thunderbird/) Email client
 
-* [Inkscape](https://inkscape.org/en/) a professional vector graphics editor
+* [Telegram](https://telegram.org/) Messenger app (very popular with Linux users)
 
-* [Gimp](https://www.gimp.org/)  image editor 
+* [Audacity]() For multi-track recording and editing audio
 
-* [Krita](https://krita.org/en/)  painting program
+* [Inkscape](https://inkscape.org/en/) Vector graphics editor
 
-* [Kdenlive](https://kdenlive.org/) Video edito
+* [Gimp](https://www.gimp.org/)  Image editor 
 
-* [Handbrake](https://handbrake.fr/) Convert video from nearly any format
+* [Krita](https://krita.org/en/)  Painting program
+
+* [Kdenlive](https://kdenlive.org/) Video editor
+
+* [Shotcut](https://www.shotcutapp.com/) Video editor
+
+* [Handbrake](https://handbrake.fr/) Converts video format
 
 
-If you are a complete newcomer to Linux I would recommend not delving deep into Linux until you have tried out some of these tools because changing from Windows to Linux means there will be some programs you may be use to using that simply don't exist for Linux. The good news is however that there are programs in Linux that don't exist in Windows and some that often work better in Linux eg Kdenlive or Krita.
+If you are a complete newcomer to Linux I recommend not delving deep into Linux until you have tried out some of these tools such as [LibreOffice](https://www.libreoffice.org/) or [Thunderbird](https://www.mozilla.org/en-US/thunderbird/) because changing from Windows to Linux means there will be some programs you may be use to using that simply don't exist for Linux. The good news is however that there are programs in Linux that don't exist in Windows such as [Darktable](http://www.darktable.org/about/features/) or [Flowblade](http://jliljebl.github.io/flowblade/) and some that often work better in Linux eg [Kdenlive](https://kdenlive.org/), [Krita](https://krita.org/en/).
 
 
 
