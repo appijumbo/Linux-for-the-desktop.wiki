@@ -113,7 +113,7 @@ This is purely for the geeks. Its like going to a supermarket, it can be a bit o
 
 **Warning - this is for the technical geeks only**
 
-If your more technically inclined you may be aware about a Linux distribution called Kali Linux. It is not advisable to begin learning about Linux from this distro. There are many reasons, but for one it is that Kali Linux, to the novice, is probably less secure than say Linux Mint or Ubuntu Mate because it gives access to root. 
+If your more technically inclined you may be aware about a Linux distribution called Kali Linux. It is not advisable to begin learning about Linux from this distro. There are many reasons, but for one it is that Kali Linux, to the novice, it's probably less secure than say Linux Mint or Ubuntu Mate because it gives access to root. 
 
 In short 
 > don't confuse the security of an operating system with its ability to test out security.  
