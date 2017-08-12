@@ -249,6 +249,106 @@ Kris Occhipint
 
 [The Linux Shell - 2016 - Tutorials](https://www.youtube.com/playlist?list=PLcUid3OP_4OV46dBG6R2AvV_-QyB61WRH)
 
+What is the Linux Shell tutorial
+
+BASH vs ZSH Linux Shell Tutorial
+
+Writing your First Shell Script for Linux Tutorial
+
+User Input Linux Shell Script Tutorial
+
+Variables in the Linux Shell Script Tutorial
+
+Linux Shell Script Tutorial the Echo Command
+
+History in the Linux Shell Script Tutorial
+
+Create a Folder in the Linux Shell Script Tutorial Directory
+
+Moving Around the Linux Shell Script Tutorial Change Directory Folder
+
+List Files in the Linux Shell Script Tutorial Directory and Folder
+
+Clearing the Screen in the Linux Shell Scripting tutorial
+
+GREP Basics Part 1 Linux Shell Script Tutorial
+
+GREP Basics Part 2 Linux Shell Script Tutorial
+
+GREP Basics Part 3 Counting Linux Shell Script Tutorial
+
+Count Words Lines and Character in a file Linux Shell Script Tutorial
+
+Putting Processes in the Background Part 1 Linux Shell Script Tutorial
+
+Piping Linux Shell Script Tutorial
+
+Sleeping in Linux Shell Script Tutorial
+
+Putting Processes in the Background Part 2 Linux Shell Script Tutorial
+
+Multiple Commands on One Line Linux Shell Script Tutorial
+
+Functions in the Linux Shell Script Tutorial
+
+Parameters Arguments Linux Shell Script Tutorial
+
+What Function am I Running Linux Shell Script Tutorial
+
+Passing Variables to Functions in the Linux Shell Script Tutorial
+
+Global and Local Variables in the Linux Shell Script Tutorial
+
+Removing Spaces from File Names in the Linux Shell Script Tutorial Rename
+
+Removing Spaces from File Names with SED Linux Shell Script Tutorial
+
+The Uname Command for System Info Linux Shell Script Tutorial
+
+CPU Information Linux Shell Script Tutorial
+
+Check RAM Memory Linux Shell Script Tutorial
+
+Mounting Windows Partition that is in hibernation or fast restart in Linux Tech Tip
+
+Get Your IP Local Address Ifconfig Linux Shell Script Tutorial
+
+Blocking IP addresses with ARP in the Linux Shell Script tutorial
+
+Network Info Ifconfig Linux Shell Script Tutorial
+
+Linux Shell Shortcut Keys Tech Tip
+
+Sorting Number is the Linux Shell Script Tutorial
+
+Hard Drive Info in the Linux Shell tutorial
+
+Prepend Text to a File output Linux Shell Script tutorial
+
+Start Wireshark in Capture mode Linux Shell Tutorial
+
+Make Your Own Linux Shell Commands with Alias Shell Tutorial
+
+Make Your Own Linux Shell Commands with Functions Shell Tutorial
+
+Where to Place your Linux Shell Scripts Tutorial
+
+Random Password Generator Linux Shell Script Tutorial
+
+Working with Delimiters in the Linux Shell Scripting tutorial
+
+GUI Dialogs with your Linux Shell Script tutorial
+
+Zenity Dialog for your Linux Shell Script GUI tutorial
+
+ncurses Dialogs for your Linux Shell Script tutorial
+
+Custom File Selector in a Linux Shell Script tutorial Part 1
+
+Custom File Selector in a Linux Shell Script tutorial Part 2 
+
+
+
 ---
 
 Wes Bos
@@ -299,19 +399,3 @@ Fixing Annoying KDE Wallet
 Easy Automatic Encrypted Backups in Windows, Linux, Mac
 
 Tmux - Linux Terminal Multiplexing
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
