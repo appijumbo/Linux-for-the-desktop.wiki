@@ -251,103 +251,103 @@ Kris Occhipint
 
 [The Linux Shell - 2016 - Tutorials](https://www.youtube.com/playlist?list=PLcUid3OP_4OV46dBG6R2AvV_-QyB61WRH)
 
-What is the Linux Shell tutorial
+* What is the Linux Shell tutorial
 
-BASH vs ZSH Linux Shell Tutorial
+* BASH vs ZSH Linux Shell Tutorial
 
-Writing your First Shell Script for Linux Tutorial
+* Writing your First Shell Script for Linux Tutorial
 
-User Input Linux Shell Script Tutorial
+* User Input Linux Shell Script Tutorial
 
-Variables in the Linux Shell Script Tutorial
+* Variables in the Linux Shell Script Tutorial
 
-Linux Shell Script Tutorial the Echo Command
+* Linux Shell Script Tutorial the Echo Command
 
-History in the Linux Shell Script Tutorial
+* History in the Linux Shell Script Tutorial
 
-Create a Folder in the Linux Shell Script Tutorial Directory
+* Create a Folder in the Linux Shell Script Tutorial Directory
 
-Moving Around the Linux Shell Script Tutorial Change Directory Folder
+* Moving Around the Linux Shell Script Tutorial Change Directory Folder
 
-List Files in the Linux Shell Script Tutorial Directory and Folder
+* List Files in the Linux Shell Script Tutorial Directory and Folder
 
-Clearing the Screen in the Linux Shell Scripting tutorial
+* Clearing the Screen in the Linux Shell Scripting tutorial
 
-GREP Basics Part 1 Linux Shell Script Tutorial
+* GREP Basics Part 1 Linux Shell Script Tutorial
 
-GREP Basics Part 2 Linux Shell Script Tutorial
+* GREP Basics Part 2 Linux Shell Script Tutorial
 
-GREP Basics Part 3 Counting Linux Shell Script Tutorial
+* GREP Basics Part 3 Counting Linux Shell Script Tutorial
 
-Count Words Lines and Character in a file Linux Shell Script Tutorial
+* Count Words Lines and Character in a file Linux Shell Script Tutorial
 
-Putting Processes in the Background Part 1 Linux Shell Script Tutorial
+* Putting Processes in the Background Part 1 Linux Shell Script Tutorial
 
-Piping Linux Shell Script Tutorial
+* Piping Linux Shell Script Tutorial
 
-Sleeping in Linux Shell Script Tutorial
+* Sleeping in Linux Shell Script Tutorial
 
-Putting Processes in the Background Part 2 Linux Shell Script Tutorial
+* Putting Processes in the Background Part 2 Linux Shell Script Tutorial
 
-Multiple Commands on One Line Linux Shell Script Tutorial
+* Multiple Commands on One Line Linux Shell Script Tutorial
 
-Functions in the Linux Shell Script Tutorial
+* Functions in the Linux Shell Script Tutorial
 
-Parameters Arguments Linux Shell Script Tutorial
+* Parameters Arguments Linux Shell Script Tutorial
 
-What Function am I Running Linux Shell Script Tutorial
+* What Function am I Running Linux Shell Script Tutorial
 
-Passing Variables to Functions in the Linux Shell Script Tutorial
+* Passing Variables to Functions in the Linux Shell Script Tutorial
 
-Global and Local Variables in the Linux Shell Script Tutorial
+* Global and Local Variables in the Linux Shell Script Tutorial
 
-Removing Spaces from File Names in the Linux Shell Script Tutorial Rename
+* Removing Spaces from File Names in the Linux Shell Script Tutorial Rename
 
-Removing Spaces from File Names with SED Linux Shell Script Tutorial
+* Removing Spaces from File Names with SED Linux Shell Script Tutorial
 
-The Uname Command for System Info Linux Shell Script Tutorial
+* The Uname Command for System Info Linux Shell Script Tutorial
 
-CPU Information Linux Shell Script Tutorial
+* CPU Information Linux Shell Script Tutorial
 
-Check RAM Memory Linux Shell Script Tutorial
+* Check RAM Memory Linux Shell Script Tutorial
 
-Mounting Windows Partition that is in hibernation or fast restart in Linux Tech Tip
+* Mounting Windows Partition that is in hibernation or fast restart in Linux Tech Tip
 
-Get Your IP Local Address Ifconfig Linux Shell Script Tutorial
+* Get Your IP Local Address Ifconfig Linux Shell Script Tutorial
 
-Blocking IP addresses with ARP in the Linux Shell Script tutorial
+* Blocking IP addresses with ARP in the Linux Shell Script tutorial
 
-Network Info Ifconfig Linux Shell Script Tutorial
+* Network Info Ifconfig Linux Shell Script Tutorial
 
-Linux Shell Shortcut Keys Tech Tip
+* Linux Shell Shortcut Keys Tech Tip
 
-Sorting Number is the Linux Shell Script Tutorial
+* Sorting Number is the Linux Shell Script Tutorial
 
-Hard Drive Info in the Linux Shell tutorial
+* Hard Drive Info in the Linux Shell tutorial
 
-Prepend Text to a File output Linux Shell Script tutorial
+* Prepend Text to a File output Linux Shell Script tutorial
 
-Start Wireshark in Capture mode Linux Shell Tutorial
+* Start Wireshark in Capture mode Linux Shell Tutorial
 
-Make Your Own Linux Shell Commands with Alias Shell Tutorial
+* Make Your Own Linux Shell Commands with Alias Shell Tutorial
 
-Make Your Own Linux Shell Commands with Functions Shell Tutorial
+* Make Your Own Linux Shell Commands with Functions Shell Tutorial
 
-Where to Place your Linux Shell Scripts Tutorial
+* Where to Place your Linux Shell Scripts Tutorial
 
-Random Password Generator Linux Shell Script Tutorial
+* Random Password Generator Linux Shell Script Tutorial
 
-Working with Delimiters in the Linux Shell Scripting tutorial
+* Working with Delimiters in the Linux Shell Scripting tutorial
 
-GUI Dialogs with your Linux Shell Script tutorial
+* GUI Dialogs with your Linux Shell Script tutorial
 
-Zenity Dialog for your Linux Shell Script GUI tutorial
+* Zenity Dialog for your Linux Shell Script GUI tutorial
 
-ncurses Dialogs for your Linux Shell Script tutorial
+* ncurses Dialogs for your Linux Shell Script tutorial
 
-Custom File Selector in a Linux Shell Script tutorial Part 1
+* Custom File Selector in a Linux Shell Script tutorial Part 1
 
-Custom File Selector in a Linux Shell Script tutorial Part 2 
+* Custom File Selector in a Linux Shell Script tutorial Part 2 
 
 
 
@@ -357,22 +357,23 @@ Wes Bos
 
 [Command Line Power User](https://www.youtube.com/playlist?list=PLu8EoSxDXHP7tXPJp5ZmUpuT7sFvrswzf)
 
-Command Line Power User - Free Video Series!
-Command Line Basics
+* Command Line Power User - Free Video Series
 
-Installing ZSHCustom Terminal Colours
+* Command Line Basics
 
-Pimp your terminal with Custom ZSH Themes & Prompts
+* Installing ZSHCustom Terminal Colours
 
-Learning & Discovering ZSH Features
+* Pimp your terminal with Custom ZSH Themes & Prompts
 
-Advanced History with ZSH
+* Learning & Discovering ZSH Features
 
-Getting the most out of ZSH with Plugins
+* Advanced History with ZSH
 
-Using z to jump to "frecent" folders
+* Getting the most out of ZSH with Plugins
 
-Better deletion of files & folders with trash
+* Using z to jump to "frecent" folders
+
+* Better deletion of files & folders with trash
 
 
 
@@ -382,22 +383,22 @@ Geek Blog TV
 
 [Linux for Beginners](https://www.youtube.com/playlist?list=PL9n5xWGy9hoAL_U2sqt6ryaJVyYoRU3sh)
 
-Linux for Beginners: YUM Package Manager
+* Linux for Beginners: YUM Package Manager
 
-This is to help you get started with learning Linux
+* This is to help you get started with learning Linux
 
-Linux for Beginners: Apt-Get Package Manager
+* Linux for Beginners: Apt-Get Package Manager
 
-Linux For Beginners: Files and Folders
+* Linux For Beginners: Files and Folders
 
-Linux Terminal for Absolute Beginners
+* Linux Terminal for Absolute Beginners
 
-Fix Your MBR After Deleting Linux
+* Fix Your MBR After Deleting Linux
 
-WGET Tips and Tricks for Curious Minds
+* WGET Tips and Tricks for Curious Minds
 
-Fixing Annoying KDE Wallet
+* Fixing Annoying KDE Wallet
 
-Easy Automatic Encrypted Backups in Windows, Linux, Mac
+* Easy Automatic Encrypted Backups in Windows, Linux, Mac
 
-Tmux - Linux Terminal Multiplexing
+* Tmux - Linux Terminal Multiplexing
