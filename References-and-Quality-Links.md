@@ -83,6 +83,8 @@ Average Linux User
 
 [How to shrink a partition without losing data?](https://youtu.be/ribKSCX85w4)
 
+[Why and How to install the LTS kernel in Arch Linux](https://youtu.be/b-H3jURTgqk)
+
 -----
 
 LearnLinux.tv 
