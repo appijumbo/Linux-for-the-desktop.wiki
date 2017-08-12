@@ -216,3 +216,102 @@ Taken from [Linux Kernel Archives](https://www.kernel.org/linux.html)
 
 * The majority of consumer electronic devices use Linux for its small footprint
 
+------
+
+Traversy Media
+
+[Basic cURL tutorial](https://youtu.be/7XUibDYw4mc)
+
+-----
+
+theurbanpenguin
+
+[LINUX: HTTP-Scripting-With-curl](https://youtu.be/mxNlcn8mC0w)
+
+[Linux: Playlist of 71](https://www.youtube.com/playlist?list=PLCFAE32AC9D207880)
+
+[Bash Scripting](https://www.youtube.com/playlist?list=PLtGnc4I6s8dsi-B9c4AUuh3En_nK5ypkS)
+
+[LPI Linux Essentials: Linux Professional Institute Essentials](https://www.youtube.com/playlist?list=PLtGnc4I6s8dssa8hF4yMTAa4BrSJCSwux)
+
+[LPIC-1: Linux Professional Institute Certification 1](https://www.youtube.com/playlist?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
+
+
+-----
+
+Corey Schafer
+
+[Linux/Mac Tutorials](https://www.youtube.com/playlist?list=PL-osiE80TeTvGhHkpvfmKWOiIPF8UVy6c)
+
+----
+
+Kris Occhipint
+
+[The Linux Shell - 2016 - Tutorials](https://www.youtube.com/playlist?list=PLcUid3OP_4OV46dBG6R2AvV_-QyB61WRH)
+
+---
+
+Wes Bos
+
+[Command Line Power User](https://www.youtube.com/playlist?list=PLu8EoSxDXHP7tXPJp5ZmUpuT7sFvrswzf)
+
+Command Line Power User - Free Video Series!
+Command Line Basics
+
+Installing ZSHCustom Terminal Colours
+
+Pimp your terminal with Custom ZSH Themes & Prompts
+
+Learning & Discovering ZSH Features
+
+Advanced History with ZSH
+
+Getting the most out of ZSH with Plugins
+
+Using z to jump to "frecent" folders
+
+Better deletion of files & folders with trash
+
+
+
+-----
+
+Geek Blog TV
+
+[Linux for Beginners](https://www.youtube.com/playlist?list=PL9n5xWGy9hoAL_U2sqt6ryaJVyYoRU3sh)
+
+Linux for Beginners: YUM Package Manager
+
+This is to help you get started with learning Linux
+
+Linux for Beginners: Apt-Get Package Manager
+
+Linux For Beginners: Files and Folders
+
+Linux Terminal for Absolute Beginners
+
+Fix Your MBR After Deleting Linux
+
+WGET Tips and Tricks for Curious Minds
+
+Fixing Annoying KDE Wallet
+
+Easy Automatic Encrypted Backups in Windows, Linux, Mac
+
+Tmux - Linux Terminal Multiplexing
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
