@@ -71,6 +71,91 @@ YouTube resources
 tutorialLinux: 
 [Linux basic course](https://www.youtube.com/playlist?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
 (pro grade )
+Linux Sysadmin Basics -- Course Introduction
+Linux Sysadmin Basics 01 -- Setting up a Linux Virtual Machine
+Linux Command-Line for Beginners: Your First 5 Minutes
+Linux Sysadmin Basics 02 -- Basic Commands
+Linux Sysadmin Basics 02.1 -- More Basic Commands
+Linux Command-Line for Beginners: What's happening on this machine?
+Linux Sysadmin Basics 03 -- Text Editors (and review of basic commands)
+Linux Sysadmin Basics 04 -- Shell Features -- Pipes and Redirection
+* Linux Sysadmin Basics 4.1 -- Filtering Output and Finding Things (&&, cut, sort, uniq, wc, grep)
+
+* Linux Sysadmin Basics 05 -- Package Management with apt-get
+
+* Linux Sysadmin Basics -- Linux File Permissions
+
+* Basic Linux Access Control
+
+* Linux Sysadmin Basics -- User Account Management
+
+* Linux Sysadmin Basics -- 6 -- Processes Overview
+
+* Linux Sysadmin Basics -- 6.1 Process Signals
+
+* Linux Sysadmin Basics -- 6.2 State, Niceness, and How to Monitor Processes
+
+* Linux Sysadmin Basics -- 6.3 The /proc Filesystem
+
+* Linux Sysadmin Basics -- Filesystem Purpose and Absolute/Relative Pathnames
+
+* Linux Sysadmin Basics -- 7 -- Filesystem Layout Overview
+
+* Linux Sysadmin Basics -- 7.1 Filesystem Layout
+
+* Linux Sysadmin Basics -- Linux File Types
+
+* Linux Basics -- Scheduling Tasks with Cron
+
+* Sysadmin Training: Where to find Answers to Technical Questions
+
+* Sysadmin Book Review: Networking For Systems Administrators
+
+* Basic tmux Tutorial - Windows, Panes, and Sessions over SSH
+
+* Basic tmux Tutorial, Part 2 -- Shared Sessions
+
+* Archiving and Compression on Linux - Basic tar Commands
+
+* Bash Scripting 1 - Why Write Bash Scripts?
+
+* Bash Scripting 2 -- Bash Basics
+
+* Bash Scripting 3 -- Variables and Quoting
+
+* Bash Scripting 4 -- How Bash Scripts Work
+
+* Bash Scripting 5 – Arguments
+
+* Bash Scripting 6 -- 'If' and Testing
+
+* Bash Scripting 7: Functions and Course Review
+
+* Everything You Need to Know About $PATH in Bash
+
+* The Linux 'script' Command: Record Your Shell Sessions
+
+* Linux Shell Aliases: What You Need to Know
+
+* 8 Basic ls of Commands Every Sysadmin Needs to Know
+
+* Monitoring Linux Systems and Services with Monit (Hands-On Linux Course Preview)
+
+* Linux System Monitoring with Monit, part 2: SSH Local Forwarding for our Web
+
+* ervice Management with systemd (Hands-On Linux Course Preview)
+
+* What Every Sysadmin Needs to Know about Tech Debt
+
+* Resources for Becoming a Linux System Administrator
+
+* Ansible 2 For Beginners: Linux Automation Course Overview
+
+* Linux Documentation In 2017
+
+* Sublime Text Basics: All the Best Features in One Video
+
+* Linux Command: 'tee' - Watch & Log Command Output
 
 ----
 
