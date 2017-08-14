@@ -99,6 +99,8 @@ Tom Lawrence owner of Lawrence Technology Services / PC Pickup : has a computer 
 
 Ezee Linux
 
+[Linux Desktop Roundup | A Look at Five Desktop Environments](https://youtu.be/SBz5A-fqnb4)
+
 [Learning the Linux File System](https://youtu.be/HIXzJ3Rz9po)
 
 [Making Backups with Grsync](https://youtu.be/6nOojLe_CI0)
@@ -255,3 +257,13 @@ here are just a few
 [Printers and scanners: how to install them in Linux Mint and Ubuntu](https://sites.google.com/site/easylinuxtipsproject/17)
 
 [How to install software in Ubuntu and Linux Mint](https://sites.google.com/site/easylinuxtipsproject/applications)
+
+------
+
+Long Video Courses
+
+[Linux Tutorial for Beginners](https://youtu.be/V1y-mbWM3B8)
+
+[The Complete Red Hat Linux Course: Beginner to RHCSA](https://youtu.be/uXD-Nuguhzc)
+
+[The Complete Linux Course: Beginner to Power User](https://youtu.be/wBp0Rb-ZJak)
