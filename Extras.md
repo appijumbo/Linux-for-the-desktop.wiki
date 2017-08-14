@@ -358,7 +358,7 @@ LearnLinux.tv
 
 * Heads or Tails
 
-* Finding Files
+* [Finding Files](https://youtu.be/kFKsMLYGCSo)
 
 * Standard Input Output and Error
 
