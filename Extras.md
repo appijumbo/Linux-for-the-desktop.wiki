@@ -257,13 +257,3 @@ here are just a few
 [Printers and scanners: how to install them in Linux Mint and Ubuntu](https://sites.google.com/site/easylinuxtipsproject/17)
 
 [How to install software in Ubuntu and Linux Mint](https://sites.google.com/site/easylinuxtipsproject/applications)
-
-------
-
-Long Video Courses
-
-[Linux Tutorial for Beginners](https://youtu.be/V1y-mbWM3B8)
-
-[The Complete Red Hat Linux Course: Beginner to RHCSA](https://youtu.be/uXD-Nuguhzc)
-
-[The Complete Linux Course: Beginner to Power User](https://youtu.be/wBp0Rb-ZJak)
