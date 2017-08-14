@@ -300,6 +300,72 @@ LearnLinux.tv
 (novice to intermediate 32 part course)
 
 
+* The Linux File System
+
+* Navigating The File System
+
+* Ask The Man
+
+* A Touching Tutorial
+
+* Nano
+
+* Manipulating Files
+
+* Sudo
+
+* More About The File System
+
+* The cat Command
+
+* The top Command
+
+* Killing Processes
+
+* Creating Users
+
+* Removing Users
+
+* Reading Permissions
+
+* Intro to Group Management
+
+* Changing Ownership
+
+* Changing Permissions
+
+* Changing Permissions Numerically
+
+* Echo And Creating Variables
+
+* Creating Scripts
+
+* Creating Your Own Commands via Aliases
+
+* The .bashrc File
+
+* Changing Passwords
+
+* which and whatis
+
+* Viewing Resources
+
+* The Watch Command
+
+* Handling File Names With Spaces
+
+* The File Command (And Easter Eggs)
+
+* Heads or Tails
+
+* Finding Files
+
+* Standard Input Output and Error
+
+* Installing Software on Debian Based Systems
+
+
+
 [Introduction to Bash Scripting](https://www.youtube.com/playlist?list=PLT98CRl2KxKG2RCPkG6EPOA-g1FmLfcZl)
 
 
