@@ -68,17 +68,74 @@ YouTube resources
 
 --------
 
-tutorialLinux: 
+tutorialLinux
+
 [Linux basic course](https://www.youtube.com/playlist?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
 (pro grade )
-Linux Sysadmin Basics -- Course Introduction
-Linux Sysadmin Basics 01 -- Setting up a Linux Virtual Machine
-Linux Command-Line for Beginners: Your First 5 Minutes
-Linux Sysadmin Basics 02 -- Basic Commands
-Linux Sysadmin Basics 02.1 -- More Basic Commands
+
+* Linux Sysadmin Basics -- Course Introduction
+
+* Linux Sysadmin Basics 01 -- Setting up a Linux Virtual Machine
+
+* Linux Command-Line for Beginners: Your First 5 Minutes
+
+* Linux Sysadmin Basics 02 -- Basic Commands
+
+
+> pwd -- How to see which directory you're in
+
+> ls -- How to list stuff in a Linux directory
+
+> cd -- How to change directory in Linux
+
+> mv -- How to move and rename files in Linux
+
+> rm -- How to remove files and directories in Linux
+
+> rmdir -- How to delete directories in Linux
+
+> touch -- How to create an empty file
+
+> mkdir -- How to create a directory in Linux
+
+> man -- How to get help in Linux: "manual" (help) pages
+
+
+* Linux Sysadmin Basics 02.1 -- More Basic Commands
+
+#### Files:
+
+> head (read lines from beginning of file)
+
+> tail (read lines from end of file)
+
+> tail -f (follow file input, i.e. see new additions in realtime)
+
+> ln -s (create symbolic links to a file)
+
+##### Shell (bash):
+
+> ctrl-a (beginning of line)
+
+> ctrl-e (end of line)
+
+> ctrl-r (backwards history search)
+
+> ctrl-c to interrupt
+
+> clear
+
+> closing connections/terminals -ctrl-d
+
+> poweroff / init 0 / shutdown -h now
+
+
 Linux Command-Line for Beginners: What's happening on this machine?
+
 Linux Sysadmin Basics 03 -- Text Editors (and review of basic commands)
+
 Linux Sysadmin Basics 04 -- Shell Features -- Pipes and Redirection
+
 * Linux Sysadmin Basics 4.1 -- Filtering Output and Finding Things (&&, cut, sort, uniq, wc, grep)
 
 * Linux Sysadmin Basics 05 -- Package Management with apt-get
