@@ -402,3 +402,15 @@ Geek Blog TV
 * Easy Automatic Encrypted Backups in Windows, Linux, Mac
 
 * Tmux - Linux Terminal Multiplexing
+
+
+------
+
+## Long Video Courses
+
+[Linux Tutorial for Beginners](https://youtu.be/V1y-mbWM3B8)
+
+[The Complete Red Hat Linux Course: Beginner to RHCSA](https://youtu.be/uXD-Nuguhzc)
+
+[The Complete Linux Course: Beginner to Power User](https://youtu.be/wBp0Rb-ZJak)
+
