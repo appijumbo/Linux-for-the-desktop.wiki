@@ -26,13 +26,17 @@
 
 * Install software as require eg kdenlive, docky
 
-* add ppas for software including LibreOffice, Kdenlive etc
+* Add ppas for software including LibreOffice, Kdenlive etc
 
-* add MS fonts and themes to libreOffice
+* To LibreOffice add
+     * MS fonts
+     * local disctionary
+     * Set spellchecker to correct language varient
+     * themes like Breeze to libreOffice
 
-* install GIMP 2.8 gimp-plugin-registry from linux mint, set spell check to UK
+* Install GIMP 2.8 gimp-plugin-registry from linux mint, set spell check to UK
 
-* add bluetooth devices, headphones, mouse and keyboard
+* Add bluetooth devices, headphones, mouse and keyboard
 
 * Turn sound effects on and adjust
 
