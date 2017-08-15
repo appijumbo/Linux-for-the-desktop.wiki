@@ -245,6 +245,26 @@ Corey Schafer
 
 [Linux/Mac Tutorials](https://www.youtube.com/playlist?list=PL-osiE80TeTvGhHkpvfmKWOiIPF8UVy6c)
 
+* Navigating your Filesystem
+
+* Create, Copy, Move, Rename and Delete Files
+
+* How To Use The find Command
+
+* How To Use The cURL Command
+
+* bash_profile and .bashrc files
+
+* Adding Color and Information to Your Prompt
+
+* How To Use and Modify Dotfiles
+
+* Time-Saving Keyboard Shortcuts
+
+* Creating Aliases for Commands
+
+* VirtualBox: How to Use Snapshots
+
 ----
 
 Kris Occhipint
