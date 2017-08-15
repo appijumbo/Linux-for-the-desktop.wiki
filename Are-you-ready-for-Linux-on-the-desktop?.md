@@ -48,7 +48,7 @@ And if you REALLY want to have a good look at different desktops Linux youtuber 
 
 ## Choosing a Linux distribution for a beginner
 
-Going to Linux is like stepping into a large supermarket for the first time and being confronted with a vast array of choice. It can be overwhelming. The good news as its open source, so you can always change your mind. Indeed 'distro hopping' is a popular pastime with some Linux users. However for complete newbies for at least a few weeks its probably best to settle on just one version.
+Going to Linux is like stepping into a large supermarket for the first time and being confronted with a vast array of choice. It can be overwhelming. Youtuber 'Free your Mind' has made a nice compressed [7 minute introduction to Linux distributions](https://youtu.be/jQKC_1efdXs). The good news as its open source, so you can always change your mind. Indeed 'distro hopping' is a popular pastime with some Linux users. However for complete newbies for at least a few weeks its probably best to settle on just one version.
 
 There are two version in particular that are very well suited for beginners (and experts), Linux Mint and Ubuntu Mate.
 
