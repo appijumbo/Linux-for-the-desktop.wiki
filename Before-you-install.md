@@ -46,7 +46,7 @@ Ensure you have a clear strategy of what software you will be installing to solv
 
 Finally very importantly, there is no such thing as the perfect operating system, Linux, Windows, OSX or otherwise. Given you are transitioning and there will always be foibles to deal with, so have a strategy when you need help.
 
-#### Professional help
+#### Buying a Linux machine? then get professional help included.
 
 If your lucky enough to be able to purchase a new computer with Linux pre-installed from a quality Linux based vendor, often they will provide support for you too! There are a Number of good Linux based PC and Laptop vendors now in the USA and Europe.
 
@@ -60,7 +60,7 @@ If your lucky enough to be able to purchase a new computer with Linux pre-instal
 
 * [Slimbook](https://slimbook.es/en/linux2)
 
-#### Physical help
+#### Is there a local Linux User Group in your area?
 
 Is there an individual or group you can turn to. There are plenty of social media groups such as the [Linux Users Group](https://www.facebook.com/groups/822286747871993/). Maybe there is a Linux Users Group , often called a 'LUG', in your area. Checkout [Meetup](http://www.meetup.com) for example.
 
