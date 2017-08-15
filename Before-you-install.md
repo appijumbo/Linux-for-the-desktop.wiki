@@ -46,19 +46,10 @@ Ensure you have a clear strategy of what software you will be installing to solv
 
 Finally very importantly, there is no such thing as the perfect operating system, Linux, Windows, OSX or otherwise. Given you are transitioning and there will always be foibles to deal with, so have a strategy when you need help.
 
-#### Physical help
-
-Is there an individual or group you can turn to. There are plenty of social media groups such as the [Linux Users Group](https://www.facebook.com/groups/822286747871993/). Maybe there is a Linux Users Group , often called a 'LUG', in your area. Checkout [Meetup](http://www.meetup.com) for example.
-
-#### Internet based help
-
-Google 'is your friend' if often quoted. There's a lot of solid information out there! Also [The Unix & Linux Stack exchange](https://unix.stackexchange.com/) is a great resource. The [Arch Wiki](https://wiki.archlinux.org/index.php/Table_of_contents) is very popular for advice on many Linux issues not just Arch Linux. [Linux Mint's forum for help](https://forums.linuxmint.com/) may be worth checking out as is the [Community Wikif for Ubuntu](https://help.ubuntu.com/community/CommunityHelpWiki).
-
-
 ####
 
 Professional help
-If you buy a new computer with Linux pre-installed from a Linux based vendor, often they will provide support for you. There are a Number of Linux based PC and Laptop vendors now.
+If your luck enough to buy a new computer with Linux pre-installed from a quality Linux based vendor, often they will provide support for you. There are a Number of good Linux based PC and Laptop vendors now in the USA and Europe.
 
 * [System 76](https://system76.com/)
 
@@ -69,3 +60,12 @@ If you buy a new computer with Linux pre-installed from a Linux based vendor, of
 * [StationX](https://stationx.rocks/)
 
 * [Slimbook](https://slimbook.es/en/linux2)
+
+#### Physical help
+
+Is there an individual or group you can turn to. There are plenty of social media groups such as the [Linux Users Group](https://www.facebook.com/groups/822286747871993/). Maybe there is a Linux Users Group , often called a 'LUG', in your area. Checkout [Meetup](http://www.meetup.com) for example.
+
+#### Internet based help
+
+Google 'is your friend' if often quoted. There's a lot of solid information out there! Also [The Unix & Linux Stack exchange](https://unix.stackexchange.com/) is a great resource. The [Arch Wiki](https://wiki.archlinux.org/index.php/Table_of_contents) is very popular for advice on many Linux issues not just Arch Linux. [Linux Mint's forum for help](https://forums.linuxmint.com/) may be worth checking out as is the [Community Wikif for Ubuntu](https://help.ubuntu.com/community/CommunityHelpWiki).
+
