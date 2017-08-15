@@ -50,7 +50,7 @@ Finally very importantly, there is no such thing as the perfect operating system
 
 Professional help
 
-If your luck enough to buy a new computer with Linux pre-installed from a quality Linux based vendor, often they will provide support for you. There are a Number of good Linux based PC and Laptop vendors now in the USA and Europe.
+If your lucky enough to be able to purchase a new computer with Linux pre-installed from a quality Linux based vendor, often they will provide support for you too! There are a Number of good Linux based PC and Laptop vendors now in the USA and Europe.
 
 * [System 76](https://system76.com/)
 
