@@ -42,7 +42,7 @@
 
 Ensure you have a clear list of exactly what software you will be installing to solve the daily needs of the user. Obviously looking at what the user already employs is a good place to start. 
 
-### What desktop?
+### What distro?
 
 Also know what the users tastes are for a desktop, classical Windows 7 or something more OSX? Remember that all desktops can have docker on the bottom, as Mac OS does by default, or indeed any edge of the screen. Ubuntu Mate can easily be tweaked to look like (roughly speaking) Mac or classical Windows in terms of layout. KDE is extremely versatile. If you don't mind learning how to setup you desktop then [KDE](https://www.linuxmint.com/rel_sarah_kde_whatsnew.php) is an excellent choice. However for the complete novice, especially if not technically confident yet, I'd suggest initially using [Cinnamon](https://www.linuxmint.com/rel_sonya_cinnamon_whatsnew.php), [XFCE](https://www.linuxmint.com/rel_sarah_xfce_whatsnew.php) or [Mate](https://www.linuxmint.com/rel_sarah_mate_whatsnew.php) (though [Ubuntu Mate's](https://ubuntu-mate.org/) version of Mate is probably better than Linux Mint's)
 
