@@ -3,7 +3,11 @@
 
 * Convert your daily 'defrag' routine into a daily 1 minute update click
 
-* Is your backup routine working well?
+* Disaster recovery
+ 
+    * Has your recovery plan been tested? 
+
+    * Is your backup routine working well?
 
 ## Learn your design tastes
 
