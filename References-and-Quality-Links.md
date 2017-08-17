@@ -381,7 +381,7 @@ Wes Bos
 
 * Command Line Basics
 
-* Installing ZSHCustom Terminal Colours
+* Installing ZSH Custom Terminal Colours
 
 * Pimp your terminal with Custom ZSH Themes & Prompts
 
@@ -395,6 +395,15 @@ Wes Bos
 
 * Better deletion of files & folders with trash
 
+----
+
+oh-my-zsh
+
+[oh-my-zsh - A framework for managing your zsh configuration](https://github.com/robbyrussell/oh-my-zsh)
+
+[oh-my-zsh Wiki](https://github.com/robbyrussell/oh-my-zsh/wiki)
+
+[oh-my-zsh cheatsheet](https://github.com/robbyrussell/oh-my-zsh/wiki/Cheatsheet)
 
 
 -----
