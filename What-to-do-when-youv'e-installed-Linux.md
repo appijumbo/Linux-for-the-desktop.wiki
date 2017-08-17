@@ -22,21 +22,25 @@
 * Tweak Firefox
 
     1. Get rid of the down arrows next to the folder icons in the bookmarks toolbar 
+      
       * Navigate to your home directory and enable hidden files.
 
       * Then go to /home/user/.mozilla/firefox/mwad0hks.default/chrome/ (mwad0hks.default, or similar, will be your profile folder) 
 
-      * Next create a text file in the chrome directory and paste this: @namespace url("http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul"); 
+      * Next create a text file in the chrome directory and paste this once: 
+        ``` @namespace url("http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul");```
 
-        only needed once 
 
-      ```#personal-bookmarks .bookmark-item[container] > .toolbarbutton-menu-dropmarker { display:none !important; }``` 
+        ``` #personal-bookmarks .bookmark-item[container] > .toolbarbutton-menu-dropmarker { display:none !important; } ``` 
 
       * Save the file as userChrome.css and restart Firefox 
 
-   2. When you press the Backspace button, the web page should go to the previous page ** about:config || browser.backspace_action = 0 (zero) 
+   2. When you press the Backspace button, the web page should go to the previous page 
 
-   3. When you click in the URL bar, the entire contents is selected ** about:config || browser.urlbar.clickSelectsAll = true﻿
+      * about:config || browser.backspace_action = 0 (zero) 
+
+   3. When you click in the URL bar, the entire contents is selected 
+      * about:config || browser.urlbar.clickSelectsAll = true﻿
 
    4. Set the [scrolling to be smoother](https://www.youtube.com/watch?v=kzKK2gLXUc4)
 
