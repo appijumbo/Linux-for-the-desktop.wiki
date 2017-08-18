@@ -1,3 +1,8 @@
+## Learn about FOSS and Open source
+Welcome to Linux and open source software. This is now your community, your 'home', your software.
+
+Much of Linux's power comes form free and open source software. It's important to learn about where the best sources of FOSS are, why people develop FOSS, and very importantly how you can contribute to open source software. 
+This may seem unimportant, you just want the free stuff! However contributing is in-fact the main difference between say Microsoft and Linux Desktop. It is this philosophy that drives it to this day. So if you really don't want to teach others, make some artwork, write blogs on open source, send in bug reports and yes even write some code or one of the myriad of things you can give to FOSS then I politely but firmly suggest you stick with Windows and proprietary software. 
 
 ## Learn your habits and rituals
 
