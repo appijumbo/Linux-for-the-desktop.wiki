@@ -86,6 +86,8 @@
 
 * Ensure Firewall is on and CUPS on port 631 is enabled. Also id KDE is installed ensure ports 1714 to 1764 enabled.
 
+* Add printers
+
 * Setup back up option; Back in time or Grysnc
 
 * Install older systems folders
