@@ -445,6 +445,14 @@ Geek Blog TV
 
 -----
 
+[Unix Commands Tutorial for Beginners - 1](https://youtu.be/hbzRWQjA6kI)
+
+[Unix Commands Tutorial for Beginners - 2](https://youtu.be/fu_f0yiljj0)
+
+[Unix Commands Tutorial for Beginners - 3](https://youtu.be/dp_-LEJ9eh8)
+
+-----
+
 ## [Computer Hope](https://www.computerhope.com/unix.htm#commands)
 
 Probably every single command you'll ever use, this is an excellent wealth of information on [Linux Commands](https://www.computerhope.com/unix.htm#commands)
