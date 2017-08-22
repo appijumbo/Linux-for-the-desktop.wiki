@@ -31,10 +31,6 @@ Ever wondered why Linux is lin *ux* ? It's because Linux is based on UNIX which 
 
 Made in 1982 this video is a really interesting way to learn about why Unix, (and now Linux) works the way it works. Pay special attention to the discussion on the [kernel, shell and pipes](https://youtu.be/tc4ROCJYbm0?t=4m56s). Enjoy the 1980's beards too!
 
-[UNIX: Making Computers Easier To Use](https://youtu.be/XvDZLjaCJuw)
-
-This 23-minute 1982 film about UNIX was designed for students with an interest in engineering and discusses ways UNIX could then be employed practically.
-
 [Introduction to UNIX](https://youtu.be/2peBJVvfv_E)
 
 Nick Gonella introduces UNIX beginning with the history of UNIX, what distinguishes the UNIX system structure, and discussing the philosophy of UNIX.
