@@ -13,7 +13,7 @@ Steven Gordon
 (Pro grade)
 
 [Linux Command review](https://www.youtube.com/playlist?list=PLvifRcqOOwF9anz3YfdeZsaC_YGbyiUkN)
-(pro grade)
+(Pro grade)
 
 ------
 
@@ -25,11 +25,15 @@ Linux Leech
 
 Introducing Unix
 
-Ever wondered why Linux is lin *ux* ? It's because Linux is based on UNIX which was created in the late 1960's by AT&T and thanks to Linux is still the worlds most dominant operating system paradigm. 
+Ever wondered why Linux is lin *ux* ? It's because Linux is based on UNIX which was created in the late 1960's by Bell Laboratories and thanks to Linux is still the worlds most dominant operating system paradigm. 
 
 [AT&T Archives: The UNIX Operating System](https://youtu.be/tc4ROCJYbm0)
 
 Made in 1982 this video is a really interesting way to learn about why Unix, (and now Linux) works the way it works. Pay special attention to the discussion on the [kernel, shell and pipes](https://youtu.be/tc4ROCJYbm0?t=4m56s). Enjoy the 1980's beards too!
+
+[UNIX: Making Computers Easier To Use](https://youtu.be/XvDZLjaCJuw)
+
+This 23-minute film about UNIX was designed for students with an interest in engineering, math, computer science or other sciences. The film was made available to the public in December 1982. It covers different ways that UNIX could be employed practically in a computing environment.
 
 [Introduction to UNIX](https://youtu.be/2peBJVvfv_E)
 
