@@ -17,7 +17,17 @@
 
 * Setup desktop theming using possibly previous screen system saves as a guide
 
-* Setup bookmarks, tabs and install extensions into Firefox 
+* Setup bookmarks, tabs and for Firefox
+
+* Install extensions into Firefox including 
+
+  * ad-blockers
+
+  * privacy tools
+
+  * dictionaries/ language packs
+
+* Ensure Firefox spellchecker set to your language (default is English US) 
 
 * Tweak Firefox
 
@@ -52,10 +62,25 @@
 
       general.smoothScroll.mouseWheel.durationMinMS - 400
 
+* Install Chromium
+
+  > [Chromium](https://www.chromium.org/) is an open-source browser project that aims to build a safer, faster, and more stable way for all users to experience the web. 
+
+For the most part, Chromium is very similar to Chrome and because the licensing of Chromium is more open source, Linux distributions can make it available to install from their sites easily and directly via the software manger or terminal.
 
 * Install Chrome
 
-* Setup bookmarks, tabs and install extensions into Chrome 
+* Setup bookmarks, tabs and install extensions into Chrome
+
+* Setup bookmarks, tabs and for Chrome
+
+* Install extensions into Chrome including 
+
+  * ad-blockers
+
+  * privacy tools
+
+  * dictionaries/ language packs
 
 * Set up Thunderbird (or other email client). If Thunderbird install lightening plugin and setup google calendar details. Add email accounts. Theme Thunderbird.
 (copy arccos thundibird folder from previous is easier). Change from USA to UK spelling or whatever language required. -options-spellcheck-thundribir add-on install
