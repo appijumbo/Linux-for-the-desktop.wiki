@@ -23,6 +23,12 @@ Linux Leech
 
 ------
 
+[Introduction to UNIX](https://youtu.be/2peBJVvfv_E)
+
+Nick Gonella introduces UNIX beginning with the history of UNIX, what distinguishes the UNIX system structure, and discussing the philosophy of UNIX.
+
+------
+
 Lawrence Systems
 
 Tom Lawrence owner of Lawrence Technology Services / PC Pickup : has a computer business building and setting up all sorts of PC's, is a huge linux fan and podacter. Hes at the pro end; a somewhat quick speaker but worth listening to
