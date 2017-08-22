@@ -23,6 +23,14 @@ Linux Leech
 
 ------
 
+Introducing Unix
+
+Ever wondered why Linux is lin *ux* ? It's because Linux is based on UNIX which was created in the late 1960's by AT&T and thanks to Linux is still the worlds most dominant operating system paradigm. 
+
+[AT&T Archives: The UNIX Operating System](https://youtu.be/tc4ROCJYbm0)
+
+Made in 1982 this video is a really interesting way to learn about why Unix, (and now Linux) works the way it works. Special attention to the discussion on 'pipes'. Enjoy the 1980's beards too!
+
 [Introduction to UNIX](https://youtu.be/2peBJVvfv_E)
 
 Nick Gonella introduces UNIX beginning with the history of UNIX, what distinguishes the UNIX system structure, and discussing the philosophy of UNIX.
