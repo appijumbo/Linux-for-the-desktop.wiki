@@ -464,3 +464,27 @@ Geek Blog TV
 Probably every single command you'll ever use, this is an excellent wealth of information on [Linux Commands](https://www.computerhope.com/unix.htm#commands)
 
 
+------
+
+[Code School](http://codeschool.org/)
+
+This is a collection of programming based topics including computer and operating system principles with both YouTube videos and power point notes.
+
+* [hardware basics](https://youtu.be/9-KUm9YpPm0)
+
+* [operating system basics](https://youtu.be/9GDX-IyZ_C8)
+
+
+Unix system calls
+
+The essential system calls in Unix for files, managing processes, and interprocess communication.
+
+* [Lecture video 1](https://youtu.be/xHu7qI1gDPA)
+
+* [Lecture video 2](https://youtu.be/2DrjQBL5FMU)
+
+
+[Unix terminals and shells](https://www.youtube.com/playlist?list=PLFAC320731F539902)
+
+Before graphical user interfaces, computer users interacted with the computer using a command line shell—basically, an interactive programming language in which each command the user types is immediately executed. Today, shells are tools still used by programmers and system administrators. In this unit, we’ll focus on the shell language used most commonly in Unix systems, BASH (the Bourne Again Shell). We’ll also discuss a few command-line programs commonly available on Unix systems and discuss how these programs can be tied together through the shell.
+
