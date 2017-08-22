@@ -29,7 +29,7 @@ Ever wondered why Linux is lin *ux* ? It's because Linux is based on UNIX which 
 
 [AT&T Archives: The UNIX Operating System](https://youtu.be/tc4ROCJYbm0)
 
-Made in 1982 this video is a really interesting way to learn about why Unix, (and now Linux) works the way it works. Special attention to the discussion on 'pipes'. Enjoy the 1980's beards too!
+Made in 1982 this video is a really interesting way to learn about why Unix, (and now Linux) works the way it works. Pay special attention to the discussion on the [kernel and the pipes](https://youtu.be/tc4ROCJYbm0?t=4m56s). Enjoy the 1980's beards too!
 
 [Introduction to UNIX](https://youtu.be/2peBJVvfv_E)
 
@@ -39,7 +39,7 @@ Nick Gonella introduces UNIX beginning with the history of UNIX, what distinguis
 
 Lawrence Systems
 
-Tom Lawrence owner of Lawrence Technology Services / PC Pickup : has a computer business building and setting up all sorts of PC's, is a huge linux fan and podacter. Hes at the pro end; a somewhat quick speaker but worth listening to
+Tom Lawrence owner of Lawrence Technology Services / PC Pickup : has a computer business building and setting up all sorts of PC's, is a huge Linux fan and podcaster. He's at the pro end; a somewhat quick speaker but worth listening to
 
 [Getting Started with Linux using Ubuntu 16.10 , Installing Packages, & Connecting to Servers](https://youtu.be/_3tx_83jnt0?list=PLjGQNuuUzvmu37SBjmN56kTB6XzKm5akd)
 
