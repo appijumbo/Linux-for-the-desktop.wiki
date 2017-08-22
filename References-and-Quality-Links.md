@@ -29,7 +29,7 @@ Ever wondered why Linux is lin *ux* ? It's because Linux is based on UNIX which 
 
 [AT&T Archives: The UNIX Operating System](https://youtu.be/tc4ROCJYbm0)
 
-Made in 1982 this video is a really interesting way to learn about why Unix, (and now Linux) works the way it works. Pay special attention to the discussion on the [kernel and the pipes](https://youtu.be/tc4ROCJYbm0?t=4m56s). Enjoy the 1980's beards too!
+Made in 1982 this video is a really interesting way to learn about why Unix, (and now Linux) works the way it works. Pay special attention to the discussion on the [kernel, shell and pipes](https://youtu.be/tc4ROCJYbm0?t=4m56s). Enjoy the 1980's beards too!
 
 [Introduction to UNIX](https://youtu.be/2peBJVvfv_E)
 
