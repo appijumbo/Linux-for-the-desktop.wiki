@@ -33,7 +33,7 @@ Made in 1982 this video is a really interesting way to learn about why Unix, (an
 
 [UNIX: Making Computers Easier To Use](https://youtu.be/XvDZLjaCJuw)
 
-This 23-minute film about UNIX was designed for students with an interest in engineering, math, computer science or other sciences. The film was made available to the public in December 1982. It covers different ways that UNIX could be employed practically in a computing environment.
+This 23-minute 1982 film about UNIX was designed for students with an interest in engineering and discusses ways UNIX could then be employed practically.
 
 [Introduction to UNIX](https://youtu.be/2peBJVvfv_E)
 
