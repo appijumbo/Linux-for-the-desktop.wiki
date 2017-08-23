@@ -470,11 +470,11 @@ Bryan discusses how you can run multiple terminal (shell, command line, etc.) ap
 
 ## Unix Commands Tutorial for Beginners
 
-[1](https://youtu.be/hbzRWQjA6kI)
+[1 : System, File Sytems, File Content, Handling, Archiving and File Transfer](https://youtu.be/hbzRWQjA6kI)
 
-[2](https://youtu.be/fu_f0yiljj0)
+[2 : - Pipes & Redirects, Process Commands and File Attributes](https://youtu.be/fu_f0yiljj0)
 
-[3](https://youtu.be/dp_-LEJ9eh8)
+[3 : Find, Regular Expression, grep, aw and, sed](https://youtu.be/dp_-LEJ9eh8)
 
 -----
 
