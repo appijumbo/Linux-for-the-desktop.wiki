@@ -260,25 +260,27 @@ Taken from [Linux Kernel Archives](https://www.kernel.org/linux.html)
 
 [Linux/Mac Tutorials](https://www.youtube.com/playlist?list=PL-osiE80TeTvGhHkpvfmKWOiIPF8UVy6c)
 
-* Navigating your Filesystem
+* [Navigating your Filesystem](https://youtu.be/j6vKLJxAKfw)
 
-* Create, Copy, Move, Rename and Delete Files
+* [Create, Copy, Move, Rename and Delete Files](https://youtu.be/eoejHvAPDFs)
 
-* How To Use The find Command
+* [How To Use The find Command](https://youtu.be/KCVaNb_zOuw)
 
-* How To Use The cURL Command
+* [How To Use The cURL Command](https://youtu.be/WxUVU0b95Oc)
 
-* bash_profile and .bashrc files
+* [bash_profile and .bashrc files](https://youtu.be/vDOVEDl2z84)
 
-* Adding Color and Information to Your Prompt
+* [Cron Jobs - How to Schedule Commands with crontab](https://youtu.be/QZJ1drMQz1A)
 
-* How To Use and Modify Dotfiles
+* [Adding Color and Information to Your Prompt](https://youtu.be/LXgXV7YmSiU)
 
-* Time-Saving Keyboard Shortcuts
+* [How To Use and Modify Dotfiles](https://youtu.be/c5RZWDLqifA)
 
-* Creating Aliases for Commands
+* [Time-Saving Keyboard Shortcuts](https://youtu.be/TXzrk3b9sKM)
 
-* VirtualBox: How to Use Snapshots
+* [Creating Aliases for Commands](https://youtu.be/0liXeoADU6A)
+
+* [VirtualBox: How to Use Snapshots](https://youtu.be/Qte4X-rdr2Q)
 
 ----
 
