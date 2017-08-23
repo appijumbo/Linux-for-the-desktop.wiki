@@ -383,7 +383,13 @@ Kris Occhipint
 
 * Custom File Selector in a Linux Shell Script tutorial Part 2 
 
+---
 
+Bryan Landuke: Living in the shell
+
+[tmux - The Desktop Environment for your Terminal](https://youtu.be/5iXzqN8-34E)
+
+Bryan discusses how you can run multiple terminal (shell, command line, etc.) applications from within a single shell 
 
 ---
 
