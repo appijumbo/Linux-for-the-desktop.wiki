@@ -480,6 +480,7 @@ Probably every single command you'll ever use, this is an excellent wealth of in
 
 ------
 
+Brian Will
 [Code School](http://codeschool.org/)
 
 This is a collection of programming based topics including computer and operating system principles with both YouTube videos and power point notes.
@@ -493,12 +494,31 @@ Unix system calls
 
 The essential system calls in Unix for files, managing processes, and interprocess communication.
 
-* [Lecture video 1](https://youtu.be/xHu7qI1gDPA)
+* [Unix System calls video 1](https://youtu.be/xHu7qI1gDPA)
 
-* [Lecture video 2](https://youtu.be/2DrjQBL5FMU)
+* [PowerPoint slides 1](http://codeschool.org/wp-content/uploads/2013/04/unix-unit-1.pptx)
+
+* [Unix System calls video 2](https://youtu.be/2DrjQBL5FMU)
+
+* [PowerPoint slides 2](http://codeschool.org/wp-content/uploads/2013/04/unix-unit-2.pptx)
 
 
 [Unix terminals and shells](https://www.youtube.com/playlist?list=PLFAC320731F539902)
 
 Before graphical user interfaces, computer users interacted with the computer using a command line shell—basically, an interactive programming language in which each command the user types is immediately executed. Today, shells are tools still used by programmers and system administrators. In this unit, we’ll focus on the shell language used most commonly in Unix systems, BASH (the Bourne Again Shell). We’ll also discuss a few command-line programs commonly available on Unix systems and discuss how these programs can be tied together through the shell.
+
+* [Unix terminals and shells 1 of 5: ](https://youtu.be/07Q9oqNLXB4)
+
+
+* [Unix terminals and shells 2 of 5: ](https://youtu.be/hgFBRZmwpSM)
+
+
+* [Unix terminals and shells 3 of 5: ](https://youtu.be/GA2mIUQq48s)
+
+
+* [Unix terminals and shells 4 of 5: ](https://youtu.be/M82FUtqXdE8)
+
+
+* [Unix terminals and shells 5 of 5: ](https://youtu.be/N8kT2XRNEAg)
+
 
