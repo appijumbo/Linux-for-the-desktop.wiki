@@ -470,7 +470,7 @@ Bryan discusses how you can run multiple terminal (shell, command line, etc.) ap
 
 ## Unix Commands Tutorial for Beginners
 
-[1 : System, File Sytems, File Content, Handling, Archiving and File Transfer](https://youtu.be/hbzRWQjA6kI)
+[1 : System, File Systems, File Content, Handling, Archiving and File Transfer](https://youtu.be/hbzRWQjA6kI)
 
 [2 : - Pipes & Redirects, Process Commands and File Attributes](https://youtu.be/fu_f0yiljj0)
 
