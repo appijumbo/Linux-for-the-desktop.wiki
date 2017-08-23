@@ -1,13 +1,13 @@
 
 
-tutorialLinux
+## tutorialLinux
 
 [Linux basic course](https://www.youtube.com/playlist?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
 (pro grade )
 
 ----
 
-Steven Gordon
+## Steven Gordon
 
 [Introduction to Command Line](https://www.youtube.com/playlist?list=PLvifRcqOOwF9PznrFzbysm0tTxgOOcGTx)
 (Pro grade)
@@ -23,7 +23,7 @@ Linux Leech
 
 ------
 
-Introducing Unix
+## Introducing Unix
 
 Ever wondered why Linux is lin *ux* ? It's because Linux is based on UNIX which was created in the late 1960's by Bell Laboratories and thanks to Linux is still the worlds most dominant operating system paradigm. 
 
@@ -37,7 +37,7 @@ Nick Gonella introduces UNIX beginning with the history of UNIX, what distinguis
 
 ------
 
-Lawrence Systems
+## Lawrence Systems
 
 Tom Lawrence owner of Lawrence Technology Services / PC Pickup : has a computer business building and setting up all sorts of PC's, is a huge Linux fan and podcaster. He's at the pro end; a somewhat quick speaker but worth listening to
 
@@ -45,7 +45,7 @@ Tom Lawrence owner of Lawrence Technology Services / PC Pickup : has a computer 
 
 -----
 
-Ezee Linux
+## Ezee Linux
 
 [Learning the Linux File System](https://youtu.be/HIXzJ3Rz9po)
 
@@ -67,7 +67,7 @@ Ezee Linux
 
 ------
 
-Quidsup
+## Quidsup
 
 [Uncomplicated Firewall UFW / GUFW Setup Guide](https://youtu.be/zp0tg6popQ0)
 
@@ -81,7 +81,7 @@ Quidsup
 
 ------
 
-Average Linux User
+## Average Linux User
 
 [Linux Mint Installation Guide for Beginners](https://youtu.be/xbQu4QRud6g)
 
@@ -101,7 +101,7 @@ Average Linux User
 
 -----
 
-LearnLinux.tv 
+## LearnLinux.tv 
 
 [Linux Commands for Beginners](https://www.youtube.com/playlist?list=PLT98CRl2KxKHaKA9-4_I38sLzK134p4GJ)
 (novice to intermediate 32 part course)
@@ -116,7 +116,7 @@ LearnLinux.tv
 
 ------
 
-[Ubuntu Beginners Guide](https://www.youtube.com/playlist?list=PLT98CRl2KxKFe944ihcvInwRy1gime5nn) (much of this is suitable for Linux Mint users)
+## [Ubuntu Beginners Guide](https://www.youtube.com/playlist?list=PLT98CRl2KxKFe944ihcvInwRy1gime5nn) (much of this is suitable for Linux Mint users)
 
 It covers
 
@@ -164,7 +164,7 @@ It covers
 
 ---------
 
-Opensource.com Redhat Magazine
+## Opensource.com Redhat Magazine
 
 [What is Linux?](https://opensource.com/resources/what-is-linux)
 
@@ -187,7 +187,8 @@ Opensource.com Redhat Magazine
 > Open source vendors aren't obligated to work in the public domain for the public. It's enough to work with our partners for our collective customers and deliver to them all the wonderful benefits of enterprise open source solutions. We don't make software for free, we make it for freedom.
 
 ----------------
-Easy Linux 
+
+## Easy Linux 
 
 Not to be confused with 'Eeze Linux', this is a text based site with many many hints and tip. 
 here are just a few
@@ -208,7 +209,7 @@ here are just a few
 
 ----
 
-### What is Linux
+## What is Linux
 
 > Linux is a clone of the operating system Unix, written from scratch by Linus Torvalds with assistance from a loosely-knit team of hackers across the Net. It aims towards POSIX and Single UNIX Specification compliance.
 
@@ -222,7 +223,7 @@ Taken from [Linux Kernel Archives](https://www.kernel.org/linux.html)
 ------
 
 
-[The Linux Foundation](https://www.linuxfoundation.org/)
+## [The Linux Foundation](https://www.linuxfoundation.org/)
 
 * Of the top one million domains, Linux is the operating system for over 95% of them.
 
@@ -234,13 +235,13 @@ Taken from [Linux Kernel Archives](https://www.kernel.org/linux.html)
 
 ------
 
-Traversy Media
+## Traversy Media
 
 [Basic cURL tutorial](https://youtu.be/7XUibDYw4mc)
 
 -----
 
-theurbanpenguin
+## The Urban Penguin
 
 [LINUX: HTTP-Scripting-With-curl](https://youtu.be/mxNlcn8mC0w)
 
@@ -255,7 +256,7 @@ theurbanpenguin
 
 -----
 
-Corey Schafer
+## Corey Schafer
 
 [Linux/Mac Tutorials](https://www.youtube.com/playlist?list=PL-osiE80TeTvGhHkpvfmKWOiIPF8UVy6c)
 
@@ -281,7 +282,7 @@ Corey Schafer
 
 ----
 
-Kris Occhipint
+## Kris Occhipint
 
 [The Linux Shell - 2016 - Tutorials](https://www.youtube.com/playlist?list=PLcUid3OP_4OV46dBG6R2AvV_-QyB61WRH)
 
@@ -385,7 +386,9 @@ Kris Occhipint
 
 ---
 
-Bryan Landuke: Living in the shell
+##Bryan Landuke
+
+### Living in the shell
 
 [tmux - The Desktop Environment for your Terminal](https://youtu.be/5iXzqN8-34E)
 
@@ -393,7 +396,7 @@ Bryan discusses how you can run multiple terminal (shell, command line, etc.) ap
 
 ---
 
-Wes Bos
+## Wes Bos
 
 [Command Line Power User](https://www.youtube.com/playlist?list=PLu8EoSxDXHP7tXPJp5ZmUpuT7sFvrswzf)
 
@@ -417,7 +420,7 @@ Wes Bos
 
 ----
 
-oh-my-zsh
+## oh-my-zsh
 
 [oh-my-zsh - A framework for managing your zsh configuration](https://github.com/robbyrussell/oh-my-zsh)
 
@@ -428,7 +431,7 @@ oh-my-zsh
 
 -----
 
-Geek Blog TV
+## Geek Blog TV
 
 [Linux for Beginners](https://www.youtube.com/playlist?list=PL9n5xWGy9hoAL_U2sqt6ryaJVyYoRU3sh)
 
@@ -465,11 +468,13 @@ Geek Blog TV
 
 -----
 
-[Unix Commands Tutorial for Beginners - 1](https://youtu.be/hbzRWQjA6kI)
+## Unix Commands Tutorial for Beginners
 
-[Unix Commands Tutorial for Beginners - 2](https://youtu.be/fu_f0yiljj0)
+[1](https://youtu.be/hbzRWQjA6kI)
 
-[Unix Commands Tutorial for Beginners - 3](https://youtu.be/dp_-LEJ9eh8)
+[2](https://youtu.be/fu_f0yiljj0)
+
+[3](https://youtu.be/dp_-LEJ9eh8)
 
 -----
 
@@ -477,10 +482,9 @@ Geek Blog TV
 
 Probably every single command you'll ever use, this is an excellent wealth of information on [Linux Commands](https://www.computerhope.com/unix.htm#commands)
 
-
 ------
 
-[Code School](http://codeschool.org/)
+## [Code School](http://codeschool.org/)
 
 by Brian Will
 
@@ -491,7 +495,7 @@ Aimed at the curious and the professional. this is a fantastic collection of pro
 * [operating system basics](https://youtu.be/9GDX-IyZ_C8)
 
 
-Unix system calls
+### Unix system calls
 
 The essential system calls in Unix for files, managing processes, and interprocess communication.
 
@@ -504,7 +508,7 @@ The essential system calls in Unix for files, managing processes, and interproce
 * [PowerPoint slides 2](http://codeschool.org/wp-content/uploads/2013/04/unix-unit-2.pptx)
 
 
-[Unix terminals and shells](https://www.youtube.com/playlist?list=PLFAC320731F539902)
+### [Unix terminals and shells](https://www.youtube.com/playlist?list=PLFAC320731F539902)
 
 Before graphical user interfaces, computer users interacted with the computer using a command line shell—basically, an interactive programming language in which each command the user types is immediately executed. Today, shells are tools still used by programmers and system administrators. In this unit, we’ll focus on the shell language used most commonly in Unix systems, BASH (the Bourne Again Shell). We’ll also discuss a few command-line programs commonly available on Unix systems and discuss how these programs can be tied together through the shell.
 
