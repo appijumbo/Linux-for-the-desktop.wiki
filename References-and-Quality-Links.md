@@ -116,9 +116,9 @@ Tom Lawrence owner of Lawrence Technology Services / PC Pickup : has a computer 
 
 ------
 
-## [Ubuntu Beginners Guide](https://www.youtube.com/playlist?list=PLT98CRl2KxKFe944ihcvInwRy1gime5nn) (much of this is suitable for Linux Mint users)
+## [Ubuntu Beginners Guide](https://www.youtube.com/playlist?list=PLT98CRl2KxKFe944ihcvInwRy1gime5nn)
 
-It covers
+much of this is suitable for Linux Mint users, it covers
 
  * [Getting Started](https://youtu.be/1dQTEw8n9yc?list=PLT98CRl2KxKFe944ihcvInwRy1gime5nn)
 
