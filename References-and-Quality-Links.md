@@ -480,10 +480,11 @@ Probably every single command you'll ever use, this is an excellent wealth of in
 
 ------
 
-Brian Will
 [Code School](http://codeschool.org/)
 
-This is a collection of programming based topics including computer and operating system principles with both YouTube videos and power point notes.
+by Brian Will
+
+Aimed at the curious and the professional. this is a fantastic collection of programming based topics including computer and operating system principles with both YouTube videos and power point notes. Very high quality and free. 
 
 * [hardware basics](https://youtu.be/9-KUm9YpPm0)
 
