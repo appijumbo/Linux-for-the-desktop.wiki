@@ -436,6 +436,7 @@ Lupuleasa Ionut
 > The command line is a powerful tool to have in your toolbox, and it's not as scary as you think! This series walks through basic command line usage, and works you up to using things vim. 
 
 * [Moving Around](https://youtu.be/bE9DyH43C2I)
+  
   pwd, ls (and ls -al), less, cd, man, clear
 
 * [Copy, Move, Delete](https://youtu.be/0OJXXjD0qcg)
@@ -455,7 +456,7 @@ Lupuleasa Ionut
 
 * [Creating Symbolic Links](https://youtu.be/Yr5VccRQoq0)
 
- ln -s
+  ln -s
 
 * [Using SSH and SCP](https://youtu.be/rm6pewTcSro)
 
