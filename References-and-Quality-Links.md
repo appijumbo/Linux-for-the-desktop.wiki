@@ -541,6 +541,8 @@ by Jason Wertz
 
 ## [Command Line Basics](https://www.youtube.com/playlist?list=PLVqGqrTs4ZWOhcApSWYIX_rnPMZDAClJa)
 
+Drupalize.Me
+
 > The command line is a powerful tool to have in your toolbox, and it's not as scary as you think! This series walks through basic command line usage, and works you up to using things vim. 
 
 * [Moving Around](https://youtu.be/bE9DyH43C2I)
