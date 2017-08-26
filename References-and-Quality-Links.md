@@ -572,7 +572,7 @@ Drupalize.Me
 
 > In this video you'll see how simple it is to connect to a remote server using SSH (secure shell). We'll also look at how you can quickly and securely copy files from a remote server using the SCP command (secure copy). These are both invaluable tools when working with servers that you don't have physical access to.
 
-* [Finding Files]()
+* [Finding Files](https://youtu.be/v7ZidbhkccU)
 
   locate ,updatedb and find
 
