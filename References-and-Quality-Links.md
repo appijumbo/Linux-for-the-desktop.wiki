@@ -420,7 +420,80 @@ Bryan discusses how you can run multiple terminal (shell, command line, etc.) ap
 
 * Better deletion of files & folders with trash
 
-----
+-----
+
+## sed and grep commands
+
+Lupuleasa Ionut
+
+
+[UNIX Shell Regular Expressions and the sed and grep commands](https://youtu.be/WX5Zfflvdt0)
+
+-----
+
+## [Command Line Basics](https://www.youtube.com/playlist?list=PLVqGqrTs4ZWOhcApSWYIX_rnPMZDAClJa)
+
+> The command line is a powerful tool to have in your toolbox, and it's not as scary as you think! This series walks through basic command line usage, and works you up to using things vim. 
+
+* [Moving Around](https://youtu.be/bE9DyH43C2I)
+  pwd, ls (and ls -al), less, cd, man, clear
+
+* [Copy, Move, Delete](https://youtu.be/0OJXXjD0qcg)
+
+  copying, moving and deleting with cp, mv, and rm.
+
+
+* [Dealing with Permissions](https://youtu.be/7411tBzgbXo)
+
+  chmod, chown, chgrp, sudo
+
+
+* [Using Zip and Tar](https://youtu.be/SxlHniGiu90)
+
+  zip, unzip, gzip, gunzip, tar
+
+
+* [Creating Symbolic Links](https://youtu.be/Yr5VccRQoq0)
+
+ ln -s
+
+* [Using SSH and SCP](https://youtu.be/rm6pewTcSro)
+
+> In this video you'll see how simple it is to connect to a remote server using SSH (secure shell). We'll also look at how you can quickly and securely copy files from a remote server using the SCP command (secure copy). These are both invaluable tools when working with servers that you don't have physical access to.
+
+* [Finding Files]()
+
+  locate ,updatedb and find
+
+
+* [Using the grep command](https://youtu.be/v7ZidbhkccU)
+
+  Using grep with ,-r Recurse, -n Line Number, -l List, -v Reverse, -i Ignore Case
+
+
+* [Introduction to Vi/Vim editor](https://youtu.be/dyXK3d9Nxsw)
+
+ Vi is the most commonly available text editor and is a traditional one with Linux. However Many others are available such as emacs, kate and also web based technology ones such as Atom or Brackets.
+
+
+* [Editing with Vi/Vim editor](https://youtu.be/KFxnHL5Th7c)
+
+
+* [More Editing with Vi/Vim editor](https://youtu.be/UlLnSa6UJ_Y)
+
+
+* [Handy Command Line Shortcuts](https://youtu.be/529xcJxH84E)
+
+
+* [Using MySQL from Command Line](https://youtu.be/JoVLldJXzzs)
+
+  The basics of working with MySQL from the command line
+
+* [Setting up Bash Aliases](https://youtu.be/syk4WelddVk)
+
+  common aliases; these are short cut commands the user can set up themselves
+
+-----
 
 ## oh-my-zsh
 
