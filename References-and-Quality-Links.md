@@ -431,6 +431,109 @@ Lupuleasa Ionut
 
 -----
 
+* [Path & Command Basics](https://youtu.be/irYWpAZKurA)
+
+* [Getting Around in Unix - Basics](https://youtu.be/ZcBQ7I3YnOs)
+
+* [Basics of Getting Help in Linux](https://youtu.be/QSPPGmS-UPA)
+
+  man, info, apropos, and a bit about shell history.
+
+
+* [Creating and Deleting Files and Folders in Linux](https://youtu.be/91FhiTyEaCU)
+  
+  mkdir, rmdir, touch, rm, and tree
+
+
+* [Basics of Viewing Files in Linux](https://youtu.be/hQvK5kComDg)
+
+  less, more, head, tail, and cat
+
+
+* [Moving and Copying Files and Directories in Linux](https://youtu.be/GKEGNdNIQrw)
+
+  mv and cp
+
+
+* [Streams, Redirection, and Piping](https://youtu.be/EuzOw7M15vg)
+
+
+* [File Permissions in Linux](https://youtu.be/Ae2Oqe7fAOo)
+
+  chmod and octal permissions, also briefly umask, chown, and chgrp
+
+
+* [Regular Expression Basics](https://youtu.be/KJG1dETacLI)
+
+  grep, regular expression syntax, and a quick bit on sed
+
+
+* [Hard and Soft Links in Linux](https://youtu.be/kYonC93SvpE)
+
+  ln and ln -s
+
+
+* [Archiving Files in Linux](https://youtu.be/_CItUGbd3dw)
+
+   tar, gzip, and bzip2
+
+
+* [Managing Processes](https://youtu.be/uVant1LicxI)
+
+  Understanding processes; covers ps, top, and jobs
+
+
+* [The Basics of Installing Software from Source in Linux](https://youtu.be/8PPsRowfJKA)
+
+
+* [Basics of Shell Customization](https://youtu.be/H4SBYv0AQEU)
+
+  Intro to changing shells and modifying basic shell items like the prompt and aliases
+  
+
+* [Bash Scripting Basics Part 1](https://youtu.be/NSu4IWlOU7k)
+
+
+* [Bash Scripting Basics Part 2](https://youtu.be/lyaGaSwHocs)
+
+
+* [Bash Scripting Basics Part 3](https://youtu.be/pGfVCgE9lbI)
+
+
+* [Scheduling Jobs in Linux](https://youtu.be/z3EDu_IP8v8)
+ 
+  crontab and at commands
+
+
+* [Intro to xargs](https://youtu.be/8kAB_VgokMY)
+
+  xargs command
+
+
+* [Introduction to Kernel Modules](https://youtu.be/ID3gjDflqyA)
+
+
+* [Basics of Working With Storage Devices in Linux](https://youtu.be/TQ5m6TgzWx0)
+
+  Identifying, partitioning, formatting, and fixing drives; a quick look at the df and du commands
+
+
+* [Mounting Drives](https://youtu.be/AH9LEr3k5T4)
+
+
+* [Basics of the Linux Boot Process](https://youtu.be/yeMA7AJFtb8)
+
+
+* [Kernel Basics](https://youtu.be/rTcnTOXf_jM)
+
+  An introductory explanation of the kernel, where the system's kernel(s) & modules are located and where - how to explore the kernel source code. 
+
+* [Installing Ubuntu in a VirtualBox VM](https://youtu.be/FonzQyqEH1E)
+
+
+
+-----
+
 ## [Command Line Basics](https://www.youtube.com/playlist?list=PLVqGqrTs4ZWOhcApSWYIX_rnPMZDAClJa)
 
 > The command line is a powerful tool to have in your toolbox, and it's not as scary as you think! This series walks through basic command line usage, and works you up to using things vim. 
