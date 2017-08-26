@@ -473,7 +473,7 @@ Lupuleasa Ionut
 
 * [Introduction to Vi/Vim editor](https://youtu.be/dyXK3d9Nxsw)
 
- Vi is the most commonly available text editor and is a traditional one with Linux. However Many others are available such as emacs, kate and also web based technology ones such as Atom or Brackets.
+  Vi is the most commonly available text editor and is a traditional one with Linux. However Many others are available such as emacs, kate and also web based technology ones such as Atom or Brackets.
 
 
 * [Editing with Vi/Vim editor](https://youtu.be/KFxnHL5Th7c)
