@@ -431,7 +431,7 @@ by Lupuleasa Ionut
 
 -----
 
-## Linux
+## [Linux](https://www.youtube.com/playlist?list=PLHE8wkAai4cpXWVhQw4vU0GOQ98NUzrnC)
 
 by Jason Wertz
 
