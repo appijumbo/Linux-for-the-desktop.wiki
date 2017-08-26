@@ -424,12 +424,17 @@ Bryan discusses how you can run multiple terminal (shell, command line, etc.) ap
 
 ## sed and grep commands
 
-Lupuleasa Ionut
+by Lupuleasa Ionut
 
 
 [UNIX Shell Regular Expressions and the sed and grep commands](https://youtu.be/WX5Zfflvdt0)
 
 -----
+
+## Linux
+
+by Jason Wertz
+
 
 * [Path & Command Basics](https://youtu.be/irYWpAZKurA)
 
