@@ -629,25 +629,23 @@ Drupalize.Me
 
 [Linux for Beginners](https://www.youtube.com/playlist?list=PL9n5xWGy9hoAL_U2sqt6ryaJVyYoRU3sh)
 
-* Linux for Beginners: YUM Package Manager
+* [YUM Package Manager](https://youtu.be/OIQipGY6SKQ)
 
-* This is to help you get started with learning Linux
+* [Apt-Get Package Manager](https://youtu.be/p0k6Ok-Xuqw)
 
-* Linux for Beginners: Apt-Get Package Manager
+* [Files and Folders](https://youtu.be/9vYLFlWpGec)
 
-* Linux For Beginners: Files and Folders
+* [Linux Terminal for Absolute Beginners](https://youtu.be/qv80BOIUZYQ)
 
-* Linux Terminal for Absolute Beginners
+* [Fix Your MBR After Deleting Linux](https://youtu.be/p2vrtOLBhJ4)
 
-* Fix Your MBR After Deleting Linux
+* [WGET Tips and Tricks for Curious Minds](https://youtu.be/4SBkwNx1WkA)
 
-* WGET Tips and Tricks for Curious Minds
+* [How To Compile A Linux Program From Source](https://youtu.be/C7_5zsaQlFE)
 
-* Fixing Annoying KDE Wallet
+* [Easy Automatic Encrypted Backups in Windows, Linux, Mac](https://youtu.be/CgrFqS962wQ)
 
-* Easy Automatic Encrypted Backups in Windows, Linux, Mac
-
-* Tmux - Linux Terminal Multiplexing
+* [Tmux - Linux Terminal Multiplexing](https://youtu.be/hgOvJu_6MQY)
 
 
 ------
