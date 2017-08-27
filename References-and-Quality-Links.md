@@ -120,47 +120,51 @@ Tom Lawrence owner of Lawrence Technology Services / PC Pickup : has a computer 
 
 much of this is suitable for Linux Mint users, it covers
 
- * [Getting Started](https://youtu.be/1dQTEw8n9yc?list=PLT98CRl2KxKFe944ihcvInwRy1gime5nn)
+ * [Getting Started](https://youtu.be/1dQTEw8n9yc)
 
- * [Testing the Live Media]()
+ * [Testing the Live Media](https://youtu.be/oaHYgKhdVWg)
 
- * [Installing Ubuntu]()
+ * [Installing Ubuntu](https://youtu.be/22M_3So8kVs)
 
- * [Unity Desktop Walkthrough]()
+ * [Unity Desktop Walkthrough](https://youtu.be/R0ym1jXbrAY)
 
- * [Network Manager]()
+ * [Network Manager](https://youtu.be/BNoKqozp9Fc)
 
- * [Managing Software]()
+ * [Managing Software](https://youtu.be/AB4YJQTbI3U)
 
- * [Installing Third Party Applications]()
+ * [Installing Third Party Applications](https://youtu.be/MmNJ-0GK1jc)
 
- * [Managing Users]()
+ * [Managing Users](https://youtu.be/GDiwaOBHrBg)
 
- * [Enjoying Multimedia]()
+ * [Enjoying Multimedia](https://youtu.be/tOltz0X9ws4)
 
- * [Gaming on Ubuntu]()
+ * [Gaming on Ubuntu](https://youtu.be/mXn1vcVrfaU)
 
- * [Directory Structure]()
+ * [Directory Structure](https://youtu.be/lCLEttbkuSw)
 
- * [Introduction to the Terminal]()
+ * [Introduction to the Terminal](https://youtu.be/P-vZA9yuCkk)
 
- * [The nano text editor]()
+ * [The nano text editor](https://youtu.be/L9Lc08Zb7cY)
 
- * [Using sudo]()
+* [File Management Commands and more CLI goodness](https://youtu.be/bkGCvOOo4X4)
 
- * [Managing Applications via apt-get]()
+ * [Using sudo](https://youtu.be/zdhYDECMFY4)
 
- * [Installing snap Packages]()
+ * [Managing Applications via apt-get](https://youtu.be/OASYipdRLrk)
 
- * [Linux Permissions Overview]()
+ * [Installing snap Packages](https://youtu.be/1tCfLmb4CGE)
 
- * [Managing services with systemd]()
+ * [Linux Permissions Overview](https://youtu.be/AB_f0d41Fmw)
 
- * [Networking]()
+ * [Managing services with systemd](https://youtu.be/zgu71E8dNpM)
 
- * [OpenSSH Overview]()
+ * [Networking](https://youtu.be/RQMWzM7-VjQ)
 
- * [Other Flavors of Ubuntu]()
+ * [OpenSSH Overview](https://youtu.be/NwmFdkF_ntU)
+
+ * [Other Flavors of Ubuntu](https://youtu.be/A9hOMfe3E20)
+
+* [Closing comments](https://youtu.be/qqsACOTfFpw)
 
 ---------
 
@@ -254,6 +258,8 @@ Taken from [Linux Kernel Archives](https://www.kernel.org/linux.html)
 [LPIC-1: Linux Professional Institute Certification 1](https://www.youtube.com/playlist?list=PLtGnc4I6s8dvO8uBaSn1udaBNhg0SO4W2)
 
 
+
+
 -----
 
 ## Corey Schafer
@@ -288,103 +294,103 @@ Taken from [Linux Kernel Archives](https://www.kernel.org/linux.html)
 
 [The Linux Shell - 2016 - Tutorials](https://www.youtube.com/playlist?list=PLcUid3OP_4OV46dBG6R2AvV_-QyB61WRH)
 
-* What is the Linux Shell tutorial
+* [What is the Linux Shell tutorial](https://youtu.be/D5pthJ8He4I)
 
-* BASH vs ZSH Linux Shell Tutorial
+* [BASH vs ZSH](https://youtu.be/_DiEbmg3lU8)
 
-* Writing your First Shell Script for Linux Tutorial
+* [Writing your First Shell Script](https://youtu.be/eiBVlxxu3so)
 
-* User Input Linux Shell Script Tutorial
+* [User Input](https://youtu.be/hSM8-gBIWuk)
 
-* Variables in the Linux Shell Script Tutorial
+* [Variables](https://youtu.be/_po5AsMlUpk)
 
-* Linux Shell Script Tutorial the Echo Command
+* [The Echo Command](https://youtu.be/yCP-_e72AhQ)
 
-* History in the Linux Shell Script Tutorial
+* [History](https://youtu.be/K3GSykThDt8)
 
-* Create a Folder in the Linux Shell Script Tutorial Directory
+* [Create a Folder](https://youtu.be/5Wgf-X40pAA)
 
-* Moving Around the Linux Shell Script Tutorial Change Directory Folder
+* [Moving Around and Change Directory Folder](https://youtu.be/18ENobcmfIc)
 
-* List Files in the Linux Shell Script Tutorial Directory and Folder
+* [List Files in the Directory and Folder](https://youtu.be/KC2JeArmo4w)
 
-* Clearing the Screen in the Linux Shell Scripting tutorial
+* [Clearing the Screen](https://youtu.be/UyRIKeYljlE)
 
-* GREP Basics Part 1 Linux Shell Script Tutorial
+* [GREP Basics Part 1](https://youtu.be/ckzN9P9zBhM)
 
-* GREP Basics Part 2 Linux Shell Script Tutorial
+* [GREP Basics Part 2](https://youtu.be/hcIryngJ2dw)
 
-* GREP Basics Part 3 Counting Linux Shell Script Tutorial
+* [GREP Basics Part 3](https://youtu.be/-TGlsgMttd4)
 
-* Count Words Lines and Character in a file Linux Shell Script Tutorial
+* [Count Words Lines and Character in a file](https://youtu.be/wRcbK_VfLqw)
 
-* Putting Processes in the Background Part 1 Linux Shell Script Tutorial
+* [Putting Processes in the Background Part 1](https://youtu.be/B4p-0YkbD_0)
 
-* Piping Linux Shell Script Tutorial
+* [Putting Processes in the Background Part 2](https://youtu.be/c8tFd-pWblA)
 
-* Sleeping in Linux Shell Script Tutorial
+* [Piping](https://youtu.be/F-TtA8GnKr8)
 
-* Putting Processes in the Background Part 2 Linux Shell Script Tutorial
+* [Sleeping](https://youtu.be/RnJY0GMtUvg)
 
-* Multiple Commands on One Line Linux Shell Script Tutorial
+* [Multiple Commands on One Line](https://youtu.be/1ydKTbX9ZJs)
 
-* Functions in the Linux Shell Script Tutorial
+* [Functions](https://youtu.be/iKCXWzQSqvQ)
 
-* Parameters Arguments Linux Shell Script Tutorial
+* [Parameters Arguments](https://youtu.be/gWmh4aWMZhk)
 
-* What Function am I Running Linux Shell Script Tutorial
+* [What Function am I Running](https://youtu.be/aOrJFmUa-WM)
 
-* Passing Variables to Functions in the Linux Shell Script Tutorial
+* [Passing Variables to Functions](https://youtu.be/Pio-HPT67zc)
 
-* Global and Local Variables in the Linux Shell Script Tutorial
+* [Global and Local Variables](https://youtu.be/d0QcN_ZgY8c)
 
-* Removing Spaces from File Names in the Linux Shell Script Tutorial Rename
+* [Removing Spaces from File Names - Rename](https://youtu.be/nLl5LyIUc1Y)
 
-* Removing Spaces from File Names with SED Linux Shell Script Tutorial
+* [Removing Spaces from File Names with SED](https://youtu.be/tvjIcs-WLew)
 
-* The Uname Command for System Info Linux Shell Script Tutorial
+* [The Uname Command for System Info](https://youtu.be/j2VZ7BXtAHc)
 
-* CPU Information Linux Shell Script Tutorial
+* [CPU Information](https://youtu.be/khQRVN1JZrg)
 
-* Check RAM Memory Linux Shell Script Tutorial
+* [Check RAM Memory](https://youtu.be/wQBQ1MV9F0o)
 
-* Mounting Windows Partition that is in hibernation or fast restart in Linux Tech Tip
+* [Mounting Windows Partition that is in hibernation or fast restart in Linux Tech Tip](https://youtu.be/_WpApfxrFyQ)
 
-* Get Your IP Local Address Ifconfig Linux Shell Script Tutorial
+* [Get Your IP Local Address - Ifconfig](https://youtu.be/dNqd8JeAJDE)
 
-* Blocking IP addresses with ARP in the Linux Shell Script tutorial
+* [Blocking IP addresses with ARP](https://youtu.be/RC2kpbKyYu4)
 
-* Network Info Ifconfig Linux Shell Script Tutorial
+* [Network Info Ifconfig](https://youtu.be/pIcojvIqnLo)
 
-* Linux Shell Shortcut Keys Tech Tip
+* [Shortcut Keys Tech Tip](https://youtu.be/YXIMjzGJcNc)
 
-* Sorting Number is the Linux Shell Script Tutorial
+* [Sorting Number](https://youtu.be/go4VmTBrNJY)
 
-* Hard Drive Info in the Linux Shell tutorial
+* [Hard Drive Info](https://youtu.be/m37MPsuGAFU)
 
-* Prepend Text to a File output Linux Shell Script tutorial
+* [Prepend Text to a File output](https://youtu.be/8gakXUTb2BY)
 
-* Start Wireshark in Capture mode Linux Shell Tutorial
+* [Start Wireshark in Capture mode](https://youtu.be/CBYofNN6ECo)
 
-* Make Your Own Linux Shell Commands with Alias Shell Tutorial
+* [Make Your Own Linux Shell Commands with Alias](https://youtu.be/8-tdJC02I5Q)
 
-* Make Your Own Linux Shell Commands with Functions Shell Tutorial
+* [Make Your Own Linux Shell Commands with Functions](https://youtu.be/5fCvgWpozAM)
 
-* Where to Place your Linux Shell Scripts Tutorial
+* [Where to Place your Scripts](https://youtu.be/7pOvgwmce0k)
 
-* Random Password Generator Linux Shell Script Tutorial
+* [Random Password Generator](https://youtu.be/HEohR7b-fdE)
 
-* Working with Delimiters in the Linux Shell Scripting tutorial
+* [Working with Delimiters](https://youtu.be/1AOhOkWa4wU)
 
-* GUI Dialogs with your Linux Shell Script tutorial
+* [GUI Dialogs](https://youtu.be/AEkx4dsom_I)
 
-* Zenity Dialog for your Linux Shell Script GUI tutorial
+* [Zenity Dialog for your Linux Shell Script GUI](https://youtu.be/o8naq-4V1B0)
 
-* ncurses Dialogs for your Linux Shell Script tutorial
+* [ncurses Dialogs for your Linux Shell Script](https://youtu.be/A_QErp5C-z0)
 
-* Custom File Selector in a Linux Shell Script tutorial Part 1
+* [Custom File Selector Part 1](https://youtu.be/jeq161yD8tk)
 
-* Custom File Selector in a Linux Shell Script tutorial Part 2 
+* [Custom File Selector Part 2](https://youtu.be/cmvecvD2DLY)
 
 ---
 
@@ -402,23 +408,25 @@ Bryan discusses how you can run multiple terminal (shell, command line, etc.) ap
 
 [Command Line Power User](https://www.youtube.com/playlist?list=PLu8EoSxDXHP7tXPJp5ZmUpuT7sFvrswzf)
 
-* Command Line Power User - Free Video Series
+* [Command Line Basics](https://youtu.be/DP218aBHm1Q)
 
-* Command Line Basics
+* [Installing iTerm or Cygwin](https://youtu.be/jnLA6yAZkaY)
 
-* Installing ZSH Custom Terminal Colours
+* [Installing ZSH](https://youtu.be/IVgo5msaTlo)
 
-* Pimp your terminal with Custom ZSH Themes & Prompts
+* [Installing ZSH Custom Terminal Colors](https://youtu.be/0P9FWbhopTQ)
 
-* Learning & Discovering ZSH Features
+* [Pimp your terminal with Custom ZSH Themes & Prompts](https://youtu.be/XSeO6nnlWHw)
 
-* Advanced History with ZSH
+* [Learning & Discovering ZSH Features](https://youtu.be/4q3eO17eEK4)
 
-* Getting the most out of ZSH with Plugins
+* [Advanced History with ZSH](https://youtu.be/s_h3NrrtETA)
 
-* Using z to jump to "frecent" folders
+* [Getting the most out of ZSH with Plugins](https://youtu.be/JsLHUSlwJBA)
 
-* Better deletion of files & folders with trash
+* [Using z to jump to "frecent" folders](https://youtu.be/qbNn5zJLZU0)
+
+* [Better deletion of files & folders with trash](https://youtu.be/dPYm0tb25O4)
 
 -----
 
