@@ -12,6 +12,23 @@
 [Introduction to Command Line](https://www.youtube.com/playlist?list=PLvifRcqOOwF9PznrFzbysm0tTxgOOcGTx)
 (Pro grade)
 
+[Directory Operations: pwd, cd, ls, mkdir, rmdir, TAB autocomplete](https://youtu.be/sHGoJsAEpsM)
+
+[File Operations 1: touch, nano, wc, man](https://youtu.be/Xe72WbxaT8k)
+
+[File Operations 2: touch, nano, wc, man](https://youtu.be/_4wO_0m-UMs)
+
+[Finding Files: locate, find, which](https://youtu.be/_ZVCbIpHWmE)
+
+[Redirection and Pipes: grep, whoami, |, cut](https://youtu.be/Z7afaRSVJ6I)
+
+[Processes: Ctrl-C {kill}, yes, Ctrl-Z {suspend}https://youtu.be/AZeFiRK8YnM, jobs, fg, bg, ps, kill, top]()
+
+[Users: whoami, /etc/passwd, /etc/shadow, su, sudo](https://youtu.be/788Q8ighwd8)
+
+[File Permissions: groups, chown, chgrp, chmod](https://youtu.be/7qppegxHG7k)
+
+
 [Linux Command review](https://www.youtube.com/playlist?list=PLvifRcqOOwF9anz3YfdeZsaC_YGbyiUkN)
 (Pro grade)
 
