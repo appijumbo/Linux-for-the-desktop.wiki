@@ -22,7 +22,7 @@
 
 [Redirection and Pipes: grep, whoami, |, cut](https://youtu.be/Z7afaRSVJ6I)
 
-[Processes: Ctrl-C {kill}, yes, Ctrl-Z {suspend}https://youtu.be/AZeFiRK8YnM, jobs, fg, bg, ps, kill, top]()
+[Processes: Ctrl-C {kill}, yes, Ctrl-Z {suspend}](https://youtu.be/AZeFiRK8YnM)
 
 [Users: whoami, /etc/passwd, /etc/shadow, su, sudo](https://youtu.be/788Q8ighwd8)
 
