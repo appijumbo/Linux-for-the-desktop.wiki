@@ -32,6 +32,10 @@
 [Linux Command review](https://www.youtube.com/playlist?list=PLvifRcqOOwF9anz3YfdeZsaC_YGbyiUkN)
 (Pro grade)
 
+[ifconfig, ethtool, arp, netstat](https://youtu.be/511onkvdmUg)
+
+[wget, ssh, nc](https://youtu.be/vxFjGuBej9g)
+
 ------
 
 Linux Leech
