@@ -42,6 +42,62 @@ Linux Leech
 
 [Linux Command Line Basics](https://www.youtube.com/playlist?list=PLCAF7D691FFA25555)
 
+[pwd](https://youtu.be/sqYUYHn-HKg)
+
+[cd](https://youtu.be/L8fD7KS9fGA)
+
+[ls](https://youtu.be/rWJrWWOpTkE)
+
+[cat](https://youtu.be/SDuNvlmTQS8)
+
+[redirection](https://youtu.be/dXxBJ94D_0g)
+
+[mkdir](https://youtu.be/1v6bAz3Spg4)
+
+[rm and rmdir](https://youtu.be/BRkhwBexCuM)
+
+[cp](https://youtu.be/5YgIflLST4Q)
+
+[mv](https://youtu.be/Uox5X8O2Pdk)
+
+[less](https://youtu.be/ZQTt0LEoj3k)
+
+[file](https://youtu.be/E-SPhtL-jTM)
+
+[dealing with spaces commands](https://youtu.be/lV3npHBt1xA)
+
+[wildcards](https://youtu.be/FqrYjWN0TZ0)
+
+[wildcard character classes](https://youtu.be/QrkH-xwh1fI)
+
+[head](https://youtu.be/AB8FaKP-KnA)
+
+[pipes](https://youtu.be/9gSPo-9mLOs)
+
+[sort](https://youtu.be/zxa94LLhLJI)
+
+[Uniq utility](https://youtu.be/VRrd9ErU13w)
+
+[Permissions explained- symbolic permissions and chmod - part 1](https://youtu.be/OOhrUcm0Chc)
+
+[Permissions explained - part 2 directory permissions](https://youtu.be/481qUGt8pe4)
+
+[Permissions explained part 3 - octal and numerical permissions](https://youtu.be/nd2OJEFMdho)
+
+[Command substitution in Linux using backticks](https://youtu.be/VOOeXV4HYSA)
+
+[Nesting backticks Linux command substitution](https://youtu.be/T6C8sPB3pek)
+
+[Linux command substitution and nested substitution](https://youtu.be/hMGHqDz6fPc)
+
+[aliases in BASH](https://youtu.be/J8nGqkUJMxU)
+
+[save your BASH aliases](https://youtu.be/UBzFWyUF77s)
+
+[Redirect terminal output to another terminal](https://youtu.be/YU4pP3cKl7w)
+
+[CRON - task scheduling in Linux](https://youtu.be/ljgvo2jM234)
+
 ------
 
 ## Introducing Unix
