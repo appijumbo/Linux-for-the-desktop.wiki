@@ -15,58 +15,81 @@ All of these apps can be installed on Windows or Mac and you can gain competency
 
   A reliable email client. This can be [themed in Linux to look more modern.](http://www.omgubuntu.co.uk/2017/04/a-modern-thunderbird-theme-font)
 
-* [Telegram: Communications tool](https://telegram.org/) 
+* [Telegram](https://telegram.org/) 
 
   Messenger app (very popular with Linux users)
 
-* [Audacity: Audio editing tool](http://www.audacityteam.org/) 
+* [Audacity](http://www.audacityteam.org/) 
 
   Recording and editing audio
+
+* [SmPlayer](http://www.smplayer.info/en/info)
  
-* [Inkscape: vector graphics tool](https://inkscape.org/en/) 
+* [Inkscape](https://inkscape.org/en/) 
+   
+  vector graphics tool
 
-  Vector graphics editor, for engineers and logo creators alike
-
-* [Gimp: Image editing tool](https://www.gimp.org/)  
+* [Gimp](https://www.gimp.org/)  
 
   A powerful image editor, with many plug-ins an filters available
 
-* [Krita: Digital painting and image editing tool](https://krita.org/en/)  
+* [Krita](https://krita.org/en/)  
 
-  Painting program, very popular with professional artists
+  Digital painting program, very popular with professional artists
 
-* [Kdenlive: video editor](https://kdenlive.org/) 
+* [Kdenlive](https://kdenlive.org/) 
 
-  very popular with Linux you-tubers
+  Video editor very popular with Linux you-tubers
 
-* [Shotcut: Video editor](https://www.shotcutapp.com/) Video editor
+* [Shotcut](https://www.shotcutapp.com/) Video editor
 
-* [Handbrake: Video compression and re-formatting tool](https://handbrake.fr/) 
+  Video editor with a Mac FCPX look and feel
 
-* [TurboCash: Accountancy Software](http://www.turbocashuk.com/index.html)
+* [Handbrake](https://handbrake.fr/)
 
-* [GnuCash: Accountancy Software](http://www.gnucash.org/)
+  Video compression and re-formatting tool
 
-* [Frinika: Music creation tool](http://www.frinika.com/)
+* [TurboCash](http://www.turbocashuk.com/index.html)
 
-* [LMMS: Music creation tool](https://lmms.io/)
+  Accountancy Software
 
-* [KNIME: Business Analytics Platform](https://www.knime.com/downloads)
-  [Note: You don't need to register, just click No.2 'Download' button option)
+* [GnuCash](http://www.gnucash.org/)
 
-* [BRL-CAD : Solid Geometry modelling system](http://brlcad.org/)
+  Accountancy Software
 
-* [FreeCAD: 3D modeling tool](https://www.freecadweb.org/)
+* [Frinika](http://www.frinika.com/)
 
-* [SugarCRM: Business marketing tool](https://www.sugarcrm.com/download)
+  Music creation tool
 
-* [SageMath: mathematics software](http://www.sagemath.org/index.html)
+* [LMMS](https://lmms.io/)
 
-* [scilab: numerical computation](http://www.scilab.org/en)
+  Music creation tool
 
-  for engineering and scientific applications
+* [KNIME](https://www.knime.com/downloads)
 
-* [Gantt Project: Project management tool](http://www.ganttproject.biz/)
+  [Business Analytics Platform)
+
+* [BRL-CAD](http://brlcad.org/)
+
+  Solid Geometry modelling system
+
+* [FreeCAD](https://www.freecadweb.org/)
+
+  3D modelling tool
+
+* [SugarCRM](https://www.sugarcrm.com/download)
+
+  Business marketing tool
+
+* [SageMath](http://www.sagemath.org/index.html)
+
+* [Scilab: numerical computation](http://www.scilab.org/en)
+
+   mathematics software for engineering and scientific applications
+
+* [Gantt Project](http://www.ganttproject.biz/)
+
+  Project management tool
 
 
 If you are a complete newcomer to Linux I suggest you **don't delve deep into Linux until you have tried out some of this software such as** 
