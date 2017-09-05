@@ -5,27 +5,51 @@ If you find you really need to use Windows based software checkout ["How do I ru
 
 All of these apps can be installed on Windows or Mac and you can gain competency and confidence in them before you transition to the Linux desktop.
 
-* [LibreOffice](https://www.libreoffice.org/) A professional office suite, used by governments and businesses around the world
+* [LibreOffice](https://www.libreoffice.org/) A professional office suite, used by governments eg UK and businesses around the world
 
-* [Blender](https://www.blender.org/) An extremely powerful 3D creation suite for animation, simulation video editing game creation etc.
+* [Blender: used to make Hollywood cartoons, edit videos, games, model atstrophysics and cars!](https://www.blender.org/)
 
-* [Thunderbird](https://www.mozilla.org/en-US/thunderbird/) A reliable email client. This can be [themed in Linux to look more modern.](http://www.omgubuntu.co.uk/2017/04/a-modern-thunderbird-theme-font)
+* [Thunderbird: email client](https://www.mozilla.org/en-US/thunderbird/) A reliable email client. This can be [themed in Linux to look more modern.](http://www.omgubuntu.co.uk/2017/04/a-modern-thunderbird-theme-font)
 
-* [Telegram](https://telegram.org/) Messenger app (very popular with Linux users)
+* [Telegram: Communications tool](https://telegram.org/) Messenger app (very popular with Linux users)
 
-* [Audacity]() For multi-track recording and editing audio
+* [Audacity: Audio editing tool]() For multi-track recording and editing audio
 
-* [Inkscape](https://inkscape.org/en/) Vector graphics editor, for engineers and logo creators alike
+* [Inkscape: vector graphics tool](https://inkscape.org/en/) Vector graphics editor, for engineers and logo creators alike
 
-* [Gimp](https://www.gimp.org/)  A powerful image editor, with many plug-ins an filters available
+* [Gimp: Image editing tool](https://www.gimp.org/)  A powerful image editor, with many plug-ins an filters available
 
-* [Krita](https://krita.org/en/)  Painting program, very popular with professional artists
+* [Krita: Digital painting and image editing tool](https://krita.org/en/)  Painting program, very popular with professional artists
 
-* [Kdenlive](https://kdenlive.org/) Video editor, very popular with Linux youtubers
+* [Kdenlive: video editor](https://kdenlive.org/) Video editor, very popular with Linux youtubers
 
-* [Shotcut](https://www.shotcutapp.com/) Video editor
+* [Shotcut: Video editor](https://www.shotcutapp.com/) Video editor
 
-* [Handbrake](https://handbrake.fr/) Video compression and conversion
+* [Handbrake: Vidoe compression and re-formatting tool](https://handbrake.fr/) Video compression and conversion
+
+* [TurboCash: Accountancy Software](http://www.turbocashuk.com/index.html)
+
+* [GnuCash: Accountancy Software](http://www.gnucash.org/)
+
+* [Frinika: Music creation tool](http://www.frinika.com/)
+
+* [LMMS: Music creation tool](https://lmms.io/)
+
+* [KNIME: Business Analytics Platform](https://www.knime.com/products)
+
+* [BRL-CAD : Solid Geometry modeling system](http://brlcad.org/)
+
+* [FreeCAD: 3D modeling tool](https://www.freecadweb.org/)
+
+* [SugarCRM: Business marketing tool](https://www.sugarcrm.com/download)
+
+* [SageMath: mathematics software](http://www.sagemath.org/index.html)
+
+* [scilab: numerical computation for engineering and scientific applications](http://www.scilab.org/en)
+
+* [pdf Creator: a pdf tool...suprizingly!](http://www.pdfforge.org/pdfcreator)
+
+* [Gantt Project: Project management tool](http://www.ganttproject.biz/)
 
 
 If you are a complete newcomer to Linux I suggest you **don't delve deep into Linux until you have tried out some of this software such as** 
