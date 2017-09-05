@@ -190,7 +190,7 @@ And if you _really_ want to have a good look at different desktops Linux youtube
 
 I would suggest you at least become aware the [KDE](https://www.kde.org/) community and the [Gnome](https://www.gnome.org/foundation/) (pronounced g-nome) Foundation.
 
-Both have a big influence of free and open source software movement.
+Both have a massive influence on the free and open source software (FOSS) movement.
 
 ----
 
