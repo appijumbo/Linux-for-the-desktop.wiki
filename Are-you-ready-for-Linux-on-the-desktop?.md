@@ -7,37 +7,37 @@ All of these apps can be installed on Windows or Mac and you can gain competency
 
 * [LibreOffice: A professional office suite](https://www.libreoffice.org/) 
 
-used by governments eg UK and businesses around the world
+  used by governments eg UK and businesses around the world
 
 * [Blender: A 3d creation tool](https://www.blender.org/) 
 
-used to make Hollywood cartoons, edit videos, games, model astrophysics and cars!]
+  used to make Hollywood cartoons, edit videos, games, model astrophysics and cars!]
 
 * [Thunderbird: email client](https://www.mozilla.org/en-US/thunderbird/) 
 
-A reliable email client. This can be [themed in Linux to look more modern.](http://www.omgubuntu.co.uk/2017/04/a-modern-thunderbird-theme-font)
+  A reliable email client. This can be [themed in Linux to look more modern.](http://www.omgubuntu.co.uk/2017/04/a-modern-thunderbird-theme-font)
 
 * [Telegram: Communications tool](https://telegram.org/) 
 
-Messenger app (very popular with Linux users)
+  Messenger app (very popular with Linux users)
 
 * [Audacity: Audio editing tool]() For multi-track recording and editing audio
 
 * [Inkscape: vector graphics tool](https://inkscape.org/en/) 
 
-Vector graphics editor, for engineers and logo creators alike
+  Vector graphics editor, for engineers and logo creators alike
 
 * [Gimp: Image editing tool](https://www.gimp.org/)  
 
-A powerful image editor, with many plug-ins an filters available
+  A powerful image editor, with many plug-ins an filters available
 
 * [Krita: Digital painting and image editing tool](https://krita.org/en/)  
 
-Painting program, very popular with professional artists
+  Painting program, very popular with professional artists
 
 * [Kdenlive: video editor](https://kdenlive.org/) 
 
-very popular with Linux you-tubers
+  very popular with Linux you-tubers
 
 * [Shotcut: Video editor](https://www.shotcutapp.com/) Video editor
 
