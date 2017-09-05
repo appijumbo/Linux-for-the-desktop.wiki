@@ -137,7 +137,7 @@ Tip: When using open source tool, check their licences and the creators values a
 
 The first entirely free as in cost and open source is [Debian](https://www.debian.org/). Founded by the late [Ian Murdock](https://en.wikipedia.org/wiki/Ian_Murdock) it is still one of and arguably the most important distributions  (the Linux name for versions) of Linux today. It is what [Ubuntu](https://www.ubuntu.com/) is based on.
 
-The other big version of Linux created in the 90's is call [Red Hat](https://www.redhat.com/en) This used to be free as in cost but now you pay for. However you can get Red Hat for free by getting either [CentOS(https://www.centos.org/) or [Fedora](https://getfedora.org/). But worry not, thanks to the enterprise version for businesses the Red Hat corporation itself is now worth several billion dollars! 
+The other big version of Linux created in the 90's is call [Red Hat](https://www.redhat.com/en) This used to be free as in cost but now you pay for. However you can get Red Hat for free if your a hoe or small scale user by getting either [CentOS](https://www.centos.org/) or [Fedora](https://getfedora.org/). But worry not, thanks to the enterprise version for businesses the Red Hat corporation itself is now worth several billion dollars! 
 
 ----
 
