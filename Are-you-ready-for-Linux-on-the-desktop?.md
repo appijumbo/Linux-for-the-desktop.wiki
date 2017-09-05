@@ -66,8 +66,6 @@ All of these apps can be installed on Windows or Mac and you can gain competency
 
   for engineering and scientific applications
 
-* [pdf Creator: a pdf tool...suprizingly!](http://www.pdfforge.org/pdfcreator)
-
 * [Gantt Project: Project management tool](http://www.ganttproject.biz/)
 
 
