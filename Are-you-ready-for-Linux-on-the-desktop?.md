@@ -51,9 +51,10 @@ All of these apps can be installed on Windows or Mac and you can gain competency
 
 * [LMMS: Music creation tool](https://lmms.io/)
 
-* [KNIME: Business Analytics Platform](https://www.knime.com/products)
+* [KNIME: Business Analytics Platform](https://www.knime.com/downloads)
+  [Note: You don't need to register, just click No.2 'Download' button option)
 
-* [BRL-CAD : Solid Geometry modeling system](http://brlcad.org/)
+* [BRL-CAD : Solid Geometry modelling system](http://brlcad.org/)
 
 * [FreeCAD: 3D modeling tool](https://www.freecadweb.org/)
 
