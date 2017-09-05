@@ -84,11 +84,7 @@ Because changing from Windows to Linux means **there will be some programs you m
 
 ## Are you sceptical about Open source, worried if its safe?
 
-Without getting into a long discussion on the topic there are a number of well known examples of open source and free software source. Probably the easiest one to mention is Wikipedia, which comes from the [Wikimedia Foundation](https://wikimediafoundation.org/wiki/Home) 
-> "...a non-profit charitable organization dedicated to encouraging the growth, development and distribution of free, multilingual, educational content..."
-
-The majority of the internet is based on open source standards and open source software. Linux is now essentially the de-facto operating system of choice for websites, supercomputer and mobile.
-Databases are almost all open source. So essentially virtually all your interactions with websites or web technology use open source software.
+Without getting into a long discussion on the topic there are a number of well known examples of open source and free software source. Probably the easiest one to mention is the internet itself which is based on open source standards and open source software. Linux is now essentially the de-facto operating system of choice for websites, supercomputer and mobile. Moreover the databases that hold our personal information are all open source. Essentially virtually all your interactions with websites or web technology use open source software.
 
 People are motivated by all sorts of factors but to give you an idea of these unsung heroes here is a post on the Audacity audio editors home page in late 2017
 
