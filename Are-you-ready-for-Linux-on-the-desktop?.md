@@ -24,7 +24,25 @@ All of these apps can be installed on Windows or Mac and you can gain competency
   Recording and editing audio
 
 * [SmPlayer](http://www.smplayer.info/en/info)
+
+  Plays all audio and video formats with support for Chromecast
+
+* [Firefox](https://www.mozilla.org/en-GB/firefox/new/)
  
+  Web Browser 
+
+* [Quipzilla / Falkon](https://qupzilla.com/)
+
+  A simple web browser, uses Googles browser engine. Recently re-named Falkon
+
+* [Chromium](https://www.chromium.org/getting-involved/download-chromium)
+
+  Googles open source version of their Chrome web browser
+
+* [Brave](https://brave.com/index/)
+
+  a web browser that automaticity blocks trackers that slow you up, use bandwidth, and invade privacy
+
 * [Inkscape](https://inkscape.org/en/) 
    
   vector graphics tool
