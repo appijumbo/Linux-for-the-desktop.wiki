@@ -85,7 +85,7 @@ All of these apps can be installed on Windows or Mac and you can gain competency
 
 * [KNIME](https://www.knime.com/downloads)
 
-  [Business Analytics Platform)
+  Business Analytics Platform
 
 * [BRL-CAD](http://brlcad.org/)
 
