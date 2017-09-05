@@ -62,6 +62,28 @@ Because changing from Windows to Linux means **there will be some programs you m
 
 ----
 
+## Are you sceptical about Open source, worried if its safe?
+
+Without getting into a long discussion on the topic there are a number of well known examples of open source and free software source. Probably the easiest one to mention is Wikipedia, which comes from the [Wikimedia Foundation](https://wikimediafoundation.org/wiki/Home) 
+> "...a nonprofit charitable organization dedicated to encouraging the growth, development and distribution of free, multilingual, educational content..."
+
+The other is Linux or more accurately using its fully correct, but somewhat awkward name, GNU/Linux.
+
+The 'GNU' part comes from the [GNU operating system](https://www.gnu.org/gnu/gnu.html) which was started by Richard Stallman who now heads the Free Software Foundation. Arguably its biggest achievement was the creation of the [GPL licence](https://www.gnu.org/licenses/licenses.en.html) which (in a non-legal simplified form) ostensibly says that you can use software as you like and charge money if you wish (though most don't) however whatever changes and additions you make to the software you must give them back to the project for free so the entire community may benefit.  
+
+In 1991 [Linus Trovalds](https://en.wikipedia.org/wiki/Linus_Torvalds) created a new operating system 'brain' called a kernel just to learn about operating systems as any young software engineering student might. Realising he couldn't compete with the 'big boys' of the time and sell it, he decided to make his software available under the GPL licence to encourage others to contribute. This also meant that the GNU project who had made lots of software, but lacked a 'kernel' (the brain of an operating system) could use Linux.
+
+A new operating system, GNU/Linux was born!
+
+A simplified analogy but one might think of Richard Stallman as the philosopher and Linus Torvals as the pragmatist.
+
+
+
+During the 1990's various groups realised the power of this free software but knew that in a capitalistic setting 'free' wasnt attractive. A new name was created 'Open Source' which eventually lead to the creation of the [Open Source initiative](https://opensource.org/licenses)
+
+
+----
+
 ## Do you know what a desktop is?
 
 One of the key differences between Windows/Mac and Linux is that in the Linux world there are many desktops to choose from. In the Windows world you have a choice of precisely 1 ! In fact its hard for people to understand what a desktop is because they have never had the choice. The desktop is basically the thing you see on the screen, the graphical user interface. The underlying operating system isn't the pretty colors, or the spinning windows and icons, that's the desktop.
