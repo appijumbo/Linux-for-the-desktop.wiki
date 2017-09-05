@@ -206,9 +206,7 @@ This comes in four desktop flavours and if your a traditional Windows 7 person g
 A fantastic version of Linux, which features a 'software boutique' which is a great place to learn about the quality Linux software.
 
 
-## Just want to know which one to pick ?
-
-## ****If your completely unsure, just pick [Linux Mint Cinnamon](http://blog.linuxmint.com/?p=3289) for now.****
+## Just want to know which Linux version to pick ? If your completely unsure, just pick [Linux Mint Cinnamon](http://blog.linuxmint.com/?p=3289) for now.
 
 -----
 
