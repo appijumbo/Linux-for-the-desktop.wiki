@@ -65,9 +65,14 @@ Because changing from Windows to Linux means **there will be some programs you m
 ## Are you sceptical about Open source, worried if its safe?
 
 Without getting into a long discussion on the topic there are a number of well known examples of open source and free software source. Probably the easiest one to mention is Wikipedia, which comes from the [Wikimedia Foundation](https://wikimediafoundation.org/wiki/Home) 
-> "...a nonprofit charitable organization dedicated to encouraging the growth, development and distribution of free, multilingual, educational content..."
+> "...a non-profit charitable organization dedicated to encouraging the growth, development and distribution of free, multilingual, educational content..."
 
-The other is Linux or more accurately using its fully correct, but somewhat awkward name, GNU/Linux.
+The majority of the internet is based on open source standards and open source software. Linux is now essentially the de-facto operating system of choice for websites, supercomputer and mobile.
+Databases are almost all open source. So essentially virtually all your interactions with websites or web technology use open source software.
+
+### Why is Linux so popular and 'free'
+
+Well to begin with Linux or more accurately using its fully correct but somewhat awkward name, GNU/Linux isn't always free as in cost, but is alwways free as in you can look at the code. However for the typical home or small business user it is free as in cost.
 
 The 'GNU' part comes from the [GNU operating system](https://www.gnu.org/gnu/gnu.html) which was started by Richard Stallman who now heads the Free Software Foundation. Arguably its biggest achievement was the creation of the [GPL licence](https://www.gnu.org/licenses/licenses.en.html) which (in a non-legal simplified form) ostensibly says that you can use software as you like and charge money if you wish (though most don't) however whatever changes and additions you make to the software you must give them back to the project for free so the entire community may benefit.  
 
@@ -77,10 +82,18 @@ A new operating system, GNU/Linux was born!
 
 A simplified analogy but one might think of Richard Stallman as the philosopher and Linus Torvals as the pragmatist.
 
+During the 1990's various groups realised the power of this free software but knew that in a capitalistic setting 'free' wasn't attractive. A new name was created 'Open Source' which eventually lead to the creation of the [Open Source initiative](https://opensource.org/licenses). There are now some 70+ different open source licences, not just the original GPL.
 
 
-During the 1990's various groups realised the power of this free software but knew that in a capitalistic setting 'free' wasnt attractive. A new name was created 'Open Source' which eventually lead to the creation of the [Open Source initiative](https://opensource.org/licenses)
+Debian vs Red Hat
 
+The first entirley free as in cost and open source is [Debian](). Founded by the late [Ian Murdock](https://en.wikipedia.org/wiki/Ian_Murdock) it is still one of and arguably the most important distributions  (the GNU/Linux name for versions) of GNU/Linux today. It is what [Ubuntu]() is based on.
+
+The other big version of Linux created in the 90's is call [Red Hat](https://www.redhat.com/en) This used to be free as in cost but now you pay for. However you can get Red Hat for free by getting either [CentOS(https://www.centos.org/) or [Fedora](https://getfedora.org/). Indeed the Red Hat corporation itself is now worth several billion dollars! 
+
+The Linux kernel, the brain of Linux, is now developed by many well known large companies (even Microsoft these days) who all contribute code and pay money into the [Linux Foundation](https://www.linuxfoundation.org/) which is how Linus and others are employed.
+
+From now on Linux will be used not GNU/Linux because, frankly, whilst GNU/Linux is the politically correct name, isn't going to win any marketing competitions. (side note the original name Linus Torvals gave Linux was 'Freax' meaning Free and Unix, until his friends insisted it was a marketing dead end as its sounded like 'freak' as in weird !) 
 
 ----
 
