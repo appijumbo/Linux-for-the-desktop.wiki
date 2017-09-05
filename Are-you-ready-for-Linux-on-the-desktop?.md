@@ -21,11 +21,11 @@ All of these apps can be installed on Windows or Mac and you can gain competency
 
 * [Krita: Digital painting and image editing tool](https://krita.org/en/)  Painting program, very popular with professional artists
 
-* [Kdenlive: video editor](https://kdenlive.org/) Video editor, very popular with Linux youtubers
+* [Kdenlive: video editor](https://kdenlive.org/) very popular with Linux you-tubers
 
 * [Shotcut: Video editor](https://www.shotcutapp.com/) Video editor
 
-* [Handbrake: Vidoe compression and re-formatting tool](https://handbrake.fr/) Video compression and conversion
+* [Handbrake: Video compression and re-formatting tool](https://handbrake.fr/) 
 
 * [TurboCash: Accountancy Software](http://www.turbocashuk.com/index.html)
 
