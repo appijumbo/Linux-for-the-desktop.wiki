@@ -22,10 +22,7 @@ All of these apps can be installed on Windows or Mac and you can gain competency
   Messenger app (very popular with Linux users)
 
 * [Audacity: Audio editing tool](http://www.audacityteam.org/) 
- For multi-track recording and editing audio
-
-This gives you an idea of some people's dedication to free open source software 
-
+  For multi-track recording and editing audio
  
 * [Inkscape: vector graphics tool](https://inkscape.org/en/) 
 
@@ -67,7 +64,7 @@ This gives you an idea of some people's dedication to free open source software
 
 * [scilab: numerical computation](http://www.scilab.org/en)
 
-for engineering and scientific applications
+  for engineering and scientific applications
 
 * [pdf Creator: a pdf tool...suprizingly!](http://www.pdfforge.org/pdfcreator)
 
