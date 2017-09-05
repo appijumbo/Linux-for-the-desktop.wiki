@@ -101,9 +101,11 @@ All of these apps can be installed on Windows or Mac and you can gain competency
 
 * [SageMath](http://www.sagemath.org/index.html)
 
-* [Scilab: numerical computation](http://www.scilab.org/en)
+  A FOSS mathematical modelling alternative to Magma, Maple, Mathematica and Matlab
 
-   mathematics software for engineering and scientific applications
+* [Scilab](http://www.scilab.org/en)
+
+  Numerical computation tool for engineering and scientific applications
 
 * [Gantt Project](http://www.ganttproject.biz/)
 
