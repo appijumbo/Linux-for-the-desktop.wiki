@@ -208,7 +208,7 @@ A fantastic version of Linux, which features a 'software boutique' which is a gr
 
 ## Just want to know which one to pick ?
 
-**If your completely unsure, just pick [Linux Mint Cinnamon](http://blog.linuxmint.com/?p=3289) for now.**
+## ****If your completely unsure, just pick [Linux Mint Cinnamon](http://blog.linuxmint.com/?p=3289) for now.****
 
 -----
 
