@@ -5,9 +5,9 @@ If you find you really need to use Windows based software checkout ["How do I ru
 
 All of these apps can be installed on Windows or Mac and you can gain competency and confidence in them before you transition to the Linux desktop.
 
-* [LibreOffice](https://www.libreoffice.org/) A professional office suite, used by governments eg UK and businesses around the world
+* [LibreOffice: A professional office suite](https://www.libreoffice.org/) used by governments eg UK and businesses around the world
 
-* [Blender: used to make Hollywood cartoons, edit videos, games, model atstrophysics and cars!](https://www.blender.org/)
+* [Blender: A 3d creation tool](https://www.blender.org/) used to make Hollywood cartoons, edit videos, games, model atstrophysics and cars!]
 
 * [Thunderbird: email client](https://www.mozilla.org/en-US/thunderbird/) A reliable email client. This can be [themed in Linux to look more modern.](http://www.omgubuntu.co.uk/2017/04/a-modern-thunderbird-theme-font)
 
