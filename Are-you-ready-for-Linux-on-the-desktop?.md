@@ -11,7 +11,7 @@ All of these apps can be installed on Windows or Mac and you can gain competency
 
 * [Blender: A 3d creation tool](https://www.blender.org/) 
 
-  used to make Hollywood cartoons, edit videos, games, model astrophysics and cars!]
+  used to make Hollywood cartoons, edit videos, games and even model astrophysics!
 
 * [Thunderbird: email client](https://www.mozilla.org/en-US/thunderbird/) 
 
