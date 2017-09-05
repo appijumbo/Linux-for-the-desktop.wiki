@@ -115,7 +115,7 @@ Well to begin with Linux or more accurately using its fully correct but somewhat
 
 The 'GNU' part comes from the [GNU operating system](https://www.gnu.org/gnu/gnu.html) which was started by [Richard Stallman](https://en.wikipedia.org/wiki/Richard_Stallman) who now heads the Free Software Foundation. The FFS aims to get all software capable of being publicly inspected and changeable; we are in charge of our tools not the tools in charge of us roughly speaking. Arguably its biggest achievement was the creation of the [GPL licence](https://www.gnu.org/licenses/licenses.en.html) which (in a non-legal simplified form) ostensibly says that you can use software as you like and charge money if you wish (though most don't) however whatever changes and additions you make to the software you must give them back to the project for free so the entire community may benefit.  
 
-In 1991 [Linus Trovalds](https://en.wikipedia.org/wiki/Linus_Torvalds) created a new operating system 'brain' called a kernel just to learn about operating systems as any young software engineering student might. Realising he couldn't compete with the 'big boys' of the time and sell it, he decided to make his software available under the GPL licence to encourage others to contribute. This also meant that the GNU project who had made lots of software, but lacked a 'kernel' (the brain of an operating system) could use Linux.
+In 1991 [Linus Trovalds](https://en.wikipedia.org/wiki/Linus_Torvalds) created a new operating system 'brain' called a kernel just to learn about operating systems as any young software engineering student might. Realising he couldn't compete with the 'big boys' of the time and sell it, he decided to make his software available under the GPL licence to encourage others to contribute. This also meant that the GNU project who had made lots of software, but lacked a 'kernel' could use Linux.
 
 A new operating system, GNU/Linux was born!
 
@@ -123,7 +123,7 @@ A simplified analogy but one might think of Richard Stallman as the philosopher 
 
 The Linux kernel, the brain of Linux, is now developed by many well known large companies (even Microsoft these days) who all contribute code and pay money into the [Linux Foundation](https://www.linuxfoundation.org/) which is how Linus and others are employed.
 
-From now on Linux will be used not GNU/Linux because, frankly, whilst GNU/Linux is the politically correct name, isn't going to win any marketing competitions. (side note the original name Linus Torvals gave Linux was 'Freax' meaning Free and Unix, until his friends insisted it was a marketing dead end as its sounded like 'freak' as in weird !) 
+From now on Linux will be used not GNU/Linux because frankly, whilst GNU/Linux is the politically correct name, isn't going to win any marketing competitions ! (Side note: the original name Linus Torvals gave Linux was 'Freax' meaning Free and Unix, until his friends urged him to change it because it sounded like 'freak' as in weird !) 
 
 
 ### Open Source was born
