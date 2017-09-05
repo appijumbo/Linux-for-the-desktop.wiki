@@ -17,7 +17,7 @@ All of these apps are free and open source software (FOSS) and can be installed 
 
 * [Telegram](https://telegram.org/) 
 
-  Messenger app (very popular with Linux users)
+  Messenger app like WhatsApp but advert free as well as free to use
 
 * [Audacity](http://www.audacityteam.org/) 
 
