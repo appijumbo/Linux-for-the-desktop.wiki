@@ -86,7 +86,7 @@ Because changing from Windows to Linux means **there will be some programs you m
 
 Without getting into a long discussion on the topic there are a number of well known examples of open source and free software source. Probably the easiest one to mention is the internet itself which is based on open source standards and open source software. Linux is now essentially the de-facto operating system of choice for websites, supercomputer and mobile. Moreover the databases that hold our personal information are all open source. Essentially virtually all your interactions with websites or web technology use open source software.
 
-People are motivated by all sorts of factors but to give you an idea of these unsung heroes here is a post on the Audacity audio editors home page in late 2017
+People are motivated by all sorts of factors to create frees software, often its pure interest and education and a desire to make something useful. To give you an idea of how much some of these unsung heroes give here is a post on the Audacity audio editors home page in late 2017
 
 > August 18th, 2017.
 
