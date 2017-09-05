@@ -72,8 +72,9 @@ Databases are almost all open source. So essentially virtually all your interact
 
 ### Why is Linux so popular and 'free'
 
-Well to begin with Linux or more accurately using its fully correct but somewhat awkward name, GNU/Linux isn't always free as in cost, but is alwways free as in you can look at the code. However for the typical home or small business user it is free as in cost.
+Well to begin with Linux or more accurately using its fully correct but somewhat awkward name, GNU/Linux isn't always free as in cost, but is always free as in you can look at the code. However for the typical home or small business user it is free as in cost.
 
+### GNU/Linux
 The 'GNU' part comes from the [GNU operating system](https://www.gnu.org/gnu/gnu.html) which was started by Richard Stallman who now heads the Free Software Foundation. Arguably its biggest achievement was the creation of the [GPL licence](https://www.gnu.org/licenses/licenses.en.html) which (in a non-legal simplified form) ostensibly says that you can use software as you like and charge money if you wish (though most don't) however whatever changes and additions you make to the software you must give them back to the project for free so the entire community may benefit.  
 
 In 1991 [Linus Trovalds](https://en.wikipedia.org/wiki/Linus_Torvalds) created a new operating system 'brain' called a kernel just to learn about operating systems as any young software engineering student might. Realising he couldn't compete with the 'big boys' of the time and sell it, he decided to make his software available under the GPL licence to encourage others to contribute. This also meant that the GNU project who had made lots of software, but lacked a 'kernel' (the brain of an operating system) could use Linux.
@@ -82,18 +83,25 @@ A new operating system, GNU/Linux was born!
 
 A simplified analogy but one might think of Richard Stallman as the philosopher and Linus Torvals as the pragmatist.
 
-During the 1990's various groups realised the power of this free software but knew that in a capitalistic setting 'free' wasn't attractive. A new name was created 'Open Source' which eventually lead to the creation of the [Open Source initiative](https://opensource.org/licenses). There are now some 70+ different open source licences, not just the original GPL.
-
-
-Debian vs Red Hat
-
-The first entirley free as in cost and open source is [Debian](). Founded by the late [Ian Murdock](https://en.wikipedia.org/wiki/Ian_Murdock) it is still one of and arguably the most important distributions  (the GNU/Linux name for versions) of GNU/Linux today. It is what [Ubuntu]() is based on.
-
-The other big version of Linux created in the 90's is call [Red Hat](https://www.redhat.com/en) This used to be free as in cost but now you pay for. However you can get Red Hat for free by getting either [CentOS(https://www.centos.org/) or [Fedora](https://getfedora.org/). Indeed the Red Hat corporation itself is now worth several billion dollars! 
-
 The Linux kernel, the brain of Linux, is now developed by many well known large companies (even Microsoft these days) who all contribute code and pay money into the [Linux Foundation](https://www.linuxfoundation.org/) which is how Linus and others are employed.
 
 From now on Linux will be used not GNU/Linux because, frankly, whilst GNU/Linux is the politically correct name, isn't going to win any marketing competitions. (side note the original name Linus Torvals gave Linux was 'Freax' meaning Free and Unix, until his friends insisted it was a marketing dead end as its sounded like 'freak' as in weird !) 
+
+
+### Open Source was born
+
+During the 1990's various groups realised the power of this free software but knew that in a capitalistic setting 'free' wasn't attractive. A new name was created 'Open Source' which eventually lead to the creation of the [Open Source initiative](https://opensource.org/licenses). There are now some 70+ different open source licences, not just the original GPL.
+
+Open source mechanism are a bit like how our society does science. A classic book called the ['Cathedral and the Bizarre'](https://en.wikipedia.org/wiki/The_Cathedral_and_the_Bazaar) highlighted why open source can ultimately beat or at the very least put extreme pressure on traditional businesses where code was intellectual property and not publicly available. Indeed Microsoft's head called it ['cancer'](https://www.theregister.co.uk/2001/06/02/ballmer_linux_is_a_cancer/) in 2001 and as late as 2005 [open source was considered 'communist'](http://www.zdnet.com/article/is-open-source-communist/) by some. However now open source has evolved into a bona fide business strategy, not just a desire for human rights. The right and the left of political thought both now value open source.
+
+Tip: When using open source tool, check their licences and the creators values and intentions.
+
+### Debian vs Red Hat
+
+The first entirely free as in cost and open source is [Debian](https://www.debian.org/). Founded by the late [Ian Murdock](https://en.wikipedia.org/wiki/Ian_Murdock) it is still one of and arguably the most important distributions  (the GNU/Linux name for versions) of GNU/Linux today. It is what [Ubuntu](https://www.ubuntu.com/) is based on.
+
+The other big version of Linux created in the 90's is call [Red Hat](https://www.redhat.com/en) This used to be free as in cost but now you pay for. However you can get Red Hat for free by getting either [CentOS(https://www.centos.org/) or [Fedora](https://getfedora.org/). Indeed the Red Hat corporation itself is now worth several billion dollars! 
+
 
 ----
 
