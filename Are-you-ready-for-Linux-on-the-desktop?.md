@@ -188,7 +188,17 @@ In Linux Mint for example there are four desktops to choose from [Cinnamon](http
 
 And if you _really_ want to have a good look at different desktops Linux youtuber Quidsup has reviewed [every single Linux desktop](https://youtu.be/OpjaV7G-J-k?list=PLzZ0JczEkZfmfHe-jSz7lepwu9q2R_0IR)
 
-I would suggest you at least become aware the [KDE](https://www.kde.org/) community and the [Gnome](https://www.gnome.org/foundation/) (pronounced g-nome) Foundation as they have a big influence of free and open source software on desktop Linux. 
+I would suggest you at least become aware the [KDE](https://www.kde.org/) community 
+
+ <iframe width="420" height="315" src="https://youtu.be/VtdTC2Mh070"></iframe> 
+
+
+and the [Gnome](https://www.gnome.org/foundation/) (pronounced g-nome) Foundation 
+
+ <iframe width="420" height="315" src="https://youtu.be/_Z1PAXiyTB0"></iframe> 
+
+as they both have a big influence of free and open source software on desktop Linux. 
+
 
 ----
 
