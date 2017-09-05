@@ -21,8 +21,12 @@ All of these apps can be installed on Windows or Mac and you can gain competency
 
   Messenger app (very popular with Linux users)
 
-* [Audacity: Audio editing tool]() For multi-track recording and editing audio
+* [Audacity: Audio editing tool](http://www.audacityteam.org/) 
+ For multi-track recording and editing audio
 
+This gives you an idea of some people's dedication to free open source software 
+
+ 
 * [Inkscape: vector graphics tool](https://inkscape.org/en/) 
 
   Vector graphics editor, for engineers and logo creators alike
@@ -87,6 +91,23 @@ Without getting into a long discussion on the topic there are a number of well k
 
 The majority of the internet is based on open source standards and open source software. Linux is now essentially the de-facto operating system of choice for websites, supercomputer and mobile.
 Databases are almost all open source. So essentially virtually all your interactions with websites or web technology use open source software.
+
+People are motivated by all sorts of factors but to give you an idea of these unsung heroes here is a post on the Audacity audio editors home page in late 2017
+
+> August 18th, 2017.
+
+> With a very heavy heart and loaded eyes I write these lines to let the Audacity Community know that our beloved and respected friend and colleague Gale Andrews passed away on August 10th, 2017, for health reasons.
+
+> His long involvement with Audacity is legendary. If you ever posted on the forum or sent an email to feedback@ you surely received a useful reply from him… right above a friendly reminder that “feedback@ is not a support address”. Yet he always, ALWAYS helped everyone.
+
+> As far as we know, the Audacity Community was his only family.
+
+> Gale joined the Audacity Team in 2007, was a graduate in Economics, and advised us on support and documentation issues. He had previously worked in survey research for one of the UK’s now disbanded Industrial Training Boards, then ran a secondhand classical LP record business for some twenty years. Gale started using Audacity back in 2005 for transferring vinyl records to computer, and generally editing his collection of digital audio files.
+
+> As one of the most active people on the Wiki, Gale would have been happy to help with any problems you may have had using the Wiki. However, for personal help using  Audacity, he would have suggested you posted  a question on the Audacity forum.
+
+> Please, we ask you to dedicate a moment to his memory the next time you open Audacity.
+
 
 ### Why is Linux so popular and 'free'
 
