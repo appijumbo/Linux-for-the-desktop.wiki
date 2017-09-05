@@ -9,7 +9,7 @@ All of these apps are free and open source software (FOSS) and can be installed 
 
 * [Blender](https://www.blender.org/) 
 
-  A 3d creation tool used to make Hollywood cartoons, edit videos, games and even model astrophysics!
+  A 3d creation tool used to make Hollywood cartoons, edit videos, create games and even model astrophysics!
 
 * [Thunderbird](https://www.mozilla.org/en-US/thunderbird/) 
 
