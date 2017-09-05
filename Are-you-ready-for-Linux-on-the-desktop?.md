@@ -1,7 +1,7 @@
 ## What open source software do you now use?
 At the end of the day we use a computer to get things done. Its the software we use, the applications that really are the key enabler to any operating system. And if your looking into switching from Windows or Mac to Linux I would take a pause to check how ready to go you are. Have you already used the apps that are readily available on your Windows/Mac system?  
 
-All of these apps can be installed on Windows or Mac and you can gain competency and confidence in them before you transition to the Linux desktop.
+All of these apps are free and open source software (FOSS) and can be installed on Windows, MacOS so you can gain competency and confidence in them before you transition to the Linux desktop.
 
 * [LibreOffice](https://www.libreoffice.org/) 
 
