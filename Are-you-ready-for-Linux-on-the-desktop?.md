@@ -59,7 +59,7 @@ All of these apps are free and open source software (FOSS) and can be installed 
 
   Video editor very popular with Linux you-tubers
 
-* [Shotcut](https://www.shotcutapp.com/) Video editor
+* [Shotcut](https://www.shotcutapp.com/)
 
   Video editor with a Mac FCPX look and feel
 
