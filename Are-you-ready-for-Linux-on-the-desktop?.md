@@ -23,6 +23,8 @@ All of these apps can be installed on Windows or Mac and you can gain competency
 
 * [Audacity: Audio editing tool](http://www.audacityteam.org/) 
   For multi-track recording and editing audio
+
+* [Oceanaudio: audio editing tool](https://www.ocenaudio.com/)
  
 * [Inkscape: vector graphics tool](https://inkscape.org/en/) 
 
