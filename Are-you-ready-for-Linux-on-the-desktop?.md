@@ -3,15 +3,15 @@ At the end of the day we use a computer to get things done. Its the software we 
 
 All of these apps can be installed on Windows or Mac and you can gain competency and confidence in them before you transition to the Linux desktop.
 
-* [LibreOffice: A professional office suite](https://www.libreoffice.org/) 
+* [LibreOffice](https://www.libreoffice.org/) 
 
-  used by governments eg UK and businesses around the world
+  A professional office suite used by governments eg UK and businesses around the world
 
-* [Blender: A 3d creation tool](https://www.blender.org/) 
+* [Blender](https://www.blender.org/) 
 
-  used to make Hollywood cartoons, edit videos, games and even model astrophysics!
+  A 3d creation tool used to make Hollywood cartoons, edit videos, games and even model astrophysics!
 
-* [Thunderbird: email client](https://www.mozilla.org/en-US/thunderbird/) 
+* [Thunderbird](https://www.mozilla.org/en-US/thunderbird/) 
 
   A reliable email client. This can be [themed in Linux to look more modern.](http://www.omgubuntu.co.uk/2017/04/a-modern-thunderbird-theme-font)
 
@@ -21,7 +21,7 @@ All of these apps can be installed on Windows or Mac and you can gain competency
 
 * [Audacity](http://www.audacityteam.org/) 
 
-  Recording and editing audio
+  For recording and editing and converting audio
 
 * [SmPlayer](http://www.smplayer.info/en/info)
 
@@ -29,7 +29,7 @@ All of these apps can be installed on Windows or Mac and you can gain competency
 
 * [Firefox](https://www.mozilla.org/en-GB/firefox/new/)
  
-  Web Browser 
+  "The 100% fresh, free-range, ethical browser"
 
 * [Quipzilla / Falkon](https://qupzilla.com/)
 
@@ -136,7 +136,7 @@ People are motivated by all sorts of factors to create free (as in cost as well 
 
 > As far as we know, the Audacity Community was his only family.
 
-> Gale joined the Audacity Team in 2007, was a graduate in Economics, and advised us on support and documentation issues. He had previously worked in survey research for one of the UK’s now disbanded Industrial Training Boards, then ran a secondhand classical LP record business for some twenty years. Gale started using Audacity back in 2005 for transferring vinyl records to computer, and generally editing his collection of digital audio files.
+> Gale joined the Audacity Team in 2007, was a graduate in Economics, and advised us on support and documentation issues. He had previously worked in survey research for one of the UK’s now disbanded Industrial Training Boards, then ran a second-hand classical LP record business for some twenty years. Gale started using Audacity back in 2005 for transferring vinyl records to computer, and generally editing his collection of digital audio files.
 
 > As one of the most active people on the Wiki, Gale would have been happy to help with any problems you may have had using the Wiki. However, for personal help using  Audacity, he would have suggested you posted  a question on the Audacity forum.
 
