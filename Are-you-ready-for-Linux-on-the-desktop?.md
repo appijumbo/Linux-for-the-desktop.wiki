@@ -22,9 +22,8 @@ All of these apps can be installed on Windows or Mac and you can gain competency
   Messenger app (very popular with Linux users)
 
 * [Audacity: Audio editing tool](http://www.audacityteam.org/) 
-  For multi-track recording and editing audio
 
-* [Oceanaudio: audio editing tool](https://www.ocenaudio.com/)
+  Recording and editing audio
  
 * [Inkscape: vector graphics tool](https://inkscape.org/en/) 
 
