@@ -192,7 +192,7 @@ Whilst there is no single measurement that can be completely accurate several so
 
 ### Desktop Linux market share is 3.37 % in Autumn 2017
 
-![Desktop Linux market share is 3.37 % in Autumn 2017](https://github.com/appijumbo/linux_mint_installation_recipe/blob/master/Desktop%20Operating%20System%20Market%20Share%20August%202013.png?raw=true)
+![Desktop Linux market share is 3.37 % in Autumn 2017](https://github.com/appijumbo/linux_mint_installation_recipe/blob/master/Desktop%20Operating%20System%20Market%20Share%20August%202017.png?raw=true)
 
 
 **Bottom line, desktop Linux is rapidly growing!
