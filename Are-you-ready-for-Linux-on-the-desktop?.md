@@ -201,7 +201,7 @@ Indeed whilst there is no single measurement that can be completely accurate sev
 
 ## Do you know what a 'desktop' is?
 
-One of the key differences between Windows/Mac and Linux is that in the Linux world there are many desktops to choose from. In the Windows world you have a choice of precisely 1 ! In fact its hard for people to understand what a desktop is because they have never had the choice. The desktop is basically the thing you see on the screen, the graphical user interface. The underlying operating system isn't the pretty colors, or the spinning windows and icons, that's the desktop.
+Put simply the desktop is basically the thing you see, hear and click i.e. the thing you interact with. The underlying operating system isn't the pretty colors, or the spinning windows and icons, that's the desktop. Indeed one of the key differences between Windows and Mac vs Linux is that in the Linux world there are many desktops to choose from. In the Windows and Mac world you have a choice of precisely 1 desktop! In fact its hard for people to understand what a desktop is because they have never had the choice. 
 
 In Linux Mint for example there are four desktops to choose from [Cinnamon](https://en.wikipedia.org/wiki/Cinnamon_(software)), [Mate](https://mate-desktop.org/), [XFCE](https://xfce.org/) and [KDE](https://www.kde.org/plasma-desktop). Where as say [Fedora](https://getfedora.org/en/workstation/) focuses on one of the most famous, the [Gnome 3 desktop](https://www.gnome.org/). Indeed Joe Collins has produced a really good explanation of what is a Linux desktop is; [The Linux Desktop Demystified](https://youtu.be/WzhNDlz8X2s) and specifically for Linux Mint [Linux Desktop Roundup | A Look at Five Desktops](https://youtu.be/SBz5A-fqnb4)
 
