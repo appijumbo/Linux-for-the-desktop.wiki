@@ -195,10 +195,11 @@ Indeed whilst there is no single measurement that can be completely accurate sev
 ![Desktop Linux market share is 3.37 % in Autumn 2017](https://github.com/appijumbo/linux_mint_installation_recipe/blob/master/Desktop%20Operating%20System%20Market%20Share%20August%202017.png?raw=true)
 
 
-## Bottom line, Linux for the PC desktop is rapidly growing!
+### Bottom line, Linux for the PC desktop is rapidly growing!
 
+-------
 
-## Do you know what a desktop is?
+## Do you know what a 'desktop' is?
 
 One of the key differences between Windows/Mac and Linux is that in the Linux world there are many desktops to choose from. In the Windows world you have a choice of precisely 1 ! In fact its hard for people to understand what a desktop is because they have never had the choice. The desktop is basically the thing you see on the screen, the graphical user interface. The underlying operating system isn't the pretty colors, or the spinning windows and icons, that's the desktop.
 
