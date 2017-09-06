@@ -185,9 +185,17 @@ The Linux Foundation consists of many extremely wealthy companies including Micr
 
 Whilst there is no single measurement that can be completely accurate several sources do give good indicators on desktop Linux growth. In June of 2016, Linux market share on the desktop was reported to be at over 2% for the first time. And in September 2017 [Netmarketshare.com](https://www.netmarketshare.com/) its share was at 3.37%. 
 
-![desktop Linux market share is over 3% in September 2017](https://github.com/appijumbo/linux_mint_installation_recipe/raw/master/mint_rec_1.png)
 
-**Bottom line,  desktop Linux is rapidly growing!
+### Desktop Linux market share is 1.7 % in Autumn 2015
+
+![Desktop Linux market share is 1.7 % in Autumn 2015](https://github.com/appijumbo/linux_mint_installation_recipe/blob/master/Desktop%20Operating%20System%20Market%20Share%20August%202013.png?raw=true)
+
+### Desktop Linux market share is 3.37 % in Autumn 2017
+
+![Desktop Linux market share is 3.37 % in Autumn 2017](https://github.com/appijumbo/linux_mint_installation_recipe/blob/master/Desktop%20Operating%20System%20Market%20Share%20August%202013.png?raw=true)
+
+
+**Bottom line, desktop Linux is rapidly growing!
 
 
 ----
