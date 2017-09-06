@@ -178,6 +178,15 @@ The first entirely free as in cost and open source is [Debian](https://www.debia
 
 The other big version of Linux created in the 90's is call [Red Hat](https://www.redhat.com/en) This used to be free as in cost but now you pay for. However you can get Red Hat for free if your a home or small scale user by getting either [CentOS](https://www.centos.org/) or [Fedora](https://getfedora.org/). But worry not, thanks to the enterprise version for businesses the Red Hat corporation itself is now worth several billion dollars! 
 
+
+## Is everything in the free and open Source Linux Desktop world well?
+
+The Linux Foundation consists of many extremely wealthy companies including Microsoft and Google and it is perhaps no surprise that the [Linux Foundation aren't these days supportive of a free (as in cost) operating system](http://fossforce.com/2017/04/lin-desktop-linux-gpl-openness/) or the GPL licence that supports it. 
+
+Whilst there is no single measurement that can be completely accurate several sources do give good indicators on desktop Linux growth. In June of 2016, Linux market share on the desktop was reported to be at over 2% for the first time. And in September 2017 [Netmarketshare.com](https://www.netmarketshare.com/) its share was at 3.37%. Bottom line,  desktop Linux is rapidly growing!
+
+
+
 ----
 
 ## Do you know what a desktop is?
