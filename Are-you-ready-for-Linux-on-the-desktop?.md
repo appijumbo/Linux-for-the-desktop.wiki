@@ -181,7 +181,7 @@ The other big version of Linux created in the 90's is call [Red Hat](https://www
 
 ## Is everything in the free and open Source Linux Desktop world well?
 
-The Linux Foundation consists of many extremely wealthy companies including Microsoft and Google and it is perhaps no surprise that the [Linux Foundation aren't these days supportive of a free (as in cost) operating system](http://fossforce.com/2017/04/lin-desktop-linux-gpl-openness/) or the GPL licence that supports it. But its next to impossible for them to change of the license because so many have contributed under the GPL license, moreover Linux Torvalds himself supports the GPL license.
+The Linux Foundation consists of many extremely wealthy companies including Microsoft and Google and it is perhaps no surprise that the [Linux Foundation aren't these days supportive of a free (as in cost) operating system](http://fossforce.com/2017/04/lin-desktop-linux-gpl-openness/) or the GPL licence that supports it. But its next to impossible for them to change the license now because so many in the past have contributed under the GPL license, moreover Linux Torvalds himself supports the GPL license.
 
 Indeed whilst there is no single measurement that can be completely accurate several sources do give good indicators on desktop Linux growth. In June of 2016, Linux market share on the desktop was reported to be at over 2% for the first time. And in September 2017 [Netmarketshare.com](https://www.netmarketshare.com/) its share was at 3.37%. 
 
