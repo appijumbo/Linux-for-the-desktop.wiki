@@ -179,6 +179,7 @@ The first entirely free as in cost and open source is [Debian](https://www.debia
 The other big version of Linux created in the 90's is call [Red Hat](https://www.redhat.com/en) This used to be free as in cost but now you pay for. However you can get Red Hat for free if your a home or small scale user by getting either [CentOS](https://www.centos.org/) or [Fedora](https://getfedora.org/). But worry not, thanks to the enterprise version for businesses the Red Hat corporation itself is now worth several billion dollars! 
 
 
+
 ## Is everything in the free and open Source Linux Desktop world well?
 
 The Linux Foundation consists of many extremely wealthy companies including Microsoft and Google and it is perhaps no surprise that the [Linux Foundation aren't these days supportive of a free (as in cost) operating system](http://fossforce.com/2017/04/lin-desktop-linux-gpl-openness/) or the GPL licence that supports it. But its next to impossible for them to change the license now because so many in the past have contributed under the GPL license, moreover Linux Torvalds himself supports the GPL license.
@@ -199,17 +200,30 @@ Indeed whilst there is no single measurement that can be completely accurate sev
 
 -------
 
-## Do you know what a 'desktop' is?
+## The Linux Desktop
+
+**Do you know what a 'desktop' is?**
 
 Put simply the desktop is basically the thing you see, hear and click i.e. the thing you interact with. The underlying operating system isn't the pretty colors, or the spinning windows and icons, that's the desktop. Indeed one of the key differences between Windows and Mac vs Linux is that in the Linux world there are many desktops to choose from. In the Windows and Mac world you have a choice of precisely 1 desktop! In fact its hard for people to understand what a desktop is because they have never had the choice. 
+
+### KDE and Gnome
+THe first two create Linux desktops were [KDE](https://www.kde.org/) who created the [KDE Plasma](https://www.kde.org/products) desktop 
+
+![KDE desktop](http://www.omgubuntu.co.uk/wp-content/uploads/2017/02/kde-neon-laptop.jpg)
+
+
+and the [Gnome](https://www.gnome.org/foundation/) Foundation (officially pronounced g-nome though many just say 'nome') who develop the [Gnome desktop](https://www.gnome.org/gnome-3/)
+
+
+![gnome3 desktop](https://www.gnome.org/wp-content/uploads/2010/09/activities-overview.jpg)
+
+
+Both have a massive influence on the free and open source software (FOSS) movement.
+
 
 In Linux Mint for example there are four desktops to choose from [Cinnamon](https://en.wikipedia.org/wiki/Cinnamon_(software)), [Mate](https://mate-desktop.org/), [XFCE](https://xfce.org/) and [KDE](https://www.kde.org/plasma-desktop). Where as say [Fedora](https://getfedora.org/en/workstation/) focuses on one of the most famous, the [Gnome 3 desktop](https://www.gnome.org/). Indeed Joe Collins has produced a really good explanation of what is a Linux desktop is; [The Linux Desktop Demystified](https://youtu.be/WzhNDlz8X2s) and specifically for Linux Mint [Linux Desktop Roundup | A Look at Five Desktops](https://youtu.be/SBz5A-fqnb4)
 
 And if you _really_ want to have a good look at different desktops Linux youtuber Quidsup has reviewed [every single Linux desktop](https://youtu.be/OpjaV7G-J-k?list=PLzZ0JczEkZfmfHe-jSz7lepwu9q2R_0IR)
-
-I would suggest you at least become aware the [KDE](https://www.kde.org/) community and the [Gnome](https://www.gnome.org/foundation/) (pronounced g-nome) Foundation.
-
-Both have a massive influence on the free and open source software (FOSS) movement.
 
 ----
 
