@@ -243,6 +243,8 @@ A fantastic version of Linux, which features a 'software boutique' which is a gr
 
 ## Just want to know which Linux version to pick ? If your completely unsure, just pick [Linux Mint Cinnamon](http://blog.linuxmint.com/?p=3289) for now.
 
+![Linux Mint 18](http://i1-news.softpedia-static.com/images/news2/this-is-how-the-new-linux-mint-18-cinnamon-theme-looks-like-503778-2.jpg)
+
 -----
 
 ## Always try to get experience of Linux before switching
