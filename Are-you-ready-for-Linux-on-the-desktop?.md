@@ -263,6 +263,7 @@ He starts with Windows 7 and then discusses the features of Linux and specifical
 
 ![Linux Mint 18](http://i1-news.softpedia-static.com/images/news2/this-is-how-the-new-linux-mint-18-cinnamon-theme-looks-like-503778-2.jpg)
 
+Linux Mint with lots of different software opened up on the desktop
 -----
 
 ## Always try to get experience of Linux before switching
