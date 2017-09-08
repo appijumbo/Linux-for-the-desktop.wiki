@@ -244,7 +244,7 @@ Respected Linux podcaster and author [Larry Bushy](http://goinglinux.com/) has w
 
 <a href="https://www.smashwords.com/books/view/731432"><img src="https://dwtr67e3ikfml.cloudfront.net/bookCovers/8c8c30f66aee53229fdb00b122f14637558515dc" width="300" alt="Ubuntu MATE: Upgrading from Windows or OSX"></a>
 
-> ## "if you are upgrading from Windows, OSX, or something else, you'll find that the suggestions we make for personalizing Ubuntu MATE will help you feel right at home with your new software for your computer...."
+> ### "if you are upgrading from Windows, OSX, or something else, you'll find that the suggestions we make for personalizing Ubuntu MATE will help you feel right at home with your new software for your computer...."
 
 > "After your upgrade, you would like to have a computer with software that is like your previous computer’s software, only better. By “better” we know you mean a modern but familiar user experience design, easy to understand and use, designed with security built-in, and protection from viruses and spyware included. All of that should be included and upgradeable at no additional charge. You want it all to “just work” with minimal or no maintenance – automatic security updates and software upgrades for both the operating system and all of your installed applications. You don’t mind paying for software, but you prefer the “try before you buy” philosophy. We think you’ll find that Ubuntu MATE gives you all of that and more!"
 
@@ -254,14 +254,9 @@ This comes in four desktop flavours and if your a traditional Windows 7 person g
 
 Prolific Linux YouTuber [Joe Collins]() has produced and written many videos and articles on Linux Mint including ["Why Linux, Why Linux Mint?"](https://youtu.be/JE4SwkJ0Fys) 
 
-<a href="https://www.smashwords.com/books/view/731432"><img src="")(https://freedompenguin.com/articles/news/introduction-linux-mint-18-2/" width="300" alt="Why Linux, Why Linux Mint?"></a>
-
-["Why Linux, Why Linux Mint?"](https://youtu.be/JE4SwkJ0Fys) 
-
 He starts with Windows 7 and then discusses the features of Linux and specifically Linux Mint and how they relate to typical Windows users.
 
-
-<a href="https://www.smashwords.com/books/view/731432"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Linux_Mint_logo_without_wordmark.svg/1029px-Linux_Mint_logo_without_wordmark.svg.png")(https://freedompenguin.com/articles/news/introduction-linux-mint-18-2/" width="300" alt="Linux Mint is a popular choice for new Linux users"></a>
+<a href="https://youtu.be/JE4SwkJ0Fys"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Linux_Mint_logo_without_wordmark.svg/1029px-Linux_Mint_logo_without_wordmark.svg.png" width="300" alt="Linux Mint is a popular choice for new Linux users"></a>
 
 
 ## Just want to know which Linux version to pick ? If your _completely unsure_ , just pick [Linux Mint Cinnamon](http://blog.linuxmint.com/?p=3289) for now.
