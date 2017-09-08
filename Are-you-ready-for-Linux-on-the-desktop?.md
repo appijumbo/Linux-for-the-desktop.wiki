@@ -262,10 +262,9 @@ Linux Mint with lots of different software opened up on the desktop
 
 Prolific Linux YouTuber Joe Collins has produced many videos and articles on Linux Mint including ["Why Linux, Why Linux Mint?"](https://youtu.be/JE4SwkJ0Fys) 
 
+<a href="https://youtu.be/JE4SwkJ0Fys"><img src="http://fc09.deviantart.net/fs71/i/2011/074/1/1/tux_linux_mint_avatar_pack_by_joeyrex-d3bownm.png" width="300" alt="youtube video title: Why Linux, Why Linux Mint?"></a>
+
 He starts with Windows 7 and then discusses the features of Linux and specifically Linux Mint and how they relate to typical Windows users.
-
-<a href="https://youtu.be/JE4SwkJ0Fys"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF1ZhhfHzS-SvLGp5i6qeTXXwo2BqPgRdl1VylLhzI5xs9VpXW" width="300" alt="youtube video title: Why Linux, Why Linux Mint?"></a>
-
 
 ## Just want to know which Linux version to pick ? If your _completely unsure_ , just pick [Linux Mint Cinnamon](http://blog.linuxmint.com/?p=3289) for now.
 
