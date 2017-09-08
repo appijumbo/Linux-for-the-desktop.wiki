@@ -264,7 +264,7 @@ Prolific Linux YouTuber Joe Collins has produced many videos and articles on Lin
 
 He starts with Windows 7 and then discusses the features of Linux and specifically Linux Mint and how they relate to typical Windows users.
 
-<a href="https://youtu.be/JE4SwkJ0Fys"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Linux_Mint_logo_without_wordmark.svg/1029px-Linux_Mint_logo_without_wordmark.svg.png" width="300" alt="Linux Mint is a popular choice for new Linux users"></a>
+<a href="https://youtu.be/JE4SwkJ0Fys"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSF1ZhhfHzS-SvLGp5i6qeTXXwo2BqPgRdl1VylLhzI5xs9VpXW" width="300" alt="youtube video title: Why Linux, Why Linux Mint?"></a>
 
 
 ## Just want to know which Linux version to pick ? If your _completely unsure_ , just pick [Linux Mint Cinnamon](http://blog.linuxmint.com/?p=3289) for now.
