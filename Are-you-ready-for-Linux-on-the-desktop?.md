@@ -240,9 +240,13 @@ There are two version in particular that are very well suited for beginners (and
 ### [Ubuntu Mate](https://ubuntu-mate.org/) 
 A fantastic version of Linux, which features a 'software boutique' which is a great place to learn about the quality Linux software.
 
+
+<a href="https://ubuntu-mate.org/"><img src="http://www.omgubuntu.co.uk/wp-content/uploads/2017/07/ubuntu-mate-1710-unity-layout.jpg" width="400" alt="Ubuntu MATE version 17.10"></a>
+
+
 Respected Linux podcaster, tech author and Ubuntu Mate team member [Larry Bushy](http://goinglinux.com/) has written a book [Ubuntu MATE: Upgrading from Windows or OSX](https://www.smashwords.com/books/view/731432)
 
-<a href="https://www.smashwords.com/books/view/731432"><img src="https://dwtr67e3ikfml.cloudfront.net/bookCovers/8c8c30f66aee53229fdb00b122f14637558515dc" width="300" alt="Ubuntu MATE: Upgrading from Windows or OSX"></a>
+<a href="https://www.smashwords.com/books/view/731432"><img src="https://dwtr67e3ikfml.cloudfront.net/bookCovers/8c8c30f66aee53229fdb00b122f14637558515dc" width="200" alt="Ubuntu MATE: Upgrading from Windows or OSX"></a>
 
 > ### "if you are upgrading from Windows, OSX, or something else, you'll find that the suggestions we make for personalizing Ubuntu MATE will help you feel right at home with your new software for your computer...."
 
