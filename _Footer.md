@@ -1,1 +1,1 @@
-[Table of Contents](https://github.com/appijumbo/linux_mint_installation_recipe/wiki/Table-of-Contents)
+[Who is this guide for](https://github.com/appijumbo/linux_mint_installation_recipe/wiki/1-Who-is-this-guide-for)
