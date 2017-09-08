@@ -244,7 +244,9 @@ A fantastic version of Linux, which has many new user friendly features includin
 <a href="https://ubuntu-mate.org/"><img src="http://www.omgubuntu.co.uk/wp-content/uploads/2017/07/ubuntu-mate-1710-unity-layout.jpg" width="800" alt="Ubuntu MATE version 17.10"></a>
 
 
-Respected Linux podcaster, tech author and Ubuntu Mate team member [Larry Bushy](http://goinglinux.com/) has written a book [Ubuntu MATE: Upgrading from Windows or OSX](https://www.smashwords.com/books/view/731432)
+Respected Linux podcaster, tech author and Ubuntu Mate team member [Larry Bushy](http://goinglinux.com/) has written a book 
+
+> ### [Ubuntu MATE: Upgrading from Windows or OSX](https://www.smashwords.com/books/view/731432)
 
 <a href="https://www.smashwords.com/books/view/731432"><img src="https://dwtr67e3ikfml.cloudfront.net/bookCovers/8c8c30f66aee53229fdb00b122f14637558515dc" width="200" alt="Ubuntu MATE: Upgrading from Windows or OSX"></a>
 
