@@ -207,7 +207,7 @@ Indeed whilst there is no single measurement that can be completely accurate sev
 Put simply the desktop is basically the thing you see, hear and click i.e. the thing you interact with. The underlying operating system isn't the pretty colors, or the spinning windows and icons, that's the desktop. Indeed one of the key differences between Windows and Mac vs Linux is that in the Linux world there are many desktops to choose from. In the Windows and Mac world you have a choice of precisely 1 desktop! In fact its hard for people to understand what a desktop is because they have never had the choice. 
 
 ### KDE and Gnome
-THe first two create Linux desktops were [KDE](https://www.kde.org/) who created the [KDE Plasma](https://www.kde.org/products) desktop 
+The first two Linux desktops created were [KDE](https://www.kde.org/) who develop the [KDE Plasma](https://www.kde.org/products) desktop 
 
 ![KDE desktop](http://www.omgubuntu.co.uk/wp-content/uploads/2017/02/kde-neon-laptop.jpg)
 
