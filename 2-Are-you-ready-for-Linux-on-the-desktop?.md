@@ -230,7 +230,7 @@ And if you _really_ want to have a good look at different desktops Linux youtube
 
 Going to Linux is like stepping into a large supermarket for the first time and being confronted with a vast array of choice. It can be overwhelming. Youtuber 'Free your Mind' has made a nice compressed [7 minute introduction to Linux distributions](https://youtu.be/jQKC_1efdXs). The good news as its open source, so you can always change your mind. Indeed 'distro hopping' is a popular pastime with some Linux users. However for complete newbies for at least a few weeks its probably best to settle on just one version.
 
-There are two version in particular that are very well suited for beginners (and experts), Linux Mint and Ubuntu Mate.
+There are two version in particular that are very well suited for beginners (and experts), Ubuntu MATE and Linux Mint.
 
 ### [Ubuntu MATE](https://ubuntu-mate.org/) 
 A fantastic version of Linux, Ubuntu MATE (pronounced 'Ma-Tay') has many new user friendly features including a 'software boutique' which is a great place to learn about the quality Linux software and a 'tweak' tool that lets you very easily change the look and feel from a traditional Windows 7 to modern Mac OSX and other desktop layouts.
