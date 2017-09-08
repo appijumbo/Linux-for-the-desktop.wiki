@@ -1,6 +1,9 @@
 ## What open source software do you now use?
 At the end of the day we use a computer to get things done. Its the software we use, the applications that really are the key enabler to any operating system. And if your looking into switching from Windows or Mac to Linux I would take a pause to check how ready to go you are. Have you already used the apps that are readily available on your Windows/Mac system?  
-There are many free and open source software (FOSS) apps available for Windows, Mac and Linux, indeed **all of the FOSS apps listed below can be installed on Windows and MacOS**. I suggest installing and **use at least some of them to gain competency and confidence in them before you transition to the Linux desktop**.
+
+There are many free and open source software (FOSS) apps available for Windows, Mac and Linux, indeed **all of the FOSS apps listed below can be installed on Windows and MacOS**. I suggest installing and **use at least some of them to gain competency and confidence in them before you transition to the Linux desktop such as [LibreOffice](https://www.libreoffice.org/) or [Thunderbird](https://www.mozilla.org/en-US/thunderbird/)**
+
+### Free and Open Source Software includes:
 
 * [LibreOffice](https://www.libreoffice.org/) 
 
@@ -114,14 +117,7 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
   Project management tool
 
-
-If you are a complete newcomer to Linux I suggest you **don't delve deep into Linux until you have tried out some of this software such as** 
-[LibreOffice](https://www.libreoffice.org/) 
-**or**
-[Thunderbird](https://www.mozilla.org/en-US/thunderbird/)
-**on your current Windows or Mac system**
-
-Because changing from Windows to Linux means **there will be some programs you may be use to using that simply don't exist for Linux.** But there are **many apps that don't exist in Windows** such as [Darktable](http://www.darktable.org/about/features/) or [Flowblade](http://jliljebl.github.io/flowblade/) and some that do often work better in Linux eg [Kdenlive](https://kdenlive.org/), [Krita](https://krita.org/en/).
+Changing from Windows to Linux means **there will be some programs you may be use to using that simply don't exist for Linux.** But there are **many apps that don't exist in Windows** such as [Darktable](http://www.darktable.org/about/features/) or [Flowblade](http://jliljebl.github.io/flowblade/) and some that do often work better in Linux eg [Kdenlive](https://kdenlive.org/), [Krita](https://krita.org/en/).
 
 If you find you really need to use Windows based software checkout ["How do I run Windows software on Linux?"](https://opensource.com/article/17/8/windows-software-linux) an excellent article that gives the basics on how to do this. 
 
