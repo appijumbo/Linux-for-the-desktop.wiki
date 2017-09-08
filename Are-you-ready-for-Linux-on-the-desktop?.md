@@ -261,7 +261,7 @@ This comes in four desktop flavours and if your a traditional Windows 7 person g
 Linux Mint with lots of different software opened up on the desktop
 
 Prolific Linux YouTuber Joe Collins has produced many videos and articles on Linux Mint including 
-> ## ["Why Linux, Why Linux Mint?"](https://youtu.be/JE4SwkJ0Fys) 
+> ### ["Why Linux, Why Linux Mint?"](https://youtu.be/JE4SwkJ0Fys) 
 
 <a href="https://youtu.be/JE4SwkJ0Fys"><img src="http://fc09.deviantart.net/fs71/i/2011/074/1/1/tux_linux_mint_avatar_pack_by_joeyrex-d3bownm.png" width="300" alt="youtube video title: Why Linux, Why Linux Mint?"></a>
 
