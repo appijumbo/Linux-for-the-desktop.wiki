@@ -242,7 +242,8 @@ A fantastic version of Linux, which features a 'software boutique' which is a gr
 
 Respected Linux podcaster and author [Larry Bushy](http://goinglinux.com/) has written a book [Ubuntu MATE: Upgrading from Windows or OSX](https://www.smashwords.com/books/view/731432)
 
-![a book entitled "Ubuntu MATE: Upgrading from Windows or OSX"](https://dwtr67e3ikfml.cloudfront.net/bookCovers/8c8c30f66aee53229fdb00b122f14637558515dc-thumb)((https://www.smashwords.com/books/view/731432))
+
+<a href="https://www.smashwords.com/books/view/731432"><img src="https://dwtr67e3ikfml.cloudfront.net/bookCovers/8c8c30f66aee53229fdb00b122f14637558515dc" width="400" alt="a book entitled "Ubuntu MATE: Upgrading from Windows or OSX"></a>
 
 > ## "if you are upgrading from Windows, OSX, or something else, you'll find that the suggestions we make for personalizing Ubuntu MATE will help you feel right at home with your new software for your computer...."
 
