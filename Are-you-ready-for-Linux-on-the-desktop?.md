@@ -43,6 +43,10 @@ All of these apps are free and open source software (FOSS) and can be installed 
 
   a web browser that automaticity blocks trackers that slow you up, use bandwidth, and invade privacy
 
+* [Calibre](https://calibre-ebook.com/)
+
+  e-book manager:  users can read and convert 18 popular ebook formats including epub, mobi, docx and pdf.  
+
 * [Inkscape](https://inkscape.org/en/) 
    
   vector graphics tool
@@ -180,9 +184,9 @@ The other big version of Linux created in the 90's is call [Red Hat](https://www
 
 
 
-## Is everything in the free and open Source Linux Desktop world well?
+## How popular is Linux for the PC or laptop?
 
-The Linux Foundation consists of many extremely wealthy companies including Microsoft and Google and it is perhaps no surprise that the [Linux Foundation aren't these days supportive of a free (as in cost) operating system](http://fossforce.com/2017/04/lin-desktop-linux-gpl-openness/) or the GPL licence that supports it. But its next to impossible for them to change the license now because so many in the past have contributed under the GPL license, moreover Linux Torvalds himself supports the GPL license.
+The Linux Foundation consists of many extremely wealthy companies including Microsoft and Google who want to make money from selling software for PC's and so it's perhaps no surprise that the [Linux Foundation aren't these days supportive of a free (as in cost) operating system](http://fossforce.com/2017/04/lin-desktop-linux-gpl-openness/) or the GPL licence that supports it. But its next to impossible for them to change the license now because so many in the past have contributed under the GPL license, moreover Linux Torvalds himself supports the GPL license.
 
 Indeed whilst there is no single measurement that can be completely accurate several sources do give good indicators on desktop Linux growth. In June of 2016, Linux market share on the desktop was reported to be at over 2% for the first time. And in September 2017 [Netmarketshare.com](https://www.netmarketshare.com/) its share was at 3.37%. 
 
@@ -233,15 +237,28 @@ Going to Linux is like stepping into a large supermarket for the first time and 
 
 There are two version in particular that are very well suited for beginners (and experts), Linux Mint and Ubuntu Mate.
 
+### [Ubuntu Mate](https://ubuntu-mate.org/) 
+A fantastic version of Linux, which features a 'software boutique' which is a great place to learn about the quality Linux software.
+
+Respected Linux podcaster and author [Larry Bushy](http://goinglinux.com/) has written a book [Ubuntu MATE: Upgrading from Windows or OSX](https://www.smashwords.com/books/view/731432)
+
+![a book entitled "Ubuntu MATE: Upgrading from Windows or OSX"](https://dwtr67e3ikfml.cloudfront.net/bookCovers/8c8c30f66aee53229fdb00b122f14637558515dc-thumb)((https://www.smashwords.com/books/view/731432))
+
+> ## "if you are upgrading from Windows, OSX, or something else, you'll find that the suggestions we make for personalizing Ubuntu MATE will help you feel right at home with your new software for your computer...."
+
+> "After your upgrade, you would like to have a computer with software that is like your previous computer’s software, only better. By “better” we know you mean a modern but familiar user experience design, easy to understand and use, designed with security built-in, and protection from viruses and spyware included. All of that should be included and upgradeable at no additional charge. You want it all to “just work” with minimal or no maintenance – automatic security updates and software upgrades for both the operating system and all of your installed applications. You don’t mind paying for software, but you prefer the “try before you buy” philosophy. We think you’ll find that Ubuntu MATE gives you all of that and more!"
+
 
 ### [Linux Mint](https://www.linuxmint.com/)
 This comes in four desktop flavours and if your a traditional Windows 7 person go for Cinnamon or Mate, if you have a machine with less than 8GB go for Mint XFCE and if you like something more 'Linuxy' try Mint KDE. 
 
-### [Ubuntu Mate](https://ubuntu-mate.org/) 
-A fantastic version of Linux, which features a 'software boutique' which is a great place to learn about the quality Linux software.
+Prolific Linux YouTuber [Joe Collins](https://freedompenguin.com/articles/news/introduction-linux-mint-18-2/) has produced and written many videos and articles on Linux Mint including ["Why Linux, Why Linux Mint?"](https://youtu.be/JE4SwkJ0Fys) 
 
+He starts with Windows 7 and then discusses the features of Linux and specifically Linux Mint and how they relate to typical Windows users.
 
-## Just want to know which Linux version to pick ? If your completely unsure, just pick [Linux Mint Cinnamon](http://blog.linuxmint.com/?p=3289) for now.
+![Linux Mint is a popular choice for new Linux users](https://freedompenguin-freedompenguin.netdna-ssl.com/wp-content/uploads/2016/10/Mint-300x189.png)(https://freedompenguin.com/articles/news/introduction-linux-mint-18-2/)
+
+## Just want to know which Linux version to pick ? If your _completely unsure_ , just pick [Linux Mint Cinnamon](http://blog.linuxmint.com/?p=3289) for now.
 
 ![Linux Mint 18](http://i1-news.softpedia-static.com/images/news2/this-is-how-the-new-linux-mint-18-cinnamon-theme-looks-like-503778-2.jpg)
 
