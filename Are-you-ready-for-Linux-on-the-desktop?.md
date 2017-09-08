@@ -238,7 +238,7 @@ Going to Linux is like stepping into a large supermarket for the first time and 
 There are two version in particular that are very well suited for beginners (and experts), Linux Mint and Ubuntu Mate.
 
 ### [Ubuntu Mate](https://ubuntu-mate.org/) 
-A fantastic version of Linux, which features a 'software boutique' which is a great place to learn about the quality Linux software.
+A fantastic version of Linux, which has many new user friendly features including a 'software boutique' which is a great place to learn about the quality Linux software and a 'tweak' tool that lets you very easily change the look and feel from a traditional Windows 7 to modern Mac OSX and other desktop layouts.
 
 
 <a href="https://ubuntu-mate.org/"><img src="http://www.omgubuntu.co.uk/wp-content/uploads/2017/07/ubuntu-mate-1710-unity-layout.jpg" width="800" alt="Ubuntu MATE version 17.10"></a>
