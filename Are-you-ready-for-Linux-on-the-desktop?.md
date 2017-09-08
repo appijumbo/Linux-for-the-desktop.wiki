@@ -241,7 +241,7 @@ There are two version in particular that are very well suited for beginners (and
 A fantastic version of Linux, which features a 'software boutique' which is a great place to learn about the quality Linux software.
 
 
-<a href="https://ubuntu-mate.org/"><img src="http://www.omgubuntu.co.uk/wp-content/uploads/2017/07/ubuntu-mate-1710-unity-layout.jpg" width="400" alt="Ubuntu MATE version 17.10"></a>
+<a href="https://ubuntu-mate.org/"><img src="http://www.omgubuntu.co.uk/wp-content/uploads/2017/07/ubuntu-mate-1710-unity-layout.jpg" width="800" alt="Ubuntu MATE version 17.10"></a>
 
 
 Respected Linux podcaster, tech author and Ubuntu Mate team member [Larry Bushy](http://goinglinux.com/) has written a book [Ubuntu MATE: Upgrading from Windows or OSX](https://www.smashwords.com/books/view/731432)
