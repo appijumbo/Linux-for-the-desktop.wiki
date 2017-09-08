@@ -256,6 +256,10 @@ Respected Linux podcaster, tech author and Ubuntu Mate team member [Larry Bushy]
 ### [Linux Mint](https://www.linuxmint.com/)
 This comes in four desktop flavours and if your a traditional Windows 7 person go for Cinnamon or Mate, if you have a machine with less than 8GB go for Mint XFCE and if you like something more 'Linuxy' try Mint KDE. 
 
+<a href="https://www.linuxmint.com/"><img src="http://i1-news.softpedia-static.com/images/news2/this-is-how-the-new-linux-mint-18-cinnamon-theme-looks-like-503778-2.jpg" width="800" alt="Linux Mint"></a>
+
+Linux Mint with lots of different software opened up on the desktop
+
 Prolific Linux YouTuber Joe Collins has produced many videos and articles on Linux Mint including ["Why Linux, Why Linux Mint?"](https://youtu.be/JE4SwkJ0Fys) 
 
 He starts with Windows 7 and then discusses the features of Linux and specifically Linux Mint and how they relate to typical Windows users.
@@ -265,9 +269,7 @@ He starts with Windows 7 and then discusses the features of Linux and specifical
 
 ## Just want to know which Linux version to pick ? If your _completely unsure_ , just pick [Linux Mint Cinnamon](http://blog.linuxmint.com/?p=3289) for now.
 
-![Linux Mint 18](http://i1-news.softpedia-static.com/images/news2/this-is-how-the-new-linux-mint-18-cinnamon-theme-looks-like-503778-2.jpg)
 
-Linux Mint with lots of different software opened up on the desktop
 
 -----
 
