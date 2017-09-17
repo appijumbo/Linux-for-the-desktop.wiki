@@ -73,6 +73,14 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
   Video compression and re-formatting tool
 
+* [Godot Engine](https://godotengine.org/)
+
+  a multi-platform 2D and 3D open source game engine
+
+* [Musescore](https://musescore.org/en)
+
+  Create, play and print beautiful sheet music
+
 * [TurboCash](http://www.turbocashuk.com/index.html)
 
   Accountancy Software
