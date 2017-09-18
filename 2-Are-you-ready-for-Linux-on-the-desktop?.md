@@ -196,7 +196,7 @@ Indeed whilst there is no single measurement that can be completely accurate sev
 
 ### Desktop Linux market share is 1.7 % in Autumn 2015
 
-![Desktop Linux market share is 1.7 % in Autumn 2015](https://github.com/appijumbo/linux_mint_installation_recipe/blob/master/Desktop%20Operating%20System%20Market%20Share%20August%202013.png?raw=true)
+![The top 25 most common passwords are 123456, 123456789, qwerty, 12345678, 111111, 1234567890, 1234567, password, 123123, 987654321, qwertyuiop, mynoob, 123321, 666666, 18atcskd2w, 7777777, 1q2w3e4r, 654321, 555555, 3rjs1la7qe, google, 1q2w3e4r5t, 123qwe, zxcvbnm, 1q2w3e](https://github.com/appijumbo/linux_mint_installation_recipe/blob/master/Desktop%20Operating%20System%20Market%20Share%20August%202013.png?raw=true)
 
 ### Desktop Linux market share is 3.37 % in Autumn 2017
 
