@@ -330,17 +330,15 @@ He starts with Windows 7 and then discusses the features of Linux and specifical
 
 5) Obtain a quality 32GB or greater USB stick (preferably USB3). Using ‘etcher’ https://etcher.io/ , ‘unebootin’ https://unetbootin.github.io/ , ‘Rufus’ https://rufus.akeo.ie/ or ‘Linux Live USB creator’ also called ‘Lili’ http://www.linuxliveusb.com/en/download create a persistent installation of Linux on your USB.
 
-Windows
-Change your BIOS settings so that when you switch your machine on it checks to see if your Linux USB is plugged in first. If it is it will boot of this and hey presto you have a Linux machine without touching your current computers hard-drive.
-https://youtu.be/NLCzGtHJXjU
+### Windows
 
-https://youtu.be/3Vq_v0oGPH8
+[Change your BIOS settings](https://youtu.be/NLCzGtHJXjU) so that when you switch your machine on it checks to see if your Linux USB is plugged in first. If it is it will boot of this and hey presto you have a Linux machine without touching your current computers hard-drive. Youtuber Christopher Barnatt of ExplainingCommputers has done an excellent video on [creating a bootable USB Drive](https://youtu.be/3Vq_v0oGPH8) for Windows as well as a [daily Linux Mint diary](https://youtu.be/4EAes8DDWQE) for a week on his experience.
 
+### Mac
+Often people don't realise but its quite easy, to get your Apple machine to boot of a Linux USB stick instead of its main hard-disk.
 
-Mac
-Often people don't realise but its quite easy, if a little nerve racking, to get your Apple machine to boot of a Linux USB stick instead of its main hard-disk. 
-
-This article form OMGubuntu shows how to create a bootable USB on Windows Mac and Linux http://www.omgubuntu.co.uk/2016/04/how-to-create-a-bootable-ubuntu-usb-on-windows-mac-and-linux
+### How to create a bootable USB on Windows Mac and Linux 
+A nice article form OMGubuntu shows how to [create a bootable USB on Windows Mac and Linux.](http://www.omgubuntu.co.uk/2016/04/how-to-create-a-bootable-ubuntu-usb-on-windows-mac-and-linux)
 
 
 <!--
