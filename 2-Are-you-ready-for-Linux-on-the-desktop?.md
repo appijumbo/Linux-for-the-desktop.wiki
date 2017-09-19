@@ -49,6 +49,10 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
   e-book manager:  users can read and convert 18 popular ebook formats including epub, mobi, docx and pdf.  
 
+* [BleachBit](https://www.bleachbit.org/)
+
+  "...quickly frees disk space. When your information is only your business, BleachBit guards your privacy..."
+
 * [Inkscape](https://inkscape.org/en/) 
    
   vector graphics tool
