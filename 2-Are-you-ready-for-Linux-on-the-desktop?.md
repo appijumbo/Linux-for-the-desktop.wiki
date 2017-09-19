@@ -234,6 +234,47 @@ And if you _really_ want to have a good look at different desktops Linux youtube
 
 ----
 
+## Choose the right hardware
+
+- Very modern hardware tends to lock hardware to Windows
+- Get a new computer made for Linux  or
+- Older computer,
+	avoid AMD graphics, 
+	avoid Broadcom
+	GET Intel
+- If you can’t get your old printer working...buy a new printer $50 / £50
+- Treat Linux with respect like you would Apple of Windows
+
+Linux on an old (10 years) machine can work well but don’t expect miracles; its an old machine, its hardware eg Wi-Fi is dated
+
+---
+
+# Welcome to the Linux Community !
+
+![community picture](https://cdn.pixabay.com/photo/2014/12/26/09/48/hand-580296_960_720.png)
+
+**BUT** please remember that
+
+### 1) Linux is NOT Windows 
+Sounds obvious but its true. Don’t expect it to work exactly the same.
+Generally using Linux is easier than Windows, though IT professionals who have been indoctrinated in the Microsoft world often find it more difficult to switch to Linux.
+
+### 2) Linux is NOT a product
+Its a community of people who for social, ethical, academic interest and commercial reasons contribute to FOSS and Linux
+
+![stone soup picture](https://c1.staticflickr.com/5/4144/5039309194_ded731eefb_b.jpg)
+
+The easiest way I can approximately explain how free open source works, is using the stone soup story
+
+> ["Some travellers come to a village, carrying nothing more than an empty cooking pot. Upon their arrival, the villagers are unwilling to share any of their food stores with the hungry travellers. Then the travellers go to a stream and fill the pot with water, drop a large stone in it, and place it over a fire. One of the villagers becomes curious and asks what they are doing. The travellers answer that they are making "stone soup", which tastes wonderful, although it still needs a little bit of garnish to improve the flavour, which they are missing. The villager does not mind parting with a few carrots to help them out, so that gets added to the soup. Another villager walks by, inquiring about the pot, and the travellers again mention their stone soup which has not reached its full potential yet. The villager hands them a little bit of seasoning to help them out. More and more villagers walk by, each adding another ingredient. Finally, the stone (being inedible) is removed from the pot, and a delicious and nourishing pot of soup is enjoyed by all. Although the travellers have thus tricked the villagers into sharing their food with them, they have successfully transformed it into a tasty and nutritious meal which they share with the donors."](https://en.wikipedia.org/wiki/Stone_Soup)
+
+The stone is the open source. By freely give some value, people get involved and eventually if enough give the thing becomes so valuable it sucks lots of people in so it reaches a critical mass and becomes a long term quality stable project.
+
+Is it ok not to give? In short no! That's not cool. Giving money donations; this we call an investment. But not everyone has the cash? No problem, help a stranger via Facebook, a neighbour or installing LibreOffice for a friend who's still on Windows are great ways to contribute. For the more creative types perhaps making up artwork for a project using GIMP, or for the geeks yes actually writing code. There are many ways you can give to open source. Its your community now, love it and value it and it will love you back :) 
+
+
+---
+
 ## Choosing a Linux distribution for a beginner
 
 Going to Linux is like stepping into a large supermarket for the first time and being confronted with a vast array of choice. It can be overwhelming. Youtuber 'Free your Mind' has made a nice compressed [7 minute introduction to Linux distributions](https://youtu.be/jQKC_1efdXs). The good news as its open source, so you can always change your mind. Indeed 'distro hopping' is a popular pastime with some Linux users. However for complete newbies for at least a few weeks its probably best to settle on just one version.
@@ -274,10 +315,35 @@ He starts with Windows 7 and then discusses the features of Linux and specifical
 
 ## Just want to know which Linux version to pick ? If your _completely unsure_ , just pick [Linux Mint Cinnamon](http://blog.linuxmint.com/?p=3289) for now.
 
-
-
 -----
 
+## How to switch to Linux
+
+1) This should really be called *“How to gradually get into Linux”* in other-words do not try to quickly switch to Linux! It may take months or even years to completely change to Linux. You have to make yourself aware of tools, the community, ways to get help etc. Microsoft and Apple work very hard to lock you into their world so instantly switching is very unwise. It should be a gradual process of phasing in of Linux and open source tools and ways. 
+
+2) Learn about the FOSS that's available for Linux and Windows / OSX. Know what tools are available and not available. Whilst there is a lot of software available for Linux that’s not  available for Windows or Mac start with software that is such as LibreOffice, Thunderbird, Gimp
+
+3) Having installed FOSS apps such as LibreOffice, Thunderbird, Gimp etc on your current Windows or Mac installation, utilise them until they become your main choice. It make take days, weeks or months to be comfortable with these apps. The apps are where you get your work done. If you still feel you ‘need’ Microsoft Office to get things done, don’t yet consider Linux; your not ready yet for Linux.
+
+4) You can skip this step but its very much a huge help if you can obtain a cheap older laptop just to put Linux (Mint or Ubuntu MATE) on and play with Linux. Install the FOSS apps your likely to use as per step 2 an 3 and start to familiarise yourself with the Linux operating system of your choice.
+
+
+5) Obtain a quality 32GB or greater USB stick (preferably USB3). Using ‘etcher’ https://etcher.io/ , ‘unebootin’ https://unetbootin.github.io/ , ‘Rufus’ https://rufus.akeo.ie/ or ‘Linux Live USB creator’ also called ‘Lili’ http://www.linuxliveusb.com/en/download create a persistent installation of Linux on your USB.
+
+Windows
+Change your BIOS settings so that when you switch your machine on it checks to see if your Linux USB is plugged in first. If it is it will boot of this and hey presto you have a Linux machine without touching your current computers hard-drive.
+https://youtu.be/NLCzGtHJXjU
+
+https://youtu.be/3Vq_v0oGPH8
+
+
+Mac
+Often people don't realise but its quite easy, if a little nerve racking, to get your Apple machine to boot of a Linux USB stick instead of its main hard-disk. 
+
+This article form OMGubuntu shows how to create a bootable USB on Windows Mac and Linux http://www.omgubuntu.co.uk/2016/04/how-to-create-a-bootable-ubuntu-usb-on-windows-mac-and-linux
+
+
+<!--
 ## Always try to get experience of Linux before switching
 Often the advice is to 'dual boot', but that often can cause problems and you don't want to experiment with your current setup, so I would not dual boot unless your very confident and its ok if things go very wrong!
 
@@ -292,6 +358,7 @@ A full install onto say a 32GB USB stick using for example [Unebootin](https://u
 
 3. A virtual machine (worst option but better than nothing)
 Virtual machines is a good stepping point but if your ready to switch its not ideal because some distros are not geared for a VM and assume you are running 'on the metal')
+-->
 
 ----
 
