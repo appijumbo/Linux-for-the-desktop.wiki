@@ -238,18 +238,20 @@ Featuring
 
 to install use the software manager as per normal
 
-### Gnome Keyring
+## Password and security Keyrings for Linux
 
 If you've ever use Windows or Apples password keyring, there are two Linux alternatives Gnome Keyring and KDE KWallet
 
+### Gnome Keyring
+
 > "a collection of components in GNOME that store secrets, passwords, keys, certificates and make them available to applications."
 
-<a href="https://wiki.gnome.org/action/show/Projects/GnomeKeyring?action=show&redirect=GnomeKeyring"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Seahorse_icon_hicolor.svg/250px-Seahorse_icon_hicolor.svg.png" width="300" alt="g-nome keyring"></a>
+<a href="https://wiki.gnome.org/action/show/Projects/GnomeKeyring?action=show&redirect=GnomeKeyring"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Seahorse_icon_hicolor.svg/250px-Seahorse_icon_hicolor.svg.png" width="200" alt="g-nome keyring"></a>
 
 
 ### KWallet
 
-<a href="https://userbase.kde.org/KDE_Wallet_Manager"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/KWallet_icon.svg/128px-KWallet_icon.svg.png" width="300" alt="KDE KWallet"></a>
+<a href="https://userbase.kde.org/KDE_Wallet_Manager"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/KWallet_icon.svg/128px-KWallet_icon.svg.png" width="200" alt="KDE KWallet"></a>
 
 > "..a tool to manage the passwords on your KDE system. By using the KDE wallet subsystem it not only allows you to keep your own secrets but also to access and manage the passwords of every application that integrates with the KDE wallet."
 
