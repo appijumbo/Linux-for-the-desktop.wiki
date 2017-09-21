@@ -277,9 +277,6 @@ Ensure your Firewall is turned ON; Youtuber 'Average Linux User' shows [how to t
 
 <a href="http://gufw.org/"><img src="https://help.ubuntu.com/community/Gufw?action=AttachFile&do=get&target=enabled.png" width="300" alt="Gufw firewall"></a>
 
-
-Linux security: IBM LPIC sheet
-
 ### Ransomware attacks 
 
 - use backups
@@ -444,4 +441,5 @@ To summarise
 
 
 
+## Linux security: IBM LPIC sheet
 
