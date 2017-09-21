@@ -251,7 +251,7 @@ If you've ever use Windows or Apples password keyring, there are two Linux alter
 
 ### KWallet
 
-<a href="https://userbase.kde.org/KDE_Wallet_Manager"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/KWallet_icon.svg/128px-KWallet_icon.svg.png" width="200" alt="KDE KWallet"></a>
+<a href="https://userbase.kde.org/KDE_Wallet_Manager"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/KWallet_icon.svg/128px-KWallet_icon.svg.png" width="150" alt="KDE KWallet"></a>
 
 > "..a tool to manage the passwords on your KDE system. By using the KDE wallet subsystem it not only allows you to keep your own secrets but also to access and manage the passwords of every application that integrates with the KDE wallet."
 
