@@ -267,10 +267,24 @@ If you've ever use Windows or [Apples Mac keychain](https://support.apple.com/kb
 
 * Something you are (eg. a fingerprint)
 
-<a href="https://www.cs.cornell.edu/courses/cs513/2005fa/NNLauthPeople.html"><img src="https://themerkle.com/wp-content/uploads/2017/03/shutterstock_492165340.jpg" width="800" alt="Something You Know, Have, or Are"></a>
+<a href="https://www.cs.cornell.edu/courses/cs513/2005fa/NNLauthPeople.html"><img src="https://themerkle.com/wp-content/uploads/2017/03/shutterstock_492165340.jpg" width="600" alt="Something You Know, Have, or Are"></a>
 
-### Firewall 
-Turn it ON
+## How to avoid certain attacks
+
+### To filter out a lot of unwanted communications, use a Firewall
+
+Ensure your Firewall is turned ON
+
+<a href="http://gufw.org/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Gufw_10.04.4.png/270px-Gufw_10.04.4.png" width="600" alt="Gufw firewall"></a>
+
+To see if its turned on
+
+##### Linux Mint
+
+
+##### Ubuntu MATE
+
+
 
 Linux security: IBM LPIC sheet
 
