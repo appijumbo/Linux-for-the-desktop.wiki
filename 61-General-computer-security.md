@@ -275,7 +275,7 @@ If you've ever use Windows or [Apples Mac keychain](https://support.apple.com/kb
 
 Ensure your Firewall is turned ON
 
-<a href="http://gufw.org/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Gufw_10.04.4.png/270px-Gufw_10.04.4.png" width="300" alt="Gufw firewall"></a>
+<a href="http://gufw.org/"><img src="https://help.ubuntu.com/community/Gufw?action=AttachFile&do=get&target=enabled.png" width="300" alt="Gufw firewall"></a>
 
 To see if its turned on
 
