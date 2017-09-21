@@ -13,6 +13,10 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
   A 3d creation tool used to make Hollywood cartoons, edit videos, create games and even model astrophysics!
 
+* [Synfig Studio](https://www.synfig.org/)
+
+  2D animation software
+
 * [Thunderbird](https://www.mozilla.org/en-US/thunderbird/) 
 
   A reliable email client. This can be [themed in Linux to look more modern.](http://www.omgubuntu.co.uk/2017/04/a-modern-thunderbird-theme-font)
@@ -72,6 +76,10 @@ There are many free and open source software (FOSS) apps available for Windows, 
 * [Shotcut](https://www.shotcutapp.com/)
 
   Video editor with a Mac FCPX look and feel
+
+* [OBS](https://obsproject.com/)
+
+  excellent for video recording and live streaming
 
 * [Handbrake](https://handbrake.fr/)
 
