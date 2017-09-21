@@ -11,7 +11,7 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
 * [Blender](https://www.blender.org/) 
 
-  A 3d creation tool used to make Hollywood cartoons, edit videos, create games and even model astrophysics!
+  A 2D and 3D creation tool used to make Hollywood cartoons, edit videos, create games and even model astrophysics!
 
 * [Synfig Studio](https://www.synfig.org/)
 
