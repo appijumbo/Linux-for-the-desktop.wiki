@@ -7,7 +7,7 @@ The advice to UK nationals on computer security in basic form is the [Cyber Awar
 
 > While 82% of British households have double locks or deadlocks, only 32% follow the latest government advice to use three random words to create a strong password and on average only 52% regularly download the latest software or app updates.
 
-> Latest figures from ONS show that cyber crime was one of the most common offences committed in 2016, with an estimated 2m cyber crime incidents compared to 686,000 domestic burglary offences.(3)
+> Latest figures from ONS show that cyber crime was one of the most common offences committed in 2016, with an estimated 2m cyber crime incidents compared to 686,000 domestic burglary offences.
 
 > According to the National Cyber Security Centre, a part of GCHQ, the best ways to protect yourself from cyber crime are to:
 
