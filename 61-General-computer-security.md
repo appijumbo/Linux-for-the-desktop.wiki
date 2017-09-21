@@ -273,7 +273,7 @@ If you've ever use Windows or [Apples Mac keychain](https://support.apple.com/kb
 
 ### To filter out a lot of unwanted communications, use a Firewall
 
-Ensure your Firewall is turned ON; [how to turn on the Gufw](https://youtu.be/EO6AJd4huu8?t=56s) in this video.
+Ensure your Firewall is turned ON; Youtuber 'Average Linux User' shows [how to turn on the firewall called the Gufw](https://youtu.be/RXV6FXVL6xI?t=8m24s) (the Graphical Uncomplicated Firewall) in this video.
 
 <a href="http://gufw.org/"><img src="https://help.ubuntu.com/community/Gufw?action=AttachFile&do=get&target=enabled.png" width="300" alt="Gufw firewall"></a>
 
