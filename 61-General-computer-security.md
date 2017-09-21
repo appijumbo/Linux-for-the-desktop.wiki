@@ -190,8 +190,6 @@ However the creator and lead developer [Guillaume Vincent addressed these concer
 
 [LessPass is **now a 'featured' 5 star add-on for Mozilla's Firefox**](https://addons.mozilla.org/en-US/firefox/addon/lesspass/), which exemplifies its quality as a project.
 
-## Linux and Desktop Orientated Password Managers
-
 #### [KeePassXC](https://keepassxc.org/)
 
 <a href="https://keepassxc.org/"><img src="https://keepassxc.org/logo.png" width="200" alt="Key pass X C"></a>
@@ -240,10 +238,6 @@ Featuring
 
 to install use the software manager as per normal
 
-
-### [PasswordGorilla]()
-
-
 ### Gnome Keyring and KWallet
 
 
@@ -264,16 +258,16 @@ Turn it ON
 Linux security: IBM LPIC sheet
 
 ### Ransomware attacks 
+
 - use backups
+
 #### Grsync
-[Backup and Restore Your Linux System with rsync
-](https://youtu.be/oS5uH0mzMTg)
 
-[Linux Tip | Create and Restore Backups
-](https://youtu.be/NV3N2N1wIa8)
+[Backup and Restore Your Linux System with rsync](https://youtu.be/oS5uH0mzMTg)
 
-[Linux Tip | Making Backups with Grsync
-](https://youtu.be/6nOojLe_CI0)
+[Linux Tip | Create and Restore Backups](https://youtu.be/NV3N2N1wIa8)
+
+[Linux Tip | Making Backups with Grsync](https://youtu.be/6nOojLe_CI0)
 
 
 ### Kernel updates
@@ -290,7 +284,6 @@ Instead just google the details and use the normal way to find their website not
 
 
 ### Thunderbird privacy settings
-
 
 
 ### Infected Installation files
