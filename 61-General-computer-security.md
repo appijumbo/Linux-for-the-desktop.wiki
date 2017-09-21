@@ -151,6 +151,11 @@ Indeed Quids also discusses [how to create a random passwords using the Linux te
 
 * As a business bitwarden claim that if they did anything questionable they would be out of business.
 
+#### [Encryptr](https://spideroak.com/encryptr/)
+
+> "a cloud-based password manager and e-wallet. It was built on the zero-knowledge Crypton framework and is currently available for Android, Linux, macOS, iOS and Windows. It is free, open source and uses client-side encryption"
+
+<a href="https://spideroak.com/encryptr/"><img src="https://cdn.pixabay.com/photo/2013/11/21/07/30/keychain-214450_960_720.jpg" width="200" alt="Encrypt password manager"></a>
 
 #### [KeeWeb](https://keeweb.info/)
 
@@ -240,14 +245,13 @@ to install use the software manager as per normal
 
 ## Password and security Keyrings for Linux
 
-If you've ever use Windows or Apples password keyring, there are two Linux alternatives Gnome Keyring and KDE KWallet
+If you've ever use Windows or [Apples Mac keychain](https://support.apple.com/kb/PH20093?locale=en_US), there are two Linux alternatives Gnome Keyring and KDE KWallet
 
 ### Gnome Keyring
 
 > "a collection of components in GNOME that store secrets, passwords, keys, certificates and make them available to applications."
 
 <a href="https://wiki.gnome.org/action/show/Projects/GnomeKeyring?action=show&redirect=GnomeKeyring"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Seahorse_icon_hicolor.svg/250px-Seahorse_icon_hicolor.svg.png" width="200" alt="g-nome keyring"></a>
-
 
 ### KWallet
 
