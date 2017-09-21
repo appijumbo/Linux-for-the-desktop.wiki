@@ -273,17 +273,9 @@ If you've ever use Windows or [Apples Mac keychain](https://support.apple.com/kb
 
 ### To filter out a lot of unwanted communications, use a Firewall
 
-Ensure your Firewall is turned ON
+Ensure your Firewall is turned ON; Joe Collins does a nice job of explaining [how to turn on the Gufw](https://youtu.be/4Ofj2hBlo3Q?t=1m57s) (the Graphical Uncomplicated Firewall) in this video.
 
 <a href="http://gufw.org/"><img src="https://help.ubuntu.com/community/Gufw?action=AttachFile&do=get&target=enabled.png" width="300" alt="Gufw firewall"></a>
-
-To see if its turned on
-
-##### Linux Mint
-
-
-##### Ubuntu MATE
-
 
 
 Linux security: IBM LPIC sheet
