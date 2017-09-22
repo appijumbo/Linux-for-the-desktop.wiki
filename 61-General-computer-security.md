@@ -1,6 +1,6 @@
 ## Police and Citizens Advice on Cyber Crime
 
-**UK Police advice**
+### UK Police advice
 
 [The Little book of Cyber Scams is produced by the UK Police](https://www.thamesvalley.police.uk/about-us/publications-and-documents/little-book-cyber-scams/)
 
@@ -8,22 +8,22 @@
 
 > “..This booklet has been developed to inform businesses and residents ... about current risks and assist them in taking the necessary steps to protect themselves against cyber criminals.”
 
-Current cyber fraud trends
+#### Current cyber fraud trends
 
-Business risks
+#### Business risks
 
-Cyber dependent crimes
-   * hacking
-   * DDoS 
-   * malware
-   * social engineering
-   * Data leakage
+#### Cyber dependent crimes
+     * hacking
+     * DDoS 
+     * malware
+     * social engineering
+     * Data leakage
 
-Wi-Fi hotspots
+#### Wi-Fi hotspots
 
 
 
-**UK Citizens Advice**
+### UK Citizens Advice
 
 [How scammers can take over your computer](https://www.citizensadvice.org.uk/consumer/scams/scams/common-scams/computer-and-online-scams/how-scammers-can-take-over-your-computer/)
 
