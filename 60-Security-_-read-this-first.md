@@ -4,14 +4,14 @@ Since one can’t assume previous knowledge, guidance on security has been split
 
 which covers
 
-* Police and Citizens Advice on Cyber Crime
+* Police and citizens advice on cyber crime
 * Passwords
-* Two Factor Authentication
+* Two factor authentication
 * How to avoid attacks
 * Cleaning your system
 * Reporting cyber crime
 
-## Linux Specific Security
+## Linux specific security
 
 **Backups**
 
