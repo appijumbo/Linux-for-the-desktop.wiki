@@ -8,6 +8,21 @@
 
 > “..This booklet has been developed to inform businesses and residents ... about current risks and assist them in taking the necessary steps to protect themselves against cyber criminals.”
 
+Current cyber fraud trends
+
+Business risks
+
+Cyber dependent crimes
+   * hacking
+   * DDoS 
+   * malware
+   * social engineering
+   * Data leakage
+
+Wi-Fi hotspots
+
+
+
 **UK Citizens Advice**
 
 [How scammers can take over your computer](https://www.citizensadvice.org.uk/consumer/scams/scams/common-scams/computer-and-online-scams/how-scammers-can-take-over-your-computer/)
