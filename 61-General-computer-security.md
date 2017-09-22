@@ -1,9 +1,33 @@
+## Police and Citizens Advice on Cyber Crime
+
+**UK Police advice**
+
+[The Little book of Cyber Scams is produced by the UK Police](https://www.thamesvalley.police.uk/about-us/publications-and-documents/little-book-cyber-scams/)
+
+<a href="https://www.thamesvalley.police.uk/about-us/publications-and-documents/little-book-cyber-scams/"><img src="https://i1.wp.com/qureshi.me/wp-content/uploads/2017/07/thelittlebookofcybercrime.png?fit=1030%2C485&ssl=1" width="600" alt="the little book of cyber crime"></a>
+
+> “..This booklet has been developed to inform businesses and residents ... about current risks and assist them in taking the necessary steps to protect themselves against cyber criminals.”
+
+**UK Citizens Advice**
+
+[How scammers can take over your computer](https://www.citizensadvice.org.uk/consumer/scams/scams/common-scams/computer-and-online-scams/how-scammers-can-take-over-your-computer/)
+
+> Scams are schemes to con you out of your money. They can arrive by post, phone call, text message, email, or a scammer may turn up at your home.
+
+> Computer hackers use computer viruses to gain access to your computer details, to steal your money and identity, then scam you.  They may also get into your wireless (Wi-Fi) network for the same reason.
+      
+> Fake emails and websites can trick you into buying something bogus or handing over personal details. For example websites that appear to sell event tickets. You pay for the tickets but they never arrive.
+
+* Viruses
+* Spyware
+* Wi-fi eavesdropping
+* Ransomware 
+* Scareware
+* Phone calls pretending to be from computer companies
+
 The advice to UK nationals on computer security in basic form is the [Cyber Aware](https://www.cyberaware.gov.uk/) campaign 
 
-
 <a href="https://www.cyberaware.gov.uk/blog/britons-urged-take-cyber-security-seriously-home-security"><img src="https://www.cyberaware.gov.uk/sites/cyberstreetwise/files/styles/header_image/public/isitsecure2.jpg?itok=Pf7dxR74" width="800" alt="Britons urged take cyber security seriously home security"></a>
-
-
 
 > While 82% of British households have double locks or deadlocks, only 32% follow the latest government advice to use three random words to create a strong password and on average only 52% regularly download the latest software or app updates.
 
