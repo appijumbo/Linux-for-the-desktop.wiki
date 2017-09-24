@@ -194,7 +194,7 @@ A blank book that's small enough to be hidden inside something disguised or insi
 an example of a book safe
 -->
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/d/d4/Top_secret.png" width="350" alt="top secret logo">
+<img src="https://upload.wikimedia.org/wikipedia/commons/4/41/Topsecretsidebar.jpg" width="350" alt="top secret logo">
 
 **The golden rule:**
 
