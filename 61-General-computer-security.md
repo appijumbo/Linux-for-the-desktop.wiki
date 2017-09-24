@@ -84,10 +84,11 @@ Well **four** random English words randomly picked such as "sourceinterfacesgath
 
 **Overall basic password advice: **
 
-**Use 3 random words, **but** also include some symbols and numbers eg**
+**Use 3 random words,** **but** **also include some symbols and numbers** for example:
 
 ## quality%medicine£purchased
 
+----
 
 Here's youTuber Quidsup who is an IT security engineer has produced a video showing [how easy it is to crack weak WiFi passwords](https://youtu.be/F6qmhcR-4Jk). Its a somewhat technical but at least it gives you an idea of how easy it can be if your not careful with passwords.
 
