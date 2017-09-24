@@ -1,3 +1,22 @@
+## How important is Cyber Security? Ans: very
+
+The UK's [Cyber Aware](https://www.cyberaware.gov.uk/) campaign reports that
+
+<a href="https://www.cyberaware.gov.uk/blog/britons-urged-take-cyber-security-seriously-home-security"><img src="https://www.cyberaware.gov.uk/sites/cyberstreetwise/files/styles/header_image/public/isitsecure2.jpg?itok=Pf7dxR74" width="500" alt="Britons urged take cyber security seriously home security"></a>
+
+> While 82% of British households have double locks or deadlocks, only 32% follow the latest government advice to use three random words to create a strong password and on average only 52% regularly download the latest software or app updates.
+
+> Latest figures from ONS show that cyber crime was one of the most common offences committed in 2016, with an estimated 2m cyber crime incidents compared to 686,000 domestic burglary offences.
+
+> According to the National Cyber Security Centre, a part of GCHQ, the best ways to protect yourself from cyber crime are to:
+
+Their basic advice is 
+
+> * **Always download the latest software and app updates**, they contain vital security upgrades which help protect your devices from viruses and hackers. The most common reason respondents across the UK gave for not downloading software updates was that it takes too long. In reality, it only takes a few minutes compared to the time it can take to recover from a cyber hack. 
+
+> * **Use three random words to create a strong password**. Weak passwords can allow hackers to use victims’ email to gain access to many of their personal accounts, leaving them vulnerable to identity theft and fraud.  
+
+
 ## Police and Citizens Advice on Cyber Crime
 
 ### UK Police advice
@@ -8,52 +27,37 @@
 
 > “..This booklet has been developed to inform businesses and residents ... about current risks and assist them in taking the necessary steps to protect themselves against cyber criminals.”
 
-#### Current cyber fraud trends
+The booklet discusses
 
-#### Business risks
+* Current cyber fraud trends
 
-#### Cyber dependent crimes
+* Business risks
+
+* Cyber dependent crimes including:
+
      * hacking
      * DDoS 
      * malware
      * social engineering
      * Data leakage
 
-#### Wi-Fi hotspots
-
+* Wi-Fi hotspot attacks
 
 
 ### UK Citizens Advice
 
-[How scammers can take over your computer](https://www.citizensadvice.org.uk/consumer/scams/scams/common-scams/computer-and-online-scams/how-scammers-can-take-over-your-computer/)
+The UK Citizens advice bureau has a site on [How scammers can take over your computer](https://www.citizensadvice.org.uk/consumer/scams/scams/common-scams/computer-and-online-scams/how-scammers-can-take-over-your-computer/) discussing the basic mechanisms.
 
-> Scams are schemes to con you out of your money. They can arrive by post, phone call, text message, email, or a scammer may turn up at your home.
+* Scams to con you out of your money via post, phone call, text message, email, or even physically coming to your home.
 
-> Computer hackers use computer viruses to gain access to your computer details, to steal your money and identity, then scam you.  They may also get into your wireless (Wi-Fi) network for the same reason.
+* Viruses to to steal money, identity, then scam you.  
+
+* Wi-Fi access to steal from and con you.
       
-> Fake emails and websites can trick you into buying something bogus or handing over personal details. For example websites that appear to sell event tickets. You pay for the tickets but they never arrive.
+* Fake emails and websites to trick you
 
-* Viruses
-* Spyware
-* Wi-fi eavesdropping
-* Ransomware 
-* Scareware
-* Phone calls pretending to be from computer companies
 
-The advice to UK nationals on computer security in basic form is the [Cyber Aware](https://www.cyberaware.gov.uk/) campaign 
-
-<a href="https://www.cyberaware.gov.uk/blog/britons-urged-take-cyber-security-seriously-home-security"><img src="https://www.cyberaware.gov.uk/sites/cyberstreetwise/files/styles/header_image/public/isitsecure2.jpg?itok=Pf7dxR74" width="800" alt="Britons urged take cyber security seriously home security"></a>
-
-> While 82% of British households have double locks or deadlocks, only 32% follow the latest government advice to use three random words to create a strong password and on average only 52% regularly download the latest software or app updates.
-
-> Latest figures from ONS show that cyber crime was one of the most common offences committed in 2016, with an estimated 2m cyber crime incidents compared to 686,000 domestic burglary offences.
-
-> According to the National Cyber Security Centre, a part of GCHQ, the best ways to protect yourself from cyber crime are to:
-
-> * **Always download the latest software and app updates**, they contain vital security upgrades which help protect your devices from viruses and hackers. The most common reason respondents across the UK gave for not downloading software updates was that it takes too long. In reality, it only takes a few minutes compared to the time it can take to recover from a cyber hack. 
-
-> * **Use three random words to create a strong password**. Weak passwords can allow hackers to use victims’ email to gain access to many of their personal accounts, leaving them vulnerable to identity theft and fraud.  
-
+## Reporting Crime
 
 And **if you live in the UK** and believe you have been a victim of cyber crime then you can contact the police at [ActionFraud](https://www.actionfraud.police.uk/) which  is the UK’s national fraud and cyber crime reporting centre.
 
