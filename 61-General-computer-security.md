@@ -56,15 +56,6 @@ The UK Citizens advice bureau has a site on [How scammers can take over your com
       
 * Fake emails and websites to trick you
 
-
-## Reporting Crime
-
-And **if you live in the UK** and believe you have been a victim of cyber crime then you can contact the police at [ActionFraud](https://www.actionfraud.police.uk/) which  is the UK’s national fraud and cyber crime reporting centre.
-
-
-<a href="https://www.actionfraud.police.uk/"><img src="http://www.actionfraud.police.uk/sites/default/files/Action-Fraud-tablet.jpg" width="800" alt="Action Fraud is the UK’s national fraud and cyber crime reporting centre. We provide a central point of contact for information about fraud and cyber crime"></a>
-
-
 ### Passwords
 
 Its difficult to remember passwords. In fact it's so bad even the [UK’s cyber-security chief ridicules public guidelines for internet passwords as impossible even for spies to follow](http://www.independent.co.uk/news/uk/politics/uk-cyber-security-chief-gchq-internet-passwords-guidelines-ciaran-martin-national-centre-a7578976.html)
@@ -486,3 +477,10 @@ To summarise
 
 ## Linux security: IBM LPIC sheet
 
+
+## Reporting Crime
+
+And **if you live in the UK** and believe you have been a victim of cyber crime then you can contact the police at [ActionFraud](https://www.actionfraud.police.uk/) which  is the UK’s national fraud and cyber crime reporting centre.
+
+
+<a href="https://www.actionfraud.police.uk/"><img src="http://www.actionfraud.police.uk/sites/default/files/Action-Fraud-tablet.jpg" width="800" alt="Action Fraud is the UK’s national fraud and cyber crime reporting centre. We provide a central point of contact for information about fraud and cyber crime"></a>
