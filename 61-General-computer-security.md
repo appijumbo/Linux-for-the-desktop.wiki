@@ -56,60 +56,51 @@ The UK Citizens advice bureau has a site on [How scammers can take over your com
       
 * Fake emails and websites to trick you
 
-### Passwords
+## Passwords
 
-Its difficult to remember passwords. In fact it's so bad even the [UK’s cyber-security chief ridicules public guidelines for internet passwords as impossible even for spies to follow](http://www.independent.co.uk/news/uk/politics/uk-cyber-security-chief-gchq-internet-passwords-guidelines-ciaran-martin-national-centre-a7578976.html)
+### Do NOT use the common passwords
 
-Indeed what are the most common passwords? We'll _"thanks"_ to some massive security breeches over the years we now know
+What are the most common passwords? We'll _"thanks"_ to some massive security breeches over the years we now know
 
 ![common passwords such as 123456, 123456789, qwerty, 12345678, 111111, 1234567890, 1234567, password, 123123, 987654321, qwertyuiop, mynoob, 123321, 666666, 18atcskd2w, 7777777, 1q2w3e4r, 654321, 555555, 3rjs1la7qe, google, 1q2w3e4r5t, 123qwe, zxcvbnm, 1q2w3e](http://isbuzz.wpengine.netdna-cdn.com/wp-content/uploads/Image-28.png)
 
 So whatever you do **DO NOT CHOOSE ONE OF THESE PASSWORDS!**
 
-### The NCSC advice - Use three random words
+### Use three random words - the NCSC advice
 
-They suggest that in many cases just [three random words is often a reasonable security and ease of use compromise](https://www.cyberaware.gov.uk/blog/three-random-words)
+The UK's National Cyber Security Centre's basic password advice is that in many cases just [three random words is often a reasonable security and ease of use compromise](https://www.cyberaware.gov.uk/blog/three-random-words)
 
 > "It is really hard for us to remember lots of complex, unique passwords. Instead we come up with methods to cope that are well known to cyber criminals. For example using ‘Pa55word!’ may follow the rules of using symbols and numbers but it’s easy for hackers to guess."
 
 > Three well-chosen random words provide a good compromise between strength and memorability.
 
-**BUT three random words can be cracked !**
+**BUT** three random words can be cracked with a so called 'dcitionary' attack
 
-### So how easy is it to crack a password?
+### So how easy is it to crack a pure dictionary based password?
 
 Well **four** random English words randomly picked such as "sourceinterfacesgatheredartists" according to one security research blogger [took security specialists just **5hrs 35mins** though it could have taken up to 4 days](http://www.netmux.com/blog/cracking-12-character-above-passwords). Introducing extra numbers and non alphanumeric characters would have scuppered this but it shows how easy it can be done with modern hardware.
 
-## **ADVICE: Use 3 random words, but also include some symbols and numbers eg**
+---
 
-**QUALITY>medicine#shop,84**
+**Overall basic password advice: **
+
+**Use 3 random words, **but** also include some symbols and numbers eg**
+
+## quality%medicine£purchased
+
 
 Here's youTuber Quidsup who is an IT security engineer has produced a video showing [how easy it is to crack weak WiFi passwords](https://youtu.be/F6qmhcR-4Jk). Its a somewhat technical but at least it gives you an idea of how easy it can be if your not careful with passwords.
 
 
-### Password Mangers
+## Password Manger Tools
 
-Given how hard it is to remember and generate passwords, there are various tools to do that for you known as password managers. 
-So [what does the UK's National Cyber Security Centre, think of password managers?](https://www.ncsc.gov.uk/blog-post/what-does-ncsc-think-password-managers) in short
+The worst thing you can do is
 
-> ...[people could use “password managers” to help them deal with the problem and potentially have a single strong password for things that matter most to apply better protections to a smaller number of things.](http://www.independent.co.uk/news/uk/politics/uk-cyber-security-chief-gchq-internet-passwords-guidelines-ciaran-martin-national-centre-a7578976.html)
-
-From [the NCSC password manager advice website](https://www.ncsc.gov.uk/blog-post/what-does-ncsc-think-password-managers)
-
-> Should I use a password manager?
-
->  **Yes. Password managers are a good thing**
-
-They go into the various types of password mangers in a little more detail but finish with the following thoughtful statement
-
-> The NCSC is working to help us all reduce our reliance on passwords, and to move towards a future where we make greater use of better, more secure, more usable authentication mechanisms instead...
-
-> **Password managers are a good thing - for now. But we hope not forever.**
 
 
 ### Physical Password Management
 
-There are password books for sale such as:
+Another traditional approach is to have a book with passwords in it. There are password books for sale such as:
 
 <a href="http://www.ebay.co.uk/bhp/password-book"><img src="https://images-na.ssl-images-amazon.com/images/I/91a-DnnN5WL.jpg" width="600" alt="a password book"></a>
 
@@ -127,6 +118,18 @@ https://i.ytimg.com/vi/oW9cYSuNRoU/maxresdefault.jpg
 an example of a book safe
 
 A book can't be hacked into, but it can be stolen or damaged and its messier to change passwords. However this may be a good way forward if you don't have too many passwords to remember.
+
+Given how hard it is to remember and generate passwords, there are various tools to do that for you known as password managers. 
+
+### [What does the UK's National Cyber Security Centre, think of password managers?](https://www.ncsc.gov.uk/blog-post/what-does-ncsc-think-password-managers) in short
+
+> ...[people could use “password managers” to help them deal with the problem and potentially have a single strong password for things that matter most to apply better protections to a smaller number of things.](http://www.independent.co.uk/news/uk/politics/uk-cyber-security-chief-gchq-internet-passwords-guidelines-ciaran-martin-national-centre-a7578976.html)
+
+From [the NCSC password manager advice website](https://www.ncsc.gov.uk/blog-post/what-does-ncsc-think-password-managers)
+
+> Should I use a password manager?
+
+>  **Yes. Password managers are a good thing**
 
 
 ### Creating a password
