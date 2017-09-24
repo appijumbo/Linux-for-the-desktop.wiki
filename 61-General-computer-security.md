@@ -158,7 +158,7 @@ Kikkerland Password Keeper (NB01)
 Etsy: Notebook necklace Book pendant Leather mini book Tiny notebook
 
 
-<a href="https://www.etsy.com/uk/listing/192453541/plain-tiny-notebook-tiny-journal?ga_order=most_relevant&ga_search_type=all&ga_view_type=gallery&ga_search_query=tiny%20blank%20book&ref=sr_gallery_2><img src="https://img0.etsystatic.com/032/0/9568544/il_570xN.614527614_siiz.jpg" width="200" alt="a password book"></a>
+<a href="https://www.etsy.com/uk/listing/192453541/plain-tiny-notebook-tiny-journal?ga_order=most_relevant&ga_search_type=all&ga_view_type=gallery&ga_search_query=tiny%20blank%20book&ref=sr_gallery_2"><img src="https://img0.etsystatic.com/032/0/9568544/il_570xN.614527614_siiz.jpg" width="200" alt="a password book"></a>
 
 Etsy: Plain Tiny Notebook, Tiny Journal, Handmade Tiny Diary and Jotter
 
