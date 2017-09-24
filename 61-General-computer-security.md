@@ -95,7 +95,7 @@ Here's youTuber Quidsup who is an IT security engineer has produced a video show
 
 ## How to manage your passwords
 
-**The worst thing you can do is**
+### The worst thing you can do!
 
 <a href="Hacked French network exposed its own passwords during TV interview"><img src="https://slpowers.files.wordpress.com/2015/04/dreamstime_m_15246603.jpg" width="600" alt="passwords on post-it notes"></a>
 
