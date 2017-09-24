@@ -139,7 +139,7 @@ In one [broadcast TV interview, passwords written on post-it-notes were exposed 
 
 Probably the easiest approach is to have a physical book with passwords in it. Indeed there are password books for sale such as:
 
-<a href="http://www.ebay.co.uk/bhp/password-book"><img src="https://images-na.ssl-images-amazon.com/images/I/91a-DnnN5WL.jpg" width="600" alt="a password book"></a>
+<a href="http://www.ebay.co.uk/bhp/password-book"><img src="https://images-na.ssl-images-amazon.com/images/I/91a-DnnN5WL.jpg" width="400" alt="a password book"></a>
 
 though a **cheap blank book** is just as good. 
 
