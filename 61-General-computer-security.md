@@ -387,7 +387,7 @@ If you've ever use Windows or [Apples Mac keychain](https://support.apple.com/kb
 
 ## Three Factor Identification - "know, have, are"
 
-Something you know (**password**); have (**smart card**); are (**fingerprint**)
+Something you know (**password**);    have (**smart card**);    are (**fingerprint**)
 
 <a href="https://www.cs.cornell.edu/courses/cs513/2005fa/NNLauthPeople.html"><img src="https://themerkle.com/wp-content/uploads/2017/03/shutterstock_492165340.jpg" width="600" alt="Something You Know, Have, or Are"></a>
 
