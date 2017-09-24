@@ -131,7 +131,9 @@ In one [broadcast TV interview, passwords written on post-it-notes were exposed 
 * Can they be easily lost or destroyed, mislaid etc?
   This will certainly happen if you just pin them to your desk!
 
-**SO GET YOUR PASSWORDS MANAGEMENT ORGANISED !!**
+----
+
+### **GET YOUR PASSWORDS MANAGEMENT ORGANISED !**
 
 -----
 
@@ -164,7 +166,9 @@ A blank book that's small enough to be hidden inside something disguised or insi
 
 an example of a book safe
 
-**The golden rule: this book cannot fall into the 'enemies' hands!**
+**The golden rule: 
+
+#### this book cannot fall into the 'enemies' hands!**
 
 
 ### Password Manager software
