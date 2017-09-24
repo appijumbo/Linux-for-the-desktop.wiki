@@ -391,6 +391,9 @@ Something you know (**password**);    have (**smart card**);    are (**fingerpri
 
 <a href="https://www.cs.cornell.edu/courses/cs513/2005fa/NNLauthPeople.html"><img src="https://themerkle.com/wp-content/uploads/2017/03/shutterstock_492165340.jpg" width="600" alt="Something You Know, Have, or Are"></a>
 
+
+-----
+
 ## How to avoid certain attacks
 
 ### To filter out a lot of unwanted communications, use a Firewall
