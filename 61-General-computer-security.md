@@ -82,7 +82,7 @@ Well **four** random English words randomly picked such as "sourceinterfacesgath
 
 ---
 
-**Overall basic password advice: **
+**Overall basic password advice:**
 
 **Use 3 random words,** **but** **also include some symbols and numbers** for example:
 
