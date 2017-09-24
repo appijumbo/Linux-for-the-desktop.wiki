@@ -363,9 +363,9 @@ If you've ever use Windows or [Apples Mac keychain](https://support.apple.com/kb
 
 ### Gnome Keyring
 
-> "a collection of components in GNOME that store secrets, passwords, keys, certificates and make them available to applications."
-
 <a href="https://wiki.gnome.org/action/show/Projects/GnomeKeyring?action=show&redirect=GnomeKeyring"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Seahorse_icon_hicolor.svg/250px-Seahorse_icon_hicolor.svg.png" width="200" alt="g-nome keyring"></a>
+
+> "a collection of components in GNOME that store secrets, passwords, keys, certificates and make them available to applications."
 
 ### KWallet
 
