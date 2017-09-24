@@ -385,15 +385,15 @@ If you've ever use Windows or [Apples Mac keychain](https://support.apple.com/kb
 
 <a href="https://www.macworld.com/article/3184650/ios/how-to-set-up-two-factor-authentication-for-your-apple-id-and-icloud-account.html"><img src="https://images.techhive.com/images/article/2017/03/two_factor_setup_iphone_2-100715155-orig.jpg" width="300" alt="Google two factor authentication app at the play store"></a>
 
-## Three Factor Identification - or more simply "something you know, have, or are"
+## Three Factor Identification - "know, have, are"
 
 Something you
 
-* Know (eg. a password)
+* **Know** (eg. a password)
 
-* Have (eg. a smart card)
+* **Have** (eg. a smart card)
 
-* Are (eg. a fingerprint)
+* **Are** (eg. a fingerprint)
 
 <a href="https://www.cs.cornell.edu/courses/cs513/2005fa/NNLauthPeople.html"><img src="https://themerkle.com/wp-content/uploads/2017/03/shutterstock_492165340.jpg" width="600" alt="Something You Know, Have, or Are"></a>
 
