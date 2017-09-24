@@ -97,7 +97,7 @@ The UK's National Cyber Security Centre's basic password advice is that in many 
 
 > Three well-chosen random words provide a good compromise between strength and memorability.
 
-**BUT** three random words can be cracked with a so called 'dcitionary' attack
+**BUT** three random words can be cracked with a so called 'dictionary' attack
 
 ### So how easy is it to crack a pure dictionary based password?
 
