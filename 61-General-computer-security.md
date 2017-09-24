@@ -377,15 +377,15 @@ If you've ever use Windows or [Apples Mac keychain](https://support.apple.com/kb
 
 ## Two factor identification (2FA) on sites or more simply "passwords for your passwords"
 
-##### Google's Android
+#### Google's Android
 
 <a href="https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2"><img src="https://lh3.googleusercontent.com/XCnRvmucMApw3Xs27cMeR5I_Mx1qiiDLjq-9fGzjX6VfbVC4IztvTC7NwQUzBl-qhLaW=h900" width="100" alt="Google two factor authentication app at the play store"></a>
 
-##### Apple's iOS
+#### Apple's iOS
 
 <a href="https://www.macworld.com/article/3184650/ios/how-to-set-up-two-factor-authentication-for-your-apple-id-and-icloud-account.html"><img src="https://images.techhive.com/images/article/2017/03/two_factor_setup_iphone_2-100715155-orig.jpg" width="300" alt="Google two factor authentication app at the play store"></a>
 
-### Three Factor Identification - Something You Know, Have, or Are
+## Three Factor Identification - Something You Know, Have, or Are
 
 * Something you know (eg. a password)
 
