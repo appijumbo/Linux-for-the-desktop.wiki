@@ -93,7 +93,7 @@ Well **four** random English words randomly picked such as "sourceinterfacesgath
 Here's youTuber Quidsup who is an IT security engineer has produced a video showing [how easy it is to crack weak WiFi passwords](https://youtu.be/F6qmhcR-4Jk). Its a somewhat technical but at least it gives you an idea of how easy it can be if your not careful with passwords.
 
 
-## Password Manger Tools
+## How to manage your passwords
 
 The worst thing you can do is
 
