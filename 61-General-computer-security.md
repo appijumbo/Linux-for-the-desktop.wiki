@@ -451,6 +451,44 @@ At the bear minimum, three or four random words like ‘bottleexcitedelephant’
 
 Or even better use a password manager of some sort to generate the password.
 
+### WiFi router Hacking
+
+Lifewire have a good article on how to secure a WIFi router
+https://www.lifewire.com/securing-your-new-wireless-router-2487673
+
+In summary
+1. Set a Strong Router Admin Password
+2. Upgrade Your Router's Firmware
+3. Turn on WPA2 Wireless Encryption
+4. Set a Strong SSID (Wireless Network Name) and Pre-Shared Key (Wireless Network Password)
+5. Turn on Your Router's Firewall And Configure it
+6. Enable Your Router's 'Stealth Mode' (if available)
+7. Disable Your Router's 'Admin Via Wireless' Feature
+
+To change your WiFi routers password (summarised)
+https://www.lifewire.com/how-to-change-your-wifi-networks-password-2487651
+
+1. Determine The Admin Interface For Your Router And Enter it in Your Web Browser
+2. Log into The Administrative Console on Your Router
+3. Under The Wireless Security Configuration Section, Ensure That You Are Using The Latest Encryption Available
+4. Create a Strong Password For The Pre-Shared Key (Wireless Network Password)
+
+Likewise security engineer Quidsup has produced a video on basic methods to crack (ie break into a Wi-Fi router) and how to defend from these attacks.
+
+https://youtu.be/F6qmhcR-4Jk
+
+https://fthmb.tqn.com/U2cE2intqEk8EJYDyH_O_WuSDbo=/768x0/filters:no_upscale()/about/103982623-56a6a5773df78cf7728f91e1.jpg
+
+In brief
+
+1) Don’t assume that your Wi-Fi can’t be picked up, antennas can be easily bought and made to pick up WiFi radio signals from even a mile a way. https://youtu.be/F6qmhcR-4Jk?t=3m26s
+2) Use WPA2
+3) WPS uses a 7 digit pin number. In 2011 a flaw was found to allows the pin number to be cracked in a matter of hours. Turn WPS OFF.
+4) Perfectly legitimate ‘pen testing’ (security testing) tools can be used to crack WiFi  eg https://youtu.be/F6qmhcR-4Jk?t=6m24s
+5) Rename your router
+
+https://i.ytimg.com/vi/F6qmhcR-4Jk/hqdefault.jpg?sqp=-oaymwEXCPYBEIoBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBfIMhdolf8y0TCu9eIo4zNQBAtNQ
+
 ### Infected media
 
 Don't just plug in ‘free’ USB sticks or ones that have bee conveniently accidentally ‘lost’ on a train or public place. You don’t know what people have put on them or if they have been deliberately left there to infect peoples machines. Your potentially dealing with highly organised and sophisticated criminals that will happily leave you a nice ‘present’ for access to your machine, and remember nothing will look broken, things will work perfectly and yet your machine may well be infected.
