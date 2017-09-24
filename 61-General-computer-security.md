@@ -108,9 +108,7 @@ In one broadcast TV interview, passwords written on post-it-notes were exposed t
 * Can they be easily lost or destoyed, mislaid etc?
   This will certainly happen if you just pin them to your desk!
 
-In shot
-
-**GET YOUR PASSWORDS MANAGEMENT ORGANISED**
+**so GET YOUR PASSWORDS MANAGEMENT ORGANISED**
 
 ### Physical Password Management
 Another traditional approach is to have a book with passwords in it. There are password books for sale such as:
