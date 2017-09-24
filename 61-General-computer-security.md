@@ -187,10 +187,11 @@ A blank book that's small enough to be hidden inside something disguised or insi
 an example of a book safe
 -->
 
-**The golden rule: 
+**The golden rule:**
 
-#### this book cannot fall into the 'enemies' hands!**
+### _this book cannot fall into the 'enemies' hands!_
 
+-----
 
 ### Password Manager software
 
