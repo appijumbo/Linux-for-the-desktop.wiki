@@ -387,11 +387,13 @@ If you've ever use Windows or [Apples Mac keychain](https://support.apple.com/kb
 
 ## Three Factor Identification - or more simply "something you know, have, or are"
 
-* Something you know (eg. a password)
+Something you
 
-* Something you have (eg. a smart card)
+* Know (eg. a password)
 
-* Something you are (eg. a fingerprint)
+* Have (eg. a smart card)
+
+* Are (eg. a fingerprint)
 
 <a href="https://www.cs.cornell.edu/courses/cs513/2005fa/NNLauthPeople.html"><img src="https://themerkle.com/wp-content/uploads/2017/03/shutterstock_492165340.jpg" width="600" alt="Something You Know, Have, or Are"></a>
 
