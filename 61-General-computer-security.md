@@ -184,6 +184,16 @@ From [the NCSC password manager advice website](https://www.ncsc.gov.uk/blog-pos
 >  ### Yes. Password managers are a good thing## 
 
 
+We will discuss the following password management software tools:
+
+* LastPass
+* Bitwarden
+* KeeWeb
+* LessPass
+* KeyPassXC
+* KeyPass 2.36
+* Gnome Keyring
+* Kwallet
 
 #### [LastPass](https://www.lastpass.com/)
 
