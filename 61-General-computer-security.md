@@ -95,12 +95,24 @@ Here's youTuber Quidsup who is an IT security engineer has produced a video show
 
 ## How to manage your passwords
 
-The worst thing you can do is
+**The worst thing you can do is**
 
+<a href="Hacked French network exposed its own passwords during TV interview"><img src="https://slpowers.files.wordpress.com/2015/04/dreamstime_m_15246603.jpg" width="600" alt="passwords on post-it notes"></a>
 
+In one broadcast TV interview, passwords written on post-it-notes were exposed to the public leading to the entire TV company network being hacked and shut down.
+
+**What happens if someone breaks into your house?**
+
+* Will your passwords, which will proably be very valuable to criminals, be easily found? They certainly will if just put on post-it-notes.
+
+* Can they be easily lost or destoyed, mislaid etc?
+  This will certainly happen if you just pin them to your desk!
+
+In shot
+
+**GET YOUR PASSWORDS MANAGEMENT ORGANISED**
 
 ### Physical Password Management
-
 Another traditional approach is to have a book with passwords in it. There are password books for sale such as:
 
 <a href="http://www.ebay.co.uk/bhp/password-book"><img src="https://images-na.ssl-images-amazon.com/images/I/91a-DnnN5WL.jpg" width="600" alt="a password book"></a>
