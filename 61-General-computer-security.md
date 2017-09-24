@@ -148,17 +148,17 @@ though a **cheap blank book is just as good**, in fact sometimes better because 
 You might also want to consider accordion style micro miniature magnetic password books such as:
 
 
-<a href="https://www.amazon.com/Kikkerland-NB01-Password-Keeper/dp/B014A79QE4/ref=pd_sbs_229_6?_encoding=UTF8&pd_rd_i=B014A79QE4&pd_rd_r=2JGCPV6JPZA3A5Z9F1E7&pd_rd_w=BZqIQ&pd_rd_wg=WhH3W&psc=1&refRID=2JGCPV6JPZA3A5Z9F1E7"><img src="https://images-na.ssl-images-amazon.com/images/I/41A3YtnYVVL._SX425_.jpg" width="200" alt="a password book"></a
+<a href="https://www.amazon.com/Kikkerland-NB01-Password-Keeper/dp/B014A79QE4/ref=pd_sbs_229_6?_encoding=UTF8&pd_rd_i=B014A79QE4&pd_rd_r=2JGCPV6JPZA3A5Z9F1E7&pd_rd_w=BZqIQ&pd_rd_wg=WhH3W&psc=1&refRID=2JGCPV6JPZA3A5Z9F1E7"><img src="https://images-na.ssl-images-amazon.com/images/I/41A3YtnYVVL._SX425_.jpg" width="200" alt="a password book"></a>
 
 Kikkerland Password Keeper (NB01) 
 
 
-<a href="https://www.etsy.com/uk/listing/272783122/notebook-necklace-book-pendant-leather?ga_order=most_relevant&ga_search_type=all&ga_view_type=gallery&ga_search_query=tiny%20blank%20book&ref=sr_gallery_1"><img src="https://img0.etsystatic.com/176/0/10227115/il_570xN.1082340150_ru0v.jpg" width="200" alt="a password book"></a
+<a href="https://www.etsy.com/uk/listing/272783122/notebook-necklace-book-pendant-leather?ga_order=most_relevant&ga_search_type=all&ga_view_type=gallery&ga_search_query=tiny%20blank%20book&ref=sr_gallery_1"><img src="https://img0.etsystatic.com/176/0/10227115/il_570xN.1082340150_ru0v.jpg" width="200" alt="a password book"></a>
 
 Etsy: Notebook necklace Book pendant Leather mini book Tiny notebook
 
 
-<a href="https://www.etsy.com/uk/listing/192453541/plain-tiny-notebook-tiny-journal?ga_order=most_relevant&ga_search_type=all&ga_view_type=gallery&ga_search_query=tiny%20blank%20book&ref=sr_gallery_2><img src="https://img0.etsystatic.com/032/0/9568544/il_570xN.614527614_siiz.jpg" width="200" alt="a password book"></a
+<a href="https://www.etsy.com/uk/listing/192453541/plain-tiny-notebook-tiny-journal?ga_order=most_relevant&ga_search_type=all&ga_view_type=gallery&ga_search_query=tiny%20blank%20book&ref=sr_gallery_2><img src="https://img0.etsystatic.com/032/0/9568544/il_570xN.614527614_siiz.jpg" width="200" alt="a password book"></a>
 
 Etsy: Plain Tiny Notebook, Tiny Journal, Handmade Tiny Diary and Jotter
 
