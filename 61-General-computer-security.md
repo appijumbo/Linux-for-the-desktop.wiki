@@ -131,7 +131,9 @@ In one [broadcast TV interview, passwords written on post-it-notes were exposed 
 * Can they be easily lost or destroyed, mislaid etc?
   This will certainly happen if you just pin them to your desk!
 
-**so GET YOUR PASSWORDS MANAGEMENT ORGANISED**
+**SO GET YOUR PASSWORDS MANAGEMENT ORGANISED !!**
+
+-----
 
 ### Physical Password Management
 
