@@ -226,6 +226,8 @@ We will discuss the following password management software tools:
 * Gnome Keyring
 * Kwallet
 
+----
+
 #### [LastPass](https://www.lastpass.com/)
 
 > ["...a freemium password management service that stores encrypted passwords in private accounts. LastPass is standard with a web interface, but also includes plug-ins for many web browsers and apps for many smartphones..."](https://en.wikipedia.org/wiki/LastPass)
@@ -235,6 +237,8 @@ A very popular password manage and easy to install as an extension on most brows
 Though lastPass has been hacked a number of times so far it appears that its encryption and security has fended of the worst of the cyber attacks. However the big issue with LastPass is that you passwords , though heavily encrypted, are stored in the 'cloud' i.e. someone else's computer, in fact some other country and legal jurisdiction too.
 
 <a href="https://www.lastpass.com/"><img src="https://lh3.googleusercontent.com/0VlfPMhEKP_VKwbWQc9OqPSCLPsrd1rQlYGRkstwWWu83rJGiHVLbMntWzIqH8GNobOi=w300" width="200" alt="Lass pass password manger"></a>
+
+-----
 
 #### [BitWarden](https://bitwarden.com/)
 
@@ -251,11 +255,15 @@ Though lastPass has been hacked a number of times so far it appears that its enc
 
 * As a business bitwarden claim that if they did anything questionable they would be out of business.
 
+----
+
 #### [Encryptr](https://spideroak.com/encryptr/)
 
 > "a cloud-based password manager and e-wallet. It was built on the zero-knowledge Crypton framework and is currently available for Android, Linux, macOS, iOS and Windows. It is free, open source and uses client-side encryption"
 
 <a href="https://spideroak.com/encryptr/"><img src="https://cdn.pixabay.com/photo/2013/11/21/07/30/keychain-214450_960_720.jpg" width="200" alt="Encrypt password manager"></a>
+
+-----
 
 #### [KeeWeb](https://keeweb.info/)
 
@@ -267,7 +275,7 @@ Judging by [KeeWeb's GitHub contributions](https://github.com/keeweb/keeweb/grap
 
 > ["Q: What will happen, if KeeWeb gets abandoned? A: You can switch to any other KeePass-compatible client. We don't lock you in."](https://github.com/keeweb/keeweb/wiki/FAQ)
 
-
+------
 
 #### [LessPass](https://lesspass.com/#/)
 
@@ -294,6 +302,8 @@ However the creator and lead developer [Guillaume Vincent addressed these concer
 > ["We really like the idea of ​​an open culture: all bugs that we find are visible. We document our algorithms and our approach: no magic, no black box"](https://blog.lesspass.com/lesspass-how-it-works-dde742dd18a4)
 
 [LessPass is **now a 'featured' 5 star add-on for Mozilla's Firefox**](https://addons.mozilla.org/en-US/firefox/addon/lesspass/), which exemplifies its quality as a project.
+
+------
 
 #### [KeePassXC](https://keepassxc.org/)
 
@@ -343,7 +353,9 @@ Featuring
 
 to install use the software manager as per normal
 
-## Password and security Keyrings for Linux
+------
+
+### Password and security Keyrings for Linux
 
 If you've ever use Windows or [Apples Mac keychain](https://support.apple.com/kb/PH20093?locale=en_US), there are two Linux alternatives Gnome Keyring and KDE KWallet
 
@@ -359,7 +371,9 @@ If you've ever use Windows or [Apples Mac keychain](https://support.apple.com/kb
 
 > "..a tool to manage the passwords on your KDE system. By using the KDE wallet subsystem it not only allows you to keep your own secrets but also to access and manage the passwords of every application that integrates with the KDE wallet."
 
-### Two factor identification on sites
+-----
+
+## Two factor identification on sites
 
 Passwords for your passwords?
 
