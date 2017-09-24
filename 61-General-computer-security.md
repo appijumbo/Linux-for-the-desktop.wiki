@@ -145,7 +145,7 @@ Probably the easiest approach is to have a physical book with passwords in it. I
 
 though a **cheap blank book is just as good**, in fact sometimes better because its more inconspicuous. 
 
-You might also want to consider miniature magnetic password books such as:
+You might also want to consider miniature password books such as:
 
 <br>
 <br>
