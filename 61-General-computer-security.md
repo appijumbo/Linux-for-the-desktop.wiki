@@ -58,6 +58,29 @@ The UK Citizens advice bureau has a site on [How scammers can take over your com
 
 ## Passwords
 
+
+### Creating a password
+
+![cartoon joke on passwords where a man wearing an 'I love my dog' t-shirt has his password guessed](https://www.pwnieexpress.com/hubfs/password_vs_passphrase.jpg)
+
+### NO1 advice 
+
+**DO NOT REUSE PASSWORDS**
+
+The advice from the NCSC on [how to avoid re-using passwords](https://www.ncsc.gov.uk/blog-post/living-password-re-use)
+ 
+  1. Use a password manager
+ 
+  2. Write your passwords down (and store them securely)
+ 
+  3. Make your accounts less valuable to attackers
+
+Here is a video from IT security guy Quidsup giving an [overview of password creation](https://youtu.be/7p7NhRfECBk) having considered many of the options, methods and use case. It's slightly technical but essentially says if you can use a random sequence, use a password manager if that helps and make sure your really important stuff ie bank and yes wi-fi router password is long and very random.
+
+Indeed Quids also discusses [how to create a random passwords using the Linux terminal](https://youtu.be/5uDoo6_d5Qs), though if you're a complete beginner to Linux I'd probably come back to this when your more confident.
+
+  * [Viruses and Rootkit scanning tools](https://www.maketecheasier.com/scan-linux-for-viruses-and-rootkits/amp/)
+
 ### Do NOT use the common passwords
 
 What are the most common passwords? We'll _"thanks"_ to some massive security breeches over the years we now know
@@ -82,7 +105,7 @@ Well **four** random English words randomly picked such as "sourceinterfacesgath
 
 ---
 
-**Overall basic password advice:**
+**Overall basic minimum security password advice:**
 
 **Use 3 random words,** **but** **also include some symbols and numbers** for example:
 
@@ -103,36 +126,48 @@ In one broadcast TV interview, passwords written on post-it-notes were exposed t
 
 **What happens if someone breaks into your house?**
 
-* Will your passwords, which will proably be very valuable to criminals, be easily found? They certainly will if just put on post-it-notes.
+* Will your passwords, which will be very valuable to criminals, be easily found? They certainly will if just put on post-it-notes.
 
-* Can they be easily lost or destoyed, mislaid etc?
+* Can they be easily lost or destroyed, mislaid etc?
   This will certainly happen if you just pin them to your desk!
 
 **so GET YOUR PASSWORDS MANAGEMENT ORGANISED**
 
 ### Physical Password Management
-Another traditional approach is to have a book with passwords in it. There are password books for sale such as:
+
+Probably the easiest approach is to have a physical book with passwords in it. Indeed there are password books for sale such as:
 
 <a href="http://www.ebay.co.uk/bhp/password-book"><img src="https://images-na.ssl-images-amazon.com/images/I/91a-DnnN5WL.jpg" width="600" alt="a password book"></a>
 
-**But** a cheap blank book, preferably one that's small enough to be hidden inside something disguised or inside a boring well read looking book safe for example i.e. that looks inconspicuous on a shelf or such may suit some.
+though a **cheap blank book** is just as good. 
 
-<!--
-<img src="http://www.howtomakeabooksafe.com/images/basic-25.jpg" width="800" alt="a book safe">
-<img src="https://img1.etsystatic.com/005/0/5215851/il_fullxfull.364222377_qw8j.jpg" width="800" alt="a book safe">
+* Advantages of a physical book
+    * Can't be hacked into
+    * No batteries required
+    * Easy to pass to a trusted family or friend
+ 
+* Disadvantages of a physical book
+    * Can be easily stolen 
+    * Easily damaged (coffee)
+    * Messier to change passwords - pages need to be torn out
+    * Need to make sure handwriting is clear
 
-https://i.ytimg.com/vi/oW9cYSuNRoU/maxresdefault.jpg
--->
+However this is an excellent way forward if you don't have too many passwords to remember.
+
+**Book Safe**
+
+A blank book that's small enough to be hidden inside something disguised or inside a boring well read book safe that looks inconspicuous on a shelf could be an option. 
 
 <a href="https://youtu.be/oW9cYSuNRoU"><img src="https://img1.etsystatic.com/005/0/5215851/il_fullxfull.364222377_qw8j.jpg" style="border: 5px solid red; padding: 5px; width:100;" alt="Make a Book with a Secret Compartment"></a>
 
 an example of a book safe
 
-A book can't be hacked into, but it can be stolen or damaged and its messier to change passwords. However this may be a good way forward if you don't have too many passwords to remember.
+**The golden rule: this book cannot fall into the 'enemies' hands!**
 
-Given how hard it is to remember and generate passwords, there are various tools to do that for you known as password managers. 
 
-### [What does the UK's National Cyber Security Centre, think of password managers?](https://www.ncsc.gov.uk/blog-post/what-does-ncsc-think-password-managers) in short
+### Password Manager software
+
+These software tools not only store your passwords, but also help you create passwords too. So [what does the UK's National Cyber Security Centre, think of password managers?](https://www.ncsc.gov.uk/blog-post/what-does-ncsc-think-password-managers)
 
 > ...[people could use “password managers” to help them deal with the problem and potentially have a single strong password for things that matter most to apply better protections to a smaller number of things.](http://www.independent.co.uk/news/uk/politics/uk-cyber-security-chief-gchq-internet-passwords-guidelines-ciaran-martin-national-centre-a7578976.html)
 
@@ -140,43 +175,9 @@ From [the NCSC password manager advice website](https://www.ncsc.gov.uk/blog-pos
 
 > Should I use a password manager?
 
->  **Yes. Password managers are a good thing**
+>  ### Yes. Password managers are a good thing## 
 
 
-### Creating a password
-
-![cartoon joke on passwords where a man wearing an 'I love my dog' t-shirt has his password guessed](https://www.pwnieexpress.com/hubfs/password_vs_passphrase.jpg)
-
-### NO1 advice 
-
-**DO NOT REUSE PASSWORDS**
-
-The advice from the NCSC on [how to avoid re-using passwords](https://www.ncsc.gov.uk/blog-post/living-password-re-use)
- 
-  1. Use a password manager
- 
-  2. Write your passwords down (and store them securely)
- 
-  3. Make your accounts less valuable to attackers
-
-Here is a video from IT security guy Quidsup giving an [overview of password creation](https://youtu.be/7p7NhRfECBk) having considered many of the options, methods and use case. It's slightly technical but essentially says if you can use a random sequence, use a password manager if that helps and make sure your really important stuff ie bank and yes wi-fi router password is long and very random.
-
-Indeed Quids also discusses [how to create a random passwords using the Linux terminal](https://youtu.be/5uDoo6_d5Qs), though if you're a complete beginner to Linux I'd probably come back to this when your more confident.
-
-  * [Viruses and Rootkit scanning tools](https://www.maketecheasier.com/scan-linux-for-viruses-and-rootkits/amp/)
-
-
-#### Two factor identification on sites
-
-##### Google's Android
-
-<a href="https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2"><img src="https://lh3.googleusercontent.com/XCnRvmucMApw3Xs27cMeR5I_Mx1qiiDLjq-9fGzjX6VfbVC4IztvTC7NwQUzBl-qhLaW=h900" width="100" alt="Google two factor authentication app at the play store"></a>
-
-##### Apple's iOS
-
-<a href="https://www.macworld.com/article/3184650/ios/how-to-set-up-two-factor-authentication-for-your-apple-id-and-icloud-account.html"><img src="https://images.techhive.com/images/article/2017/03/two_factor_setup_iphone_2-100715155-orig.jpg" width="300" alt="Google two factor authentication app at the play store"></a>
-
-### Password Managers
 
 #### [LastPass](https://www.lastpass.com/)
 
@@ -306,6 +307,20 @@ If you've ever use Windows or [Apples Mac keychain](https://support.apple.com/kb
 <a href="https://userbase.kde.org/KDE_Wallet_Manager"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/KWallet_icon.svg/128px-KWallet_icon.svg.png" width="150" alt="KDE KWallet"></a>
 
 > "..a tool to manage the passwords on your KDE system. By using the KDE wallet subsystem it not only allows you to keep your own secrets but also to access and manage the passwords of every application that integrates with the KDE wallet."
+
+### Two factor identification on sites
+
+Passwords for your passwords?
+
+This is two factor authentication, or '2FA'. 
+
+##### Google's Android
+
+<a href="https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2"><img src="https://lh3.googleusercontent.com/XCnRvmucMApw3Xs27cMeR5I_Mx1qiiDLjq-9fGzjX6VfbVC4IztvTC7NwQUzBl-qhLaW=h900" width="100" alt="Google two factor authentication app at the play store"></a>
+
+##### Apple's iOS
+
+<a href="https://www.macworld.com/article/3184650/ios/how-to-set-up-two-factor-authentication-for-your-apple-id-and-icloud-account.html"><img src="https://images.techhive.com/images/article/2017/03/two_factor_setup_iphone_2-100715155-orig.jpg" width="300" alt="Google two factor authentication app at the play store"></a>
 
 ### Three Factor Identification - Something You Know, Have, or Are
 
