@@ -329,6 +329,8 @@ The development of KeypassXC seems to be very healthily and vibrant judging by t
 
 somewhat confusingly another password manager is called 'KeyPass' is also available
 
+-----
+
 #### [KeyPass 2.36 Professional Edition](http://keepass.info/)
 
 <a href="http://keepass.info/"><img src="http://keepass.info/images/icons/keepass_512x512.png" width="200" alt="Key pass"></a>
