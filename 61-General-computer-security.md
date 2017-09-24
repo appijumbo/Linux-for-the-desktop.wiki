@@ -385,7 +385,7 @@ If you've ever use Windows or [Apples Mac keychain](https://support.apple.com/kb
 
 <a href="https://www.macworld.com/article/3184650/ios/how-to-set-up-two-factor-authentication-for-your-apple-id-and-icloud-account.html"><img src="https://images.techhive.com/images/article/2017/03/two_factor_setup_iphone_2-100715155-orig.jpg" width="300" alt="Google two factor authentication app at the play store"></a>
 
-## Three Factor Identification - Something You Know, Have, or Are
+## Three Factor Identification - or more simply "something you know, have, or are"
 
 * Something you know (eg. a password)
 
