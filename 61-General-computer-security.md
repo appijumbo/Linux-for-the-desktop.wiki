@@ -176,6 +176,8 @@ Etsy: Plain Tiny Notebook, Tiny Journal, Handmade Tiny Diary and Jotter
 
 However this is an excellent way forward if you don't have too many passwords to remember.
 
+
+<!--
 **Book Safe**
 
 A blank book that's small enough to be hidden inside something disguised or inside a boring well read book safe that looks inconspicuous on a shelf could be an option. 
@@ -183,6 +185,7 @@ A blank book that's small enough to be hidden inside something disguised or insi
 <a href="https://youtu.be/oW9cYSuNRoU"><img src="https://img1.etsystatic.com/005/0/5215851/il_fullxfull.364222377_qw8j.jpg" style="border: 5px solid red; padding: 5px; width:100;" alt="Make a Book with a Secret Compartment"></a>
 
 an example of a book safe
+-->
 
 **The golden rule: 
 
