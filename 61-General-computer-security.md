@@ -607,17 +607,16 @@ To summarise
 ## Linux security: IBM LPIC sheet
 
 
-## Reporting Crime
+## [Reporting Cyber Crime in the UK](https://www.actionfraud.police.uk/)
 
 And **if you live in the UK** and believe you have been a victim of cyber crime then you can contact the police at [ActionFraud](https://www.actionfraud.police.uk/) which  is the UK’s national fraud and cyber crime reporting centre.
 
 
 <a href="https://www.actionfraud.police.uk/"><img src="http://www.actionfraud.police.uk/sites/default/files/Action-Fraud-tablet.jpg" width="800" alt="Action Fraud is the UK’s national fraud and cyber crime reporting centre. We provide a central point of contact for information about fraud and cyber crime"></a>
 
-Get Safe Online
+## [Get Safe Online](https://www.getsafeonline.org/)
 
-<a href="
-https://www.getsafeonline.org/"><img src="https://www.westyorkshire.police.uk/sites/default/files/images/crime-prevention/gso_logoweb_address_rgb_300dpi.jpg" width="800" alt="Action Fraud is the UK’s national fraud and cyber crime reporting centre. We provide a central point of contact for information about fraud and cyber crime"></a>
+<a href="https://www.getsafeonline.org/"><img src="https://www.westyorkshire.police.uk/sites/default/files/images/crime-prevention/gso_logoweb_address_rgb_300dpi.jpg" width="800" alt="Action Fraud is the UK’s national fraud and cyber crime reporting centre. We provide a central point of contact for information about fraud and cyber crime"></a>
 
 > “the UK’s leading source of unbiased, factual and easy-to-understand information on online safety.”
 
