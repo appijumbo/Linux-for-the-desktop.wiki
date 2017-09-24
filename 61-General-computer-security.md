@@ -120,7 +120,7 @@ Here's youTuber Quidsup who is an IT security engineer has produced a video show
 
 ### The worst thing you can do!
 
-<a href="https://arstechnica.com/information-technology/2015/04/hacked-french-network-exposed-its-own-passwords-during-tv-interview/"><img src="https://slpowers.files.wordpress.com/2015/04/dreamstime_m_15246603.jpg" width="600" alt="passwords on post-it notes"></a>
+<a href="https://arstechnica.com/information-technology/2015/04/hacked-french-network-exposed-its-own-passwords-during-tv-interview/"><img src="https://slpowers.files.wordpress.com/2015/04/dreamstime_m_15246603.jpg" width="400" alt="passwords on post-it notes"></a>
 
 In one broadcast TV interview, passwords written on post-it-notes were exposed to the public leading to the entire company, a TV network, being hacked and shut down.
 
