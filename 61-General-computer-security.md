@@ -323,6 +323,9 @@ Opera is available on Windows, MacOS and Linux. A 'mini' (ie limited) version of
 
 Note: Though it is closed source (which many will argue implies its inherently less secure) though it does have one major unique selling point; [Opera has a free VPN built in.](https://youtu.be/0_Ik5ociync)
 
+<a href="https://youtu.be/0_Ik5ociync"><img src="https://i.ytimg.com/vi/0_Ik5ociync/hqdefault.jpg?sqp=-oaymwEXCPYBEIoBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDnPChZxzvgrAhaYLPAaDU1t-ZH8A" width="300" alt="Opera VPN on youtube"></a>
+
+
 
 ----
 
