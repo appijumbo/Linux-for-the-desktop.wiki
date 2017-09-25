@@ -88,7 +88,7 @@ Lets start with something everybody understand and uses. What is the ideal passw
 We all have busy lives and these days passwords are a common part of them. It is very tempting therefore to make it easy on ourselves by remembering a password and re-using it. But this is extremely bad because this is one of the main ways hackers break into systems, by trying the same password eg your 'bee club' password as your 'email' password. They know our human weaknesses and prey on them, hence:
 
 ## Tip 1: NEVER USE THE SAME PASSWORD !
-
+<!--
 ### So what is good password advice?
 
 The UK's National Cyber Security Centre have looked at [how to avoid re-using passwords](https://www.ncsc.gov.uk/blog-post/living-password-re-use) and in brief suggest we consider
@@ -101,6 +101,8 @@ The UK's National Cyber Security Centre have looked at [how to avoid re-using pa
 
 Here is a video from IT security guy Quidsup giving an [overview of password creation](https://youtu.be/7p7NhRfECBk) having considered many of the options, methods and use case. It's slightly technical but essentially says if you can use a random sequence, use a password manager if that helps and make sure your really important stuff ie bank and yes wi-fi router password is long and very random.
 
+-->
+
 ### Do NOT use the common passwords
 
 What are the most common passwords? We'll _"thanks"_ to some massive security breeches over the years we now know
@@ -109,7 +111,7 @@ What are the most common passwords? We'll _"thanks"_ to some massive security br
 
 So whatever you do **DO NOT CHOOSE ONE OF THESE PASSWORDS!**
 
-### Use three random words - the NCSC advice
+### Use Three Random Words
 
 The UK's National Cyber Security Centre's basic password advice is that in many cases just [three random words is often a reasonable security and ease of use compromise](https://www.cyberaware.gov.uk/blog/three-random-words)
 
