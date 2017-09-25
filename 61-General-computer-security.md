@@ -282,7 +282,7 @@ Chrome and Chromium is available on all platforms, Windows, MacOS, Linux, Androi
 
 #### Firefox
 
-<a href="https://www.mozilla.org/en-US/firefox/features/sync/"><img src="https://www.mozilla.org/media/img/styleguide/identity/firefox/guidelines-logo.7ea045a4e288.png" width="300" alt="Manage saved passwords in Firefox"></a>
+<a href="https://www.mozilla.org/en-US/firefox/features/sync/"><img src="https://www.mozilla.org/media/img/styleguide/identity/firefox/guidelines-logo.7ea045a4e288.png" width="150" alt="Manage saved passwords in Firefox"></a>
 
 Firefox is available on all platforms, Windows, MacOS, Linux, Android and iOS. Firefox sync is the built in password facility. 
 
@@ -303,7 +303,7 @@ Tip: Safari is only available OSX/MacOS and iOS. So if your switching from Mac t
 
 #### Edge
 
-<a href="https://support.apple.com/kb/PH21446?locale=en_GB"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Microsoft_Edge_logo.svg/512px-Microsoft_Edge_logo.svg.png" width="300" alt="Safari password management"></a>
+<a href="https://support.apple.com/kb/PH21446?locale=en_GB"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Microsoft_Edge_logo.svg/512px-Microsoft_Edge_logo.svg.png" width="150" alt="Safari password management"></a>
 
 [Remember passwords in Microsoft Edge](https://support.microsoft.com/en-gb/help/4028534/windows-remember-passwords-in-microsoft-edge)
 
@@ -315,7 +315,7 @@ Tip: Edge is only available Windows. If your switching from Windows to Linux its
 
 The opera browser
 
-<a href="http://www.opera.com/help/tutorials/security/password/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Opera_2015_icon.svg/512px-Opera_2015_icon.svg.png" width="300" alt="Opera password management"></a>
+<a href="http://www.opera.com/help/tutorials/security/password/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Opera_2015_icon.svg/512px-Opera_2015_icon.svg.png" width="150" alt="Opera password management"></a>
 
 > ["....Password manager: You can use Opera's password manager to save username and password details so that you can easily log in to websites with one click, without having to remember your details each time. To protect your privacy, your details are scrambled. To view the password manager, select Settings… from the main menu. Click 'Privacy & security' on the left sidebar. Under 'Passwords', click Manage saved passwords..."](http://www.opera.com/help/tutorials/security/password/)
 
