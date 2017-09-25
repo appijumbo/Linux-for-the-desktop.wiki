@@ -328,7 +328,7 @@ Note: Though it is closed source (which many will argue implies its inherently l
 
 #### Brave
 
-<a href="https://support.google.com/chrome/answer/95606?hl=en"><img src="https://upload.wikimedia.org/wikipedia/en/a/a5/Brave_Software_Logo.png" width="300" alt="Manage saved passwords in Brave"></a>
+<a href="https://support.google.com/chrome/answer/95606?hl=en"><img src="https://upload.wikimedia.org/wikipedia/en/a/a5/Brave_Software_Logo.png" width="150" alt="Manage saved passwords in Brave"></a>
 
 Brave is available on Linux, Windows, MacOS, Android, iOS. Brave has a password facility similar to Chrom's but not as good as Firefox's "master password" sync system; though that [feature will likely come soon.](https://community.brave.com/t/master-password/289)
 
