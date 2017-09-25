@@ -602,7 +602,7 @@ Finally remember no tool is perfect open source or otherwise, just ask Hilary ;)
 
 ## The doomsday approach: assuming 'everything' is stolen or destroyed - then what?
 
-You may follow all the advice, but the best defences is to assume the 'enemy' get there hands on your computer, hard disks, passwords etc. What will do do next?
+You may follow all the advice, but the best defences is to assume the 'enemy' get there hands on your computer, hard disks, passwords etc. What will you do next? Do you have this plan of action writen down. Has this plan of action been tested? 
 
 This is a bit like taking precautions against a fire, but then assuming that somehow a fire takes place and you need an exit strategy. This is your emergency plan B !
 
