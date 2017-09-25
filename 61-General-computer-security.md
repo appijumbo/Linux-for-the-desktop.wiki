@@ -297,7 +297,7 @@ Judging by [KeeWeb's GitHub contributions](https://github.com/keeweb/keeweb/grap
 
 > ["Stateless Password Manager: Stop wasting your time synchronizing your encrypted vault. Remember one master password to access your passwords, anywhere, anytime. No sync needed"](https://lesspass.com/#/)
 
-<a href="https://bitwarden.com/"><img src="https://avatars3.githubusercontent.com/u/17266927?v=4&s=400" width="200" alt="Kee web password manager"></a>
+<a href="https://lesspass.com/#/"><img src="https://avatars3.githubusercontent.com/u/17266927?v=4&s=400" width="200" alt="Kee web password manager"></a>
 
 [How does this compare with KeePass?](https://github.com/lesspass/lesspass/wiki/FAQ#how-does-this-compare-with-keepass)
 
