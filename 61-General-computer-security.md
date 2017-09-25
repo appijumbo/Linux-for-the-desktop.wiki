@@ -526,7 +526,6 @@ However the creator and lead developer [Guillaume Vincent addressed these concer
 
 [LessPass is **now a 'featured' 5 star add-on for Mozilla's Firefox**](https://addons.mozilla.org/en-US/firefox/addon/lesspass/), which exemplifies its quality as a project.
 
-----
 
 #### [Forgiva](https://forgiva.com/)
 
@@ -535,10 +534,16 @@ However the creator and lead developer [Guillaume Vincent addressed these concer
 <a href="https://forgiva.com/"><img src="https://forgiva.com/r2/fish-logo.png" width="150" alt="Forgiva password manager"></a>
 
 
-
 ------
 
-## Two factor identification (2FA) on sites or more simply "passwords for your passwords"
+## [Two factor identification (2FA)](https://en.wikipedia.org/wiki/Multi-factor_authentication) on sites or more simply "passwords for your passwords"
+
+This is based on something you know (your password) and something you own (a mobile phone or similar). The mobile will typically produce a random 6 digit number every minute that is synchronised to your password.
+Not only does a would be attacker need your password, but also your 6 digit number which, because its time based, means they would need to obtain your mobile too.
+
+This makes it much more difficult to attack a site with 2FA set, and why all email and banking passwords should use 2FA.
+
+Bluntly, its dangerous to rely solely on a password for important sites.
 
 #### Google's Android
 
@@ -547,6 +552,20 @@ However the creator and lead developer [Guillaume Vincent addressed these concer
 #### Apple's iOS
 
 <a href="https://www.macworld.com/article/3184650/ios/how-to-set-up-two-factor-authentication-for-your-apple-id-and-icloud-account.html"><img src="https://images.techhive.com/images/article/2017/03/two_factor_setup_iphone_2-100715155-orig.jpg" width="300" alt="Google two factor authentication app at the play store"></a>
+
+### [Yubikey](https://www.yubico.com/)
+
+<a href="https://www.yubico.com/"><img src="https://www.yubico.com/wp-content/uploads/2014/10/yubikey-blue-duotone1-444x224.jpg" width="400" alt="Yubi key two factor authentication"></a>
+
+> "...[The YubiKey offers strong authentication with one touch or tap.](https://www.yubico.com/why-yubico/for-individuals/) Unlike two-factor authentication using SMS, the YubiKey does not require network connectivity or access to a mobile device. Just touch or tap the YubiKey to authenticate...."
+
+> [LastPass, KeyPass and other password managers integrate well with the YubiKey](https://www.yubico.com/solutions/#password-management)
+> "Yubico products work out of the box with hundreds of services and applications for personal and business use. Scroll over the logos to view instructions for each service."
+
+##### This may suite someone who isn't comfortable, or is frustrated using Google authenticator
+The Yubi-key can be easily removed from the PC and, for example, worn around the neck. You can have a clone that can remain with another user. This might suit a home user who's less technical and getting IT support from a family member perhaps.
+
+----
 
 ## Three Factor Identification - "know, have, are"
 
