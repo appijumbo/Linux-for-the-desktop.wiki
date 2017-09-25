@@ -294,7 +294,7 @@ Firefox is available on all platforms, Windows, MacOS, Linux, Android and iOS. F
 
 #### Safari
 
-<a href="https://support.apple.com/kb/PH21446?locale=en_GB"><img src="http://icons.iconarchive.com/icons/johanchalibert/mac-osx-yosemite/1024/safari-icon.png" width="300" alt="Safari password management"></a>
+<a href="https://support.apple.com/kb/PH21446?locale=en_GB"><img src="http://icons.iconarchive.com/icons/johanchalibert/mac-osx-yosemite/1024/safari-icon.png" width="150" alt="Safari password management"></a>
 
 [Safari for Mac: Passwords preferences in Safari](https://support.apple.com/kb/PH21446?locale=en_GBn)
 
