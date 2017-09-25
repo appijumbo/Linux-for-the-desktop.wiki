@@ -608,7 +608,7 @@ This is a bit like taking precautions against a fire, but then assuming that som
 
 ------
 
-# [Reporting Cyber Crime in the UK](https://www.actionfraud.police.uk/)
+# Reporting Cyber Crime
 
 There are many Police agencies around the world for reporting cyber crime to:
 (Please issue a push request if you have a suggestion)
