@@ -120,10 +120,7 @@ The UK's National Cyber Security Centre's basic password advice is that in many 
 > Three well-chosen random words provide a good compromise between strength and memorability.
 
 **BUT** three random words can be cracked with a so called 'dictionary' attack
-
-### So how easy is it to crack a pure dictionary based password?
-
-Well **four** random English words randomly picked such as "sourceinterfacesgatheredartists" according to one security research blogger [took security specialists just **5hrs 35mins** though it could have taken up to 4 days](http://www.netmux.com/blog/cracking-12-character-above-passwords). Introducing extra numbers and non alphanumeric characters would have scuppered this but it shows how easy it can be done with modern hardware.
+Indeed **four** random English words randomly picked such as "sourceinterfacesgatheredartists", according to one security research blogger, [took security specialists just **5hrs 35mins** though it could have taken up to 4 days](http://www.netmux.com/blog/cracking-12-character-above-passwords). Introducing extra numbers and non alphanumeric characters would have scuppered this but it shows how easy it can be done with modern hardware.
 
 ---
 
