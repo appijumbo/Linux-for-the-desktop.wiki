@@ -307,9 +307,12 @@ store password in an encrypted vault | compute a unique password for every site 
 | While this is great, you need a way to sync your vault between all your devices | No need to sync your passwords.
 | "fat client" | a web app, a Firefox and Chrome extension as well as a CLI tool
 
+<!--
 > ["The system uses a pure function, i.e. a function that given the same parameters will always give the same result. In our case, given a login, a master password, a site and options it will return a unique password. No need to save your passwords in an encrypted file. You just need to access the tool to recalculate a password from information that you know (mostly the login)."](https://blog.lesspass.com/lesspass-how-it-works-dde742dd18a4)
 
 <a href="https://blog.lesspass.com/lesspass-how-it-works-dde742dd18a4"><img src="https://cdn-images-1.medium.com/max/800/1*2NF5yLk018WAo0NF1KaBhQ.png" width="600" alt="Less pass password generation is based on pure functions"></a>
+
+-->
 
 There have been some concerns raised about LessPass, one video in particular ["The Horror of LessPass"](https://youtu.be/sdlGy3kg2lM) found many problems.
 
