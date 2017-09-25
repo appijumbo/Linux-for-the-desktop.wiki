@@ -606,13 +606,105 @@ You may follow all the advice, but the best defences is to assume the 'enemy' ge
 
 This is a bit like taking precautions against a fire, but then assuming that somehow a fire takes place and you need an exit strategy. This is your emergency plan B !
 
+------
 
-## [Reporting Cyber Crime in the UK](https://www.actionfraud.police.uk/)
+# [Reporting Cyber Crime in the UK](https://www.actionfraud.police.uk/)
 
-And **if you live in the UK** and believe you have been a victim of cyber crime then you can contact the police at [ActionFraud](https://www.actionfraud.police.uk/) which  is the UK’s national fraud and cyber crime reporting centre.
+There are many Police agencies around the world for reporting cyber crime to:
+(Please issue a push request if you have a suggestion)
 
+[Europol](https://www.europol.europa.eu/report-a-crime/report-cybercrime-online)
+
+
+<a href="https://www.europol.europa.eu/report-a-crime/report-cybercrime-online"><img src="https://upload.wikimedia.org/wikipedia/en/thumb/a/a6/EUROPOL_logo.svg/1280px-EUROPOL_logo.svg.png" width="500" alt="Europol link to report cyber crime"></a>
+
+
+> “If you have fallen victim to cybercrime, click on one of the links below to be redirected to the reporting website of your country. Reporting mechanisms vary from one country to another. In Member States which do not have a dedicated online option in place, you are advised to go to your local police station to lodge a complaint.”
+
+Austria 
+email against-cybercrime@bmi.gv.at 
+
+[Germany](http://www.polizei.de/)
+
+[Poland](http://www.policja.pl/pol/zwalczaj-cyberprzestep/83643,Zwalczaj-cyberprzestepczosc.html)
+
+[Belgium](http://www.policelocale.be/zones)
+
+[Greece](http://www.astynomia.gr/index.php?option=ozo_content&perform=view&id=8194&Itemid=378&lang=)
+
+[Portugal](http://www.pj.pt/)
+
+[Bulgaria](http://www.cybercrime.bg/bg)
+
+[Hungary](http://www.police.hu/ugyintezes)
+
+[Romania](https://www.efrauda.ro/formular.do?idPage=2209)
+
+[Croatia](http://www.mup.hr/)
+
+[Ireland](http://garda.ie/Controller.aspx?Page=3430&Lang=1)
+
+[Spain](http://www.policia.es/denunweb/denuncias.html)
+
+[Cyprus](https://cybercrime.police.gov.cy/police/CyberCrime.nsf/subscribe_gr/subscribe_gr?OpenForm)
+
+[Italy](http://www.commissariatodips.it/)
+
+[Slovakia](http://www.minv.sk/?kontakty-prezidia-policajneho-zboru)
+
+[Czech Republic](http://www.policie.cz/)
+
+Latvia
+email kanc@vp.gov.lv
+
+[Slovenia](http://www.policija.si/)
+
+[Denmark](https://www.politi.dk/da/servicemenu/forside/)
+
+[Lithuania](https://www.epolicija.lt/home)
+
+[Sweden](https://polisen.se/)
+
+Estonia
+email cybercrime@politsei.ee
+
+[Luxembourg](http://www.police.public.lu/fr/commissariat-virtuel/index.html)
+
+[United Kingdom](https://www.actionfraud.police.uk/)
 
 <a href="https://www.actionfraud.police.uk/"><img src="http://www.actionfraud.police.uk/sites/default/files/Action-Fraud-tablet.jpg" width="800" alt="Action Fraud is the UK’s national fraud and cyber crime reporting centre. We provide a central point of contact for information about fraud and cyber crime"></a>
+
+[Finland](http://www.interieur.gouv.fr/Contact/Contacter-une-brigade-de-gendarmerie-ou-un-commissariat-de-police)
+
+[Malta](http://www.pulizija.gov.mt/opres/)
+
+[France](http://www.interieur.gouv.fr/Contact/Contacter-une-brigade-de-gendarmerie-ou-un-commissariat-de-police)
+
+[The Netherlands](https://www.politie.nl/contact?)
+
+#### Non-European
+
+[USA](https://www.justice.gov/criminal-ccips/reporting-computer-internet-related-or-intellectual-property-crime)
+
+<a href="https://www.justice.gov/criminal-ccips/reporting-computer-internet-related-or-intellectual-property-crime"><img src="https://www.justice.gov/sites/default/files/logo.png" width="500" alt="USA department of justice advice on reporting cyber crime"></a>
+
+
+> “Internet-related crime, like any other crime, should be reported to appropriate law enforcement investigative authorities at the local, state, federal, or international levels, depending on the scope of the crime. Citizens who are aware of federal crimes should report them to local offices of federal law enforcement.”
+
+
+[Australia](https://www.acorn.gov.au/)
+
+<a href="https://www.acorn.gov.au/"><img src="https://www.acorn.gov.au/sites/g/files/net1061/f/logo-acorn.png" width="500" alt="The Australian Cybercrime Online Reporting Network"></a>
+
+
+
+> "The Australian Cybercrime Online Reporting Network (ACORN) is a national policing initiative of the Commonwealth, State and Territory governments. It is a national online system that allows the public to securely report instances of cybercrime. It will also provide advice to help people recognise and avoid common types of cybercrime."
+
+
+[Canada](https://www.publicsafety.gc.ca/cnt/ntnl-scrt/cbr-scrt/rprt-en.aspx)
+
+
+
 
 
 
