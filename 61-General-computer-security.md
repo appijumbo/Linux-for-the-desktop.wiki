@@ -336,11 +336,20 @@ Note: Brave is open source and seeks to block website trackers and remove advert
 
 Canonical, the developer of Ubuntu, is also giving Brave some support too assisting with [full snap implementation](https://snapcraft.io/).
 
+
+#### Vivaldi
+
+<a href="https://support.google.com/chrome/answer/95606?hl=en"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Vivaldi_web_browser_logo.svg/456px-Vivaldi_web_browser_logo.svg.png" width="150" alt="Manage saved passwords in Vivaldi"></a>
+
+Vivaldi is not open source. It aim is to support [ heavy Internet users, and previous Opera web browser users](https://en.wikipedia.org/wiki/Vivaldi_(web_browser)).
+
+Vivaldi is available on Linux, Windows, MacOS. As Vivaldi uses the Chrome engine, it has a password facility similar to Chrome's but probably not as good as Firefox's "master password" sync system
+
 ----
 
 
 
-### Standalone password managers
+### Stand-alone password managers
 
 [The NCSC advice on stand-alone password managers is](https://www.ncsc.gov.uk/blog-post/what-does-ncsc-think-password-managers)
 > Compared to browser-based managers, stand-alone password managers tend to do a better job of keeping your passwords available to you on all your different devices, no matter what platform they're on. They give you a little more control over when and where you use your passwords, as you get to press a button to say 'I want to use the password please', rather than the web page in the browser requesting one when it feels like it.
