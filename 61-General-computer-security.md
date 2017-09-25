@@ -79,10 +79,10 @@ There's no such thing as a perfectly secure and safe computer system because tec
 ----
 
 
-## Passwords
+# Passwords
 
 
-### Creating a password
+## Creating a password
 
 ![cartoon joke on passwords where a man wearing an 'I love my dog' t-shirt has his password guessed](https://www.pwnieexpress.com/hubfs/password_vs_passphrase.jpg)
 
@@ -225,7 +225,7 @@ an example of a book safe
 
 -----
 
-### Password Manager software
+## Password Manager software
 
 These software tools not only store your passwords, but also help you create passwords too. So [what does the UK's National Cyber Security Centre, think of password managers?](https://www.ncsc.gov.uk/blog-post/what-does-ncsc-think-password-managers)
 
