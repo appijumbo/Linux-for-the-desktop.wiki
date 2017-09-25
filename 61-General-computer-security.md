@@ -326,6 +326,15 @@ Note: Though it is closed source (which many will argue implies its inherently l
 <a href="https://youtu.be/0_Ik5ociync"><img src="https://i.ytimg.com/vi/0_Ik5ociync/hqdefault.jpg?sqp=-oaymwEXCPYBEIoBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLDnPChZxzvgrAhaYLPAaDU1t-ZH8A" width="300" alt="Opera VPN on youtube"></a>
 
 
+#### Brave
+
+<a href="https://support.google.com/chrome/answer/95606?hl=en"><img src="https://upload.wikimedia.org/wikipedia/en/a/a5/Brave_Software_Logo.png" width="300" alt="Manage saved passwords in Brave"></a>
+
+Brave is available on Linux, Windows, MacOS, Android, iOS. Brave has a password facility similar to Chrom's but not as good as Firefox's "master password" sync system; though that [feature will likely come soon.](https://community.brave.com/t/master-password/289)
+
+Note: Brave is open source and seeks to block website trackers and remove adverts automatically, though it will put its own adverts in instead. It has an extremely talented team behind it being founded by Brendan Eich, the creator of JavaScript.
+
+Canonical, the developer of Ubuntu, is also giving Brave some support too assisting with [full snap implementation](https://snapcraft.io/).
 
 ----
 
