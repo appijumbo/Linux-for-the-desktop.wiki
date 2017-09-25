@@ -270,7 +270,7 @@ We will look at password managers built into:
 
 #### Chrome and Chromium
 
-<a href="https://support.google.com/chrome/answer/95606?hl=en"><img src="https://www.dmxzone.com/downloads/images/chrome-chromium-logos.png" alt="Manage saved passwords in Chrome and Chromium"></a>
+<a href="https://support.google.com/chrome/answer/95606?hl=en"><img src="https://www.dmxzone.com/downloads/images/chrome-chromium-logos.png" width="500" alt="Manage saved passwords in Chrome and Chromium"></a>
 
 [Managing Passwords in Chrome and Chromium](https://support.google.com/chrome/answer/95606?hl=en)
 
