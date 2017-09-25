@@ -328,9 +328,9 @@ Note: Though it is closed source (which many will argue implies its inherently l
 
 #### Brave
 
-<a href="https://support.google.com/chrome/answer/95606?hl=en"><img src="https://upload.wikimedia.org/wikipedia/en/a/a5/Brave_Software_Logo.png" width="150" alt="Manage saved passwords in Brave"></a>
+<a href="https://brave.com/"><img src="https://upload.wikimedia.org/wikipedia/en/a/a5/Brave_Software_Logo.png" width="150" alt="Manage saved passwords in Brave"></a>
 
-Brave is available on Linux, Windows, MacOS, Android, iOS. Brave has a password facility similar to Chrom's but not as good as Firefox's "master password" sync system; though that [feature will likely come soon.](https://community.brave.com/t/master-password/289)
+Brave is available on Linux, Windows, MacOS, Android, iOS. Brave has a password facility similar to Chrome's but not as good as Firefox's "master password" sync system; though that [feature will likely come soon.](https://community.brave.com/t/master-password/289)
 
 Note: Brave is open source and seeks to block website trackers and remove adverts automatically, though it will put its own adverts in instead. It has an extremely talented team behind it being founded by Brendan Eich, the creator of JavaScript.
 
@@ -339,7 +339,7 @@ Canonical, the developer of Ubuntu, is also giving Brave some support too assist
 
 #### Vivaldi
 
-<a href="https://support.google.com/chrome/answer/95606?hl=en"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Vivaldi_web_browser_logo.svg/456px-Vivaldi_web_browser_logo.svg.png" width="150" alt="Manage saved passwords in Vivaldi"></a>
+<a href="https://forum.vivaldi.net/topic/9873/show-passwords-how"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Vivaldi_web_browser_logo.svg/456px-Vivaldi_web_browser_logo.svg.png" width="150" alt="Manage saved passwords in Vivaldi"></a>
 
 Vivaldi is not open source. It aim is to support [ heavy Internet users, and previous Opera web browser users](https://en.wikipedia.org/wiki/Vivaldi_(web_browser)).
 
