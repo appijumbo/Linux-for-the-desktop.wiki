@@ -77,7 +77,7 @@ For small business and organisations the 'little book of cyber scams' is excelle
 There's no such thing as a perfectly secure and safe computer system because technology is constantly changing. However being aware of the basic advice from the experts is a big step to reducing yourself as a target and mitigating risk.
 
 ----
-
+![cartoon joke on passwords where a man wearing an 'I love my dog' t-shirt has his password guessed](https://www.pwnieexpress.com/hubfs/password_vs_passphrase.jpg)
 
 # Passwords
 
@@ -85,25 +85,21 @@ Lets start with something everybody understand and uses. What is the ideal passw
 
 ## Creating a password
 
-![cartoon joke on passwords where a man wearing an 'I love my dog' t-shirt has his password guessed](https://www.pwnieexpress.com/hubfs/password_vs_passphrase.jpg)
+We all have busy lives and these days passwords are a common part of them. IT is very tempting therefore to make it easy on ourselves by remembering a password and re-using it. But this is extremely bad because this is one of the main ways hackers break into systems, by trying the same password. They know our human weaknesses and prey on them, hence:
 
-### NO1 advice 
+## Tip 1: NEVER USE THE SAME PASSWORD !
 
-**DO NOT REUSE PASSWORDS**
+### So what is good password advice?
 
-The advice from the NCSC on [how to avoid re-using passwords](https://www.ncsc.gov.uk/blog-post/living-password-re-use)
+The UK's National Cyber Security Centre have looked at [how to avoid re-using passwords](https://www.ncsc.gov.uk/blog-post/living-password-re-use) and in brief suggest we consider
  
-  1. Use a password manager
+  1. Using a password manager
  
-  2. Write your passwords down (and store them securely)
+  2. Write passwords down and store them securely
  
   3. Make your accounts less valuable to attackers
 
 Here is a video from IT security guy Quidsup giving an [overview of password creation](https://youtu.be/7p7NhRfECBk) having considered many of the options, methods and use case. It's slightly technical but essentially says if you can use a random sequence, use a password manager if that helps and make sure your really important stuff ie bank and yes wi-fi router password is long and very random.
-
-Indeed Quids also discusses [how to create a random passwords using the Linux terminal](https://youtu.be/5uDoo6_d5Qs), though if you're a complete beginner to Linux I'd probably come back to this when your more confident.
-
-  * [Viruses and Rootkit scanning tools](https://www.maketecheasier.com/scan-linux-for-viruses-and-rootkits/amp/)
 
 ### Do NOT use the common passwords
 
@@ -519,6 +515,12 @@ Don't just plug in ‘free’ USB sticks or ones that have bee conveniently acci
 
 In 2005 [Sony was discovered to be deliberately selling audio CD’s with malware](https://en.wikipedia.org/wiki/Sony_BMG_copy_protection_rootkit_scandal) on to gain access to their customers machines and discover what they had installed. IT was only because of the diligence of security expert researcher Mark Russinovich (who’s now a CTO at Microsoft) that it was discovered. [Sony were prosecuted for this illegal activity.](http://news.bbc.co.uk/1/hi/technology/4456970.stm)
 
+
+### [Viruses and Rootkit scanning tools](https://www.maketecheasier.com/scan-linux-for-viruses-and-rootkits/amp/)
+
+* ClamAV
+
+* Rootkit
 
 ### Drive-by-attack
 The web page has some code which gets your machine to download some malicious code.
