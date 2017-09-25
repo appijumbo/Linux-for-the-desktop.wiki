@@ -123,11 +123,9 @@ The UK's National Cyber Security Centre's basic password advice is that in many 
 
 ---
 
-**Overall basic minimum security password advice:**
+## Overall basic minimum security password advice: Use 3 random words and include some symbols and numbers
 
-**Use 3 random words,** **but** **also include some symbols and numbers** for example:
-
-## quality%medicine£purchased
+### quality%medicine£purchased
 
 ----
 
