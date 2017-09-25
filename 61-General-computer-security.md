@@ -279,13 +279,61 @@ Chrome and Chromium is available on all platforms, Windows, MacOS, Linux, Androi
 [How safe is Chrome at storing passwords?](https://productforums.google.com/forum/#!topic/chrome/p0vglq4ZG-8)
 
 > "...by default, Chrome encrypts your synced passwords with a key that is stored in your Google Account. You can choose to encrypt all of your synced data with a separate sync passphrase instead. You can learn more about how Chrome manages passwords here in the help center..."
+
+#### Firefox
+
+<a href="https://www.mozilla.org/en-US/firefox/features/sync/"><img src="https://www.mozilla.org/media/img/styleguide/identity/firefox/guidelines-logo.7ea045a4e288.png" width="300" alt="Manage saved passwords in Firefox"></a>
+
+Firefox is available on all platforms, Windows, MacOS, Linux, Android and iOS. Firefox sync is the built in password facility. 
+
+> ["...a “wrapped” version of your secret key, protected by your password, is stored alongside your Firefox Account. This means you can recover all your data, even if you lose all your devices at the same time. Setting up a new device only requires typing your Firefox Account email and password into it."](https://blog.mozilla.org/services/2014/04/30/firefox-syncs-new-security-model/)
+
+> "The security of your data .. depends upon your password. If your password is guessable, somebody else could connect to your account and decrypt your data. Of course, the best passwords are randomly generated...."
+
+> ["...Firefox Sync ensures that your sync data is encrypted before it ever leaves your machine, and that the password to unlock this encryption is never transmitted to the server. Not even Mozilla can access your sync data..."](https://medium.com/mozilla-tech/how-firefox-sync-keeps-your-secrets-if-tls-fails-14420d45885c)
+
+#### Safari
+
+<a href="https://support.apple.com/kb/PH21446?locale=en_GB"><img src="https://www.apple.com/safari/images/og.png?201709150014" width="300" alt="Safari password management"></a>
+
+[Safari for Mac: Passwords preferences in Safari](https://support.apple.com/kb/PH21446?locale=en_GBn)
+
+Tip: Safari is only available OSX/MacOS and iOS. So if your switching from Mac to Linux its wise to save your bookmarks in Safari and switch over to another browser and import your bookmarks into that browser whilst still in OSX.
+
+
+#### Edge
+
+<a href="https://support.apple.com/kb/PH21446?locale=en_GB"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Microsoft_Edge_logo.svg/512px-Microsoft_Edge_logo.svg.png" width="300" alt="Safari password management"></a>
+
+[Remember passwords in Microsoft Edge](https://support.microsoft.com/en-gb/help/4028534/windows-remember-passwords-in-microsoft-edge)
+
+Tip: Edge is only available Windows. If your switching from Windows to Linux its wise to save your bookmarks in Edge and switch over to another browser and import your bookmarks into that browser whilst still in Windows.
+
+
+
+#### Opera
+
+The opera browser
+
+<a href="http://www.opera.com/help/tutorials/security/password/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Opera_2015_icon.svg/512px-Opera_2015_icon.svg.png" width="300" alt="Opera password management"></a>
+
+> ["....Password manager: You can use Opera's password manager to save username and password details so that you can easily log in to websites with one click, without having to remember your details each time. To protect your privacy, your details are scrambled. To view the password manager, select Settings… from the main menu. Click 'Privacy & security' on the left sidebar. Under 'Passwords', click Manage saved passwords..."](http://www.opera.com/help/tutorials/security/password/)
+
+Opera is available on Windows, MacOS and Linux. A 'mini' (ie limited) version of Opera is also available for Android and iOS.
+
+Note: Though it is closed source (which many will argue implies its inherently less secure) though it does have one major unique selling point; [Opera has a free VPN built in.](https://youtu.be/0_Ik5ociync)
+
+
 ----
+
+
+
 ### Standalone password managers
 
-[The NCSC advice on standalone password managers is](https://www.ncsc.gov.uk/blog-post/what-does-ncsc-think-password-managers)
-> Compared to browser-based managers, standalone password managers tend to do a better job of keeping your passwords available to you on all your different devices, no matter what platform they're on. They give you a little more control over when and where you use your passwords, as you get to press a button to say 'I want to use the password please', rather than the web page in the browser requesting one when it feels like it.
+[The NCSC advice on stand-alone password managers is](https://www.ncsc.gov.uk/blog-post/what-does-ncsc-think-password-managers)
+> Compared to browser-based managers, stand-alone password managers tend to do a better job of keeping your passwords available to you on all your different devices, no matter what platform they're on. They give you a little more control over when and where you use your passwords, as you get to press a button to say 'I want to use the password please', rather than the web page in the browser requesting one when it feels like it.
 
-> Importantly, with a standalone password manager you do have to create and remember a long master passphrase (unlike with a browser-based one). Standalone password managers may also include more advanced features, such as:
+> Importantly, with a stand-alone password manager you do have to create and remember a long master passphrase (unlike with a browser-based one). Stand-alone password managers may also include more advanced features, such as:
 
 > notifications about compromised websites
 > flagging up reused or weak passwords
