@@ -407,7 +407,7 @@ Though lastPass has been hacked a number of times so far it appears that its enc
 
 > ["This webapp is a browser and desktop password manager compatible with KeePass databases. It doesn't require any server or additional resources. The app can run either in browser, or as a desktop app."](https://github.com/keeweb/keeweb/wiki/FAQ)
 
-<a href="https://bitwarden.com/"><img src="https://avatars3.githubusercontent.com/u/18244763?v=4&s=400" width="200" alt="Kee web password manager"></a>
+<a href="https://bitwarden.com/"><img src="https://avatars3.githubusercontent.com/u/18244763?v=4&s=400" width="150" alt="Kee web password manager"></a>
 
 Judging by [KeeWeb's GitHub contributions](https://github.com/keeweb/keeweb/graphs/contributors) this was quite active until July 2017 though mostly has come from one person. However as they point out themselves
 
@@ -417,7 +417,7 @@ Judging by [KeeWeb's GitHub contributions](https://github.com/keeweb/keeweb/grap
 
 #### [KeePassXC](https://keepassxc.org/)
 
-<a href="https://keepassxc.org/"><img src="https://keepassxc.org/logo.png" width="200" alt="Key pass X C"></a>
+<a href="https://keepassxc.org/"><img src="https://keepassxc.org/logo.png" width="150" alt="Key pass X C"></a>
 
 > ["...a community fork of KeePassX, a native cross-platform port of KeePass Password Safe, with the goal to extend and improve it with new features and bugfixes to provide a feature-rich, fully cross-platform and modern open-source password manager"](https://keepassxc.org/project)
 
