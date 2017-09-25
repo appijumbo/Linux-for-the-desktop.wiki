@@ -594,11 +594,11 @@ However [judging by the GiHub repository](https://github.com/gerardpuig/ubuntu-c
 
 Finally remember no tool is perfect open source or otherwise, just ask Hilary ;)
 
+-----
 
 # Physical Security
 
-<img src="http://ak6.picdn.net/shutterstock/videos/4717904/thumb/2.jpg" width="600" alt="image of a man stealing a computer">
-
+<img src="http://ak6.picdn.net/shutterstock/videos/4717904/thumb/2.jpg" width="800" alt="image of a man stealing a computer">
 
 ## The doomsday approach: assuming 'everything' is stolen or destroyed - then what?
 
