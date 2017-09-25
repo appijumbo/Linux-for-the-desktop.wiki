@@ -672,7 +672,7 @@ email cybercrime@politsei.ee
 
 [United Kingdom](https://www.actionfraud.police.uk/)
 
-<a href="https://www.actionfraud.police.uk/"><img src="http://www.actionfraud.police.uk/sites/default/files/Action-Fraud-tablet.jpg" width="800" alt="Action Fraud is the UK’s national fraud and cyber crime reporting centre. We provide a central point of contact for information about fraud and cyber crime"></a>
+<a href="https://www.actionfraud.police.uk/"><img src="http://www.actionfraud.police.uk/sites/default/files/Action-Fraud-tablet.jpg" width="400" alt="Action Fraud is the UK’s national fraud and cyber crime reporting centre. We provide a central point of contact for information about fraud and cyber crime"></a>
 
 [Finland](http://www.interieur.gouv.fr/Contact/Contacter-une-brigade-de-gendarmerie-ou-un-commissariat-de-police)
 
@@ -686,7 +686,7 @@ email cybercrime@politsei.ee
 
 [USA](https://www.justice.gov/criminal-ccips/reporting-computer-internet-related-or-intellectual-property-crime)
 
-<a href="https://www.justice.gov/criminal-ccips/reporting-computer-internet-related-or-intellectual-property-crime"><img src="https://www.justice.gov/sites/default/files/logo.png" width="500" alt="USA department of justice advice on reporting cyber crime"></a>
+<a href="https://www.justice.gov/criminal-ccips/reporting-computer-internet-related-or-intellectual-property-crime"><img src="https://www.justice.gov/images/seal.jpg" width="500" alt="USA department of justice advice on reporting cyber crime"></a>
 
 
 > “Internet-related crime, like any other crime, should be reported to appropriate law enforcement investigative authorities at the local, state, federal, or international levels, depending on the scope of the crime. Citizens who are aware of federal crimes should report them to local offices of federal law enforcement.”
@@ -694,7 +694,7 @@ email cybercrime@politsei.ee
 
 [Australia](https://www.acorn.gov.au/)
 
-<a href="https://www.acorn.gov.au/"><img src="https://www.acorn.gov.au/sites/g/files/net1061/f/logo-acorn.png" width="500" alt="The Australian Cybercrime Online Reporting Network"></a>
+<a href="https://www.acorn.gov.au/"><img src="https://www.acorn.gov.au/sites/g/files/net1061/f/logo-acorn.png" width="400" alt="The Australian Cybercrime Online Reporting Network"></a>
 
 
 
