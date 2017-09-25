@@ -66,7 +66,7 @@ The UK Citizens advice bureau has a site on [How scammers can take over your com
 
 Finally for a quality single resource on all sorts of areas of computer safety and security this is an excellent resource.
 
-<a href="https://www.getsafeonline.org/"><img src="https://www.westyorkshire.police.uk/sites/default/files/images/crime-prevention/gso_logoweb_address_rgb_300dpi.jpg" width="800" alt="Action Fraud is the UK’s national fraud and cyber crime reporting centre. We provide a central point of contact for information about fraud and cyber crime"></a>
+<a href="https://www.getsafeonline.org/"><img src="https://www.westyorkshire.police.uk/sites/default/files/images/crime-prevention/gso_logoweb_address_rgb_300dpi.jpg" width="500" alt="Action Fraud is the UK’s national fraud and cyber crime reporting centre. We provide a central point of contact for information about fraud and cyber crime"></a>
 
 > “the UK’s leading source of unbiased, factual and easy-to-understand information on online safety.”
 
