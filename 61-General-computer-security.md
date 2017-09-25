@@ -19,7 +19,9 @@ Their basic advice is
 
 ## Police and Citizens Advice on Cyber Crime
 
-### UK Police advice
+There is an abundance of advice regarding cyber security. We shall briefly focus on two key agencies, the Police and Citizens Advice.
+
+### UK Police cyber advice
 
 [The Little book of Cyber Scams is produced by the UK Police](https://www.thamesvalley.police.uk/about-us/publications-and-documents/little-book-cyber-scams/)
 
