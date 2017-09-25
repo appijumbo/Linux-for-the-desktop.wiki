@@ -571,7 +571,7 @@ The Yubi-key can be easily removed from the PC and, for example, worn around the
 
 Something you know (**password**);    have (**smart card**);    are (**fingerprint**)
 
-<a href="https://www.cs.cornell.edu/courses/cs513/2005fa/NNLauthPeople.html"><img src="https://themerkle.com/wp-content/uploads/2017/03/shutterstock_492165340.jpg" width="600" alt="Something You Know, Have, or Are"></a>
+<a href="https://www.cs.cornell.edu/courses/cs513/2005fa/NNLauthPeople.html"><img src="https://themerkle.com/wp-content/uploads/2017/03/shutterstock_492165340.jpg" width="400" alt="Something You Know, Have, or Are"></a>
 
 
 -----
