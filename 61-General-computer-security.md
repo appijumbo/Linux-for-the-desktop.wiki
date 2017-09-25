@@ -244,6 +244,47 @@ We will discuss the following password management software tools:
 
 ----
 
+### Browser based password managers
+
+The [NCSC's advice on using the browser to store passwords](https://www.ncsc.gov.uk/blog-post/what-does-ncsc-think-password-managers) is
+
+> Many web browsers now come with password managers built in, and they can be a very good choice. They are very convenient to use, as they are fully integrated with the web browser - so they know when you're on a website that needs a password, and they just pop up and do their thing. You don't even have to remember a separate master password. So feel free to use the built-in password manager, provided that:
+
+> * You keep your web browser up-to-date.
+> * You have some kind of access control on your device such as a PIN/password/biometric
+
+> two things you should be doing anyway!
+
+> "...if you have a Windows laptop, an iPad and an Android smartphone, your passwords may not follow you around everywhere - unless you use the same web-browser on all your devices and log into it. Also, if more than one person uses a device on the same user profile, they would all have access to the same password-protected content. You may not want that."
+
+We will look at password managers built into:
+
+* Chrome and Chromium
+* Firefox
+* Safari
+* Edge
+* Opera
+* Brave
+* Vivaldi
+
+----
+### Standalone password managers
+
+[The NCSC advice on standalone password managers is](https://www.ncsc.gov.uk/blog-post/what-does-ncsc-think-password-managers)
+> Compared to browser-based managers, standalone password managers tend to do a better job of keeping your passwords available to you on all your different devices, no matter what platform they're on. They give you a little more control over when and where you use your passwords, as you get to press a button to say 'I want to use the password please', rather than the web page in the browser requesting one when it feels like it.
+
+> Importantly, with a standalone password manager you do have to create and remember a long master passphrase (unlike with a browser-based one). Standalone password managers may also include more advanced features, such as:
+
+> notifications about compromised websites
+> flagging up reused or weak passwords
+> prompting you to change old passwords*
+> helping you change passwords for some websites, by integrating with your browser
+> multi-factor authentication
+
+We will now look at some standalone password managers.
+
+-----
+
 #### [LastPass](https://www.lastpass.com/)
 
 > ["...a freemium password management service that stores encrypted passwords in private accounts. LastPass is standard with a web interface, but also includes plug-ins for many web browsers and apps for many smartphones..."](https://en.wikipedia.org/wiki/LastPass)
@@ -290,37 +331,6 @@ Though lastPass has been hacked a number of times so far it appears that its enc
 Judging by [KeeWeb's GitHub contributions](https://github.com/keeweb/keeweb/graphs/contributors) this was quite active until July 2017 though mostly has come from one person. However as they point out themselves
 
 > ["Q: What will happen, if KeeWeb gets abandoned? A: You can switch to any other KeePass-compatible client. We don't lock you in."](https://github.com/keeweb/keeweb/wiki/FAQ)
-
-------
-
-#### [LessPass](https://lesspass.com/#/)
-
-> ["Stateless Password Manager: Stop wasting your time synchronizing your encrypted vault. Remember one master password to access your passwords, anywhere, anytime. No sync needed"](https://lesspass.com/#/)
-
-<a href="https://lesspass.com/#/"><img src="https://avatars3.githubusercontent.com/u/17266927?v=4&s=400" width="200" alt="Kee web password manager"></a>
-
-[How does this compare with KeePass?](https://github.com/lesspass/lesspass/wiki/FAQ#how-does-this-compare-with-keepass)
-
-| Keepass | LessPass |
-| ---- | ---- |
-store password in an encrypted vault | compute a unique password for every site based on a unique information you know
-| While this is great, you need a way to sync your vault between all your devices | No need to sync your passwords.
-| "fat client" | a web app, a Firefox and Chrome extension as well as a CLI tool
-
-<!--
-> ["The system uses a pure function, i.e. a function that given the same parameters will always give the same result. In our case, given a login, a master password, a site and options it will return a unique password. No need to save your passwords in an encrypted file. You just need to access the tool to recalculate a password from information that you know (mostly the login)."](https://blog.lesspass.com/lesspass-how-it-works-dde742dd18a4)
-
-<a href="https://blog.lesspass.com/lesspass-how-it-works-dde742dd18a4"><img src="https://cdn-images-1.medium.com/max/800/1*2NF5yLk018WAo0NF1KaBhQ.png" width="600" alt="Less pass password generation is based on pure functions"></a>
-
--->
-
-There have been some concerns raised about LessPass, one video in particular ["The Horror of LessPass"](https://youtu.be/sdlGy3kg2lM) found many problems.
-
-However the creator and lead developer [Guillaume Vincent addressed these concerns very quickly and professionally](https://github.com/lesspass/lesspass/issues/88) and emphasised the power of open source to identify problems and strengthen security.
-
-> ["We really like the idea of ​​an open culture: all bugs that we find are visible. We document our algorithms and our approach: no magic, no black box"](https://blog.lesspass.com/lesspass-how-it-works-dde742dd18a4)
-
-[LessPass is **now a 'featured' 5 star add-on for Mozilla's Firefox**](https://addons.mozilla.org/en-US/firefox/addon/lesspass/), which exemplifies its quality as a project.
 
 ------
 
@@ -393,6 +403,56 @@ If you've ever use Windows or [Apples Mac keychain](https://support.apple.com/kb
 > "..a tool to manage the passwords on your KDE system. By using the KDE wallet subsystem it not only allows you to keep your own secrets but also to access and manage the passwords of every application that integrates with the KDE wallet."
 
 -----
+
+### Stateless Password Managers
+
+With these password managers , they don't have a database either in the cloud or locally stored. Instead you have a simple master password or phrase. Now the other passwords are formed uniquely from a deterministic (always the same) formula using the “master password” plus some public information. Nothing (ideally) is stored anywhere.
+
+Some people have been [critical of these password managers](https://tonyarcieri.com/4-fatal-flaws-in-deterministic-password-managers)
+These so called 'deterministic' password derivation schemes date back to around 2002. All passwords are derived for all sites from one single password but site passwords have to be tweaked to cater for individual site password requirements. This can make user experience less than ideal.
+Another issue is what if we want to change a password because of some security breach such has happened with [Yahoo](https://en.wikipedia.org/wiki/Yahoo!_data_breaches) or [Adobe](https://nakedsecurity.sophos.com/2013/10/04/adobe-owns-up-to-getting-pwned-login-and-credit-card-data-probably-stolen-all-passwords-reset/)? How to change a password if its based solely on a site and a master password? Moreover you can't sore extra data in this password system such as security questions. Finally if one gets the master password then big problem! All passwords are lost.
+
+In [response to these criticisms](https://rlindsgaard.github.io/rndphrase/2016/11/23/why-tony-arcieri-is-wrong-on-deterministic-password-managers.html) 
+
+* [LessPass](https://lesspass.com/#/)
+
+* [Forgiva](https://forgiva.com/)
+
+* [Master Password](https://ssl.masterpasswordapp.com/)
+
+
+----
+
+#### [LessPass](https://lesspass.com/#/)
+
+> ["Stateless Password Manager: Stop wasting your time synchronizing your encrypted vault. Remember one master password to access your passwords, anywhere, anytime. No sync needed"](https://lesspass.com/#/)
+
+<a href="https://lesspass.com/#/"><img src="https://avatars3.githubusercontent.com/u/17266927?v=4&s=400" width="200" alt="Kee web password manager"></a>
+
+[How does this compare with KeePass?](https://github.com/lesspass/lesspass/wiki/FAQ#how-does-this-compare-with-keepass)
+
+| Keepass | LessPass |
+| ---- | ---- |
+store password in an encrypted vault | compute a unique password for every site based on a unique information you know
+| While this is great, you need a way to sync your vault between all your devices | No need to sync your passwords.
+| "fat client" | a web app, a Firefox and Chrome extension as well as a CLI tool
+
+<!--
+> ["The system uses a pure function, i.e. a function that given the same parameters will always give the same result. In our case, given a login, a master password, a site and options it will return a unique password. No need to save your passwords in an encrypted file. You just need to access the tool to recalculate a password from information that you know (mostly the login)."](https://blog.lesspass.com/lesspass-how-it-works-dde742dd18a4)
+
+<a href="https://blog.lesspass.com/lesspass-how-it-works-dde742dd18a4"><img src="https://cdn-images-1.medium.com/max/800/1*2NF5yLk018WAo0NF1KaBhQ.png" width="600" alt="Less pass password generation is based on pure functions"></a>
+
+-->
+
+There have been some concerns raised about LessPass, one video in particular ["The Horror of LessPass"](https://youtu.be/sdlGy3kg2lM) found many problems.
+
+However the creator and lead developer [Guillaume Vincent addressed these concerns very quickly and professionally](https://github.com/lesspass/lesspass/issues/88) and emphasised the power of open source to identify problems and strengthen security.
+
+> ["We really like the idea of ​​an open culture: all bugs that we find are visible. We document our algorithms and our approach: no magic, no black box"](https://blog.lesspass.com/lesspass-how-it-works-dde742dd18a4)
+
+[LessPass is **now a 'featured' 5 star add-on for Mozilla's Firefox**](https://addons.mozilla.org/en-US/firefox/addon/lesspass/), which exemplifies its quality as a project.
+
+------
 
 ## Two factor identification (2FA) on sites or more simply "passwords for your passwords"
 
