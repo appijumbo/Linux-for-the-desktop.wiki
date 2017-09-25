@@ -85,7 +85,7 @@ Lets start with something everybody understand and uses. What is the ideal passw
 
 ## Creating a password
 
-We all have busy lives and these days passwords are a common part of them. IT is very tempting therefore to make it easy on ourselves by remembering a password and re-using it. But this is extremely bad because this is one of the main ways hackers break into systems, by trying the same password. They know our human weaknesses and prey on them, hence:
+We all have busy lives and these days passwords are a common part of them. It is very tempting therefore to make it easy on ourselves by remembering a password and re-using it. But this is extremely bad because this is one of the main ways hackers break into systems, by trying the same password eg your 'bee club' password as your 'email' password. They know our human weaknesses and prey on them, hence:
 
 ## Tip 1: NEVER USE THE SAME PASSWORD !
 
@@ -593,6 +593,19 @@ Joe reported in December 2016 that its been tested on Ubuntu 14.04 LTS and 16.04
 However [judging by the GiHub repository](https://github.com/gerardpuig/ubuntu-cleaner) there doesn't seem to be much development on the application at the moment so you might want to explore the other options first.
 
 Finally remember no tool is perfect open source or otherwise, just ask Hilary ;)
+
+
+# Physical Security
+
+<img src="http://ak6.picdn.net/shutterstock/videos/4717904/thumb/2.jpg" width="600" alt="image of a man stealing a computer">
+
+
+# The doomsday approach: assuming 'everything' is stolen or destroyed - then what?
+
+You may follow all the advice, but the best defences is to assume the 'enemy' get there hands on your computer, hard disks, passwords etc. What will do do next?
+
+
+
 
 # Basic Linux Security Advice
 
