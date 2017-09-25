@@ -267,6 +267,16 @@ We will look at password managers built into:
 * Brave
 * Vivaldi
 
+
+#### Chrome and Chromium
+
+[Managing Passwords in Chrome and Chromium](https://support.google.com/chrome/answer/95606?hl=en)
+
+Chrome and Chromium is available on all platforms, Windows, MacOS, Linux, Android and iOS. Chrome saves passwords and also synchronises them so they can be used across all your devices where Chrome or Chromium is stored so long as you are logged in.
+
+[How safe is Chrome at storing passwords?](https://productforums.google.com/forum/#!topic/chrome/p0vglq4ZG-8)
+
+> "...by default, Chrome encrypts your synced passwords with a key that is stored in your Google Account. You can choose to encrypt all of your synced data with a separate sync passphrase instead. You can learn more about how Chrome manages passwords here in the help center..."
 ----
 ### Standalone password managers
 
