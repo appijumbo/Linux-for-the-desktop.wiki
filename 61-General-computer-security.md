@@ -374,13 +374,13 @@ A very popular password manage and easy to install as an extension on most brows
 
 Though lastPass has been hacked a number of times so far it appears that its encryption and security has fended of the worst of the cyber attacks. However the big issue with LastPass is that you passwords , though heavily encrypted, are stored in the 'cloud' i.e. someone else's computer, in fact some other country and legal jurisdiction too.
 
-<a href="https://www.lastpass.com/"><img src="https://lh3.googleusercontent.com/0VlfPMhEKP_VKwbWQc9OqPSCLPsrd1rQlYGRkstwWWu83rJGiHVLbMntWzIqH8GNobOi=w300" width="200" alt="Lass pass password manger"></a>
+<a href="https://www.lastpass.com/"><img src="https://lh3.googleusercontent.com/0VlfPMhEKP_VKwbWQc9OqPSCLPsrd1rQlYGRkstwWWu83rJGiHVLbMntWzIqH8GNobOi=w300" width="150" alt="Lass pass password manger"></a>
 
 -----
 
 #### [BitWarden](https://bitwarden.com/)
 
-<a href="https://bitwarden.com/"><img src="https://lh3.googleusercontent.com/3-iosoCIACLFWUQDdaKH9a8EBFqqNTMLTzcgfTlwr8drgaNnb3wMaz6786ozyyYGiF4=w300" width="200" alt="Bit warden password manager"></a>
+<a href="https://bitwarden.com/"><img src="https://lh3.googleusercontent.com/3-iosoCIACLFWUQDdaKH9a8EBFqqNTMLTzcgfTlwr8drgaNnb3wMaz6786ozyyYGiF4=w300" width="150" alt="Bit warden password manager"></a>
 
 
 > "The easiest and safest way for individuals, teams, and business organizations to store, share, and sync sensitive data" 
@@ -443,7 +443,7 @@ somewhat confusingly another password manager is called 'KeyPass' is also availa
 
 #### [KeyPass 2.36 Professional Edition](http://keepass.info/)
 
-<a href="http://keepass.info/"><img src="http://keepass.info/images/icons/keepass_512x512.png" width="200" alt="Key pass"></a>
+<a href="http://keepass.info/"><img src="http://keepass.info/images/icons/keepass_512x512.png" width="150" alt="Key pass"></a>
 
 Featuring
 
