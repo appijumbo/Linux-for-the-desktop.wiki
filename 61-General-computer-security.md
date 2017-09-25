@@ -610,8 +610,8 @@ This is a bit like taking precautions against a fire, but then assuming that som
 
 # Reporting Cyber Crime
 
-There are many Police agencies around the world for reporting cyber crime to:
-(Please issue a push request if you have a suggestion)
+There are many national Police agencies around the world for reporting cyber crime to depending on your location:
+(Please issue a push request if you wish to add to the list)
 
 [Europol](https://www.europol.europa.eu/report-a-crime/report-cybercrime-online)
 
