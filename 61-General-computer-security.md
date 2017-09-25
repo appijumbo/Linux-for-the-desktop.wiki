@@ -270,6 +270,8 @@ We will look at password managers built into:
 
 #### Chrome and Chromium
 
+<a href="https://support.google.com/chrome/answer/95606?hl=en"><img src="https://www.dmxzone.com/downloads/images/chrome-chromium-logos.png" alt="Manage saved passwords in Chrome and Chromium"></a>
+
 [Managing Passwords in Chrome and Chromium](https://support.google.com/chrome/answer/95606?hl=en)
 
 Chrome and Chromium is available on all platforms, Windows, MacOS, Linux, Android and iOS. Chrome saves passwords and also synchronises them so they can be used across all your devices where Chrome or Chromium is stored so long as you are logged in.
