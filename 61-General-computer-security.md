@@ -1,3 +1,7 @@
+The advice on this section applies to any domestic or small business computer platform Windows, Mac Linux or any other. As said before, though Linux is a very secure operating system, simply using Linux is no guarantee of security if the basics aren't followed too.
+
+# Advice from the experts
+
 ## Question: How much are we effected by cyber crime? Answer: a lot
 
 The UK's [Cyber Aware](https://www.cyberaware.gov.uk/) campaign reports that
@@ -57,6 +61,23 @@ The UK Citizens advice bureau has a site on [How scammers can take over your com
 * Wi-Fi access to steal from and con you.
       
 * Fake emails and websites to trick you
+
+### [Get Safe Online](https://www.getsafeonline.org/)
+
+Finally for a quality single resource on all sorts of areas of computer safety and security this is an excellent resource.
+
+<a href="https://www.getsafeonline.org/"><img src="https://www.westyorkshire.police.uk/sites/default/files/images/crime-prevention/gso_logoweb_address_rgb_300dpi.jpg" width="800" alt="Action Fraud is the UK’s national fraud and cyber crime reporting centre. We provide a central point of contact for information about fraud and cyber crime"></a>
+
+> “the UK’s leading source of unbiased, factual and easy-to-understand information on online safety.”
+
+### Conclusion
+
+For small business and organisations the 'little book of cyber scams' is excellent. For general domestic advice so to is the Citizens Advice.
+
+There's no such thing as a perfectly secure and safe computer system because technology is constantly changing. However being aware of the basic advice from the experts is a big step to reducing yourself as a target and mitigating risk.
+
+----
+
 
 ## Passwords
 
@@ -616,11 +637,7 @@ And **if you live in the UK** and believe you have been a victim of cyber crime 
 
 <a href="https://www.actionfraud.police.uk/"><img src="http://www.actionfraud.police.uk/sites/default/files/Action-Fraud-tablet.jpg" width="800" alt="Action Fraud is the UK’s national fraud and cyber crime reporting centre. We provide a central point of contact for information about fraud and cyber crime"></a>
 
-## [Get Safe Online](https://www.getsafeonline.org/)
 
-<a href="https://www.getsafeonline.org/"><img src="https://www.westyorkshire.police.uk/sites/default/files/images/crime-prevention/gso_logoweb_address_rgb_300dpi.jpg" width="800" alt="Action Fraud is the UK’s national fraud and cyber crime reporting centre. We provide a central point of contact for information about fraud and cyber crime"></a>
-
-> “the UK’s leading source of unbiased, factual and easy-to-understand information on online safety.”
 
 
 
