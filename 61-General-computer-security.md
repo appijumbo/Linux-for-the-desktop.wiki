@@ -81,6 +81,7 @@ There's no such thing as a perfectly secure and safe computer system because tec
 
 # Passwords
 
+Lets start with something everybody understand and uses. What is the ideal password? What is a practical but effective password? And how should we manage these passwords in a properly organised way? This is what we'll look at now.
 
 ## Creating a password
 
