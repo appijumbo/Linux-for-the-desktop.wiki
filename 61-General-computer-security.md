@@ -547,7 +547,7 @@ Bluntly, its dangerous to rely solely on a password for important sites.
 
 #### Google's Android
 
-<a href="https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2"><img src="https://lh3.googleusercontent.com/XCnRvmucMApw3Xs27cMeR5I_Mx1qiiDLjq-9fGzjX6VfbVC4IztvTC7NwQUzBl-qhLaW=h900" width="100" alt="Google two factor authentication app at the play store"></a>
+<a href="https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2"><img src="https://lh3.googleusercontent.com/XCnRvmucMApw3Xs27cMeR5I_Mx1qiiDLjq-9fGzjX6VfbVC4IztvTC7NwQUzBl-qhLaW=h900" width="200" alt="Google two factor authentication app at the play store"></a>
 
 #### Apple's iOS
 
@@ -555,7 +555,7 @@ Bluntly, its dangerous to rely solely on a password for important sites.
 
 ### [Yubikey](https://www.yubico.com/)
 
-<a href="https://www.yubico.com/"><img src="https://www.yubico.com/wp-content/uploads/2014/10/yubikey-blue-duotone1-444x224.jpg" width="400" alt="Yubi key two factor authentication"></a>
+<a href="https://www.yubico.com/"><img src="https://www.yubico.com/wp-content/uploads/2014/10/yubikey-blue-duotone1-444x224.jpg" width="300" alt="Yubi key two factor authentication"></a>
 
 > "...[The YubiKey offers strong authentication with one touch or tap.](https://www.yubico.com/why-yubico/for-individuals/) Unlike two-factor authentication using SMS, the YubiKey does not require network connectivity or access to a mobile device. Just touch or tap the YubiKey to authenticate...."
 
