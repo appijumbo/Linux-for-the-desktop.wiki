@@ -616,7 +616,7 @@ There are many Police agencies around the world for reporting cyber crime to:
 [Europol](https://www.europol.europa.eu/report-a-crime/report-cybercrime-online)
 
 
-<a href="https://www.europol.europa.eu/report-a-crime/report-cybercrime-online"><img src="https://upload.wikimedia.org/wikipedia/en/thumb/a/a6/EUROPOL_logo.svg/1280px-EUROPOL_logo.svg.png" width="500" alt="Europol link to report cyber crime"></a>
+<a href="https://www.europol.europa.eu/report-a-crime/report-cybercrime-online"><img src="https://upload.wikimedia.org/wikipedia/en/thumb/a/a6/EUROPOL_logo.svg/1280px-EUROPOL_logo.svg.png" width="400" alt="Europol link to report cyber crime"></a>
 
 
 > “If you have fallen victim to cybercrime, click on one of the links below to be redirected to the reporting website of your country. Reporting mechanisms vary from one country to another. In Member States which do not have a dedicated online option in place, you are advised to go to your local police station to lodge a complaint.”
