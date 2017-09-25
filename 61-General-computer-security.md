@@ -1,4 +1,4 @@
-The advice on this section applies to any domestic or small business computer platform Windows, Mac Linux or any other. As said before, though Linux is a very secure operating system, simply using Linux is no guarantee of security if the basics aren't followed too.
+The advice on this section applies to any domestic or small business computer platform Windows, Mac Linux or any other. Though Linux has been designed to be a very secure operating system, simply using Linux is no guarantee of security if the basics aren't followed too.
 
 # Advice from the experts
 
