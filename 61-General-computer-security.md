@@ -600,11 +600,11 @@ Finally remember no tool is perfect open source or otherwise, just ask Hilary ;)
 <img src="http://ak6.picdn.net/shutterstock/videos/4717904/thumb/2.jpg" width="600" alt="image of a man stealing a computer">
 
 
-# The doomsday approach: assuming 'everything' is stolen or destroyed - then what?
+## The doomsday approach: assuming 'everything' is stolen or destroyed - then what?
 
 You may follow all the advice, but the best defences is to assume the 'enemy' get there hands on your computer, hard disks, passwords etc. What will do do next?
 
-
+This is a bit like taking precautions against a fire, but then assuming that somehow a fire takes place and you need an exit strategy. This is your emergency plan B !
 
 
 # Basic Linux Security Advice
