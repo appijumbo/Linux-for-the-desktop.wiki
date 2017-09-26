@@ -937,7 +937,7 @@ Golden rules:
 
 # The doomsday approach: If 'everything' were lost what then?
 
-![panicing when loosing computer](https://cdn.pixabay.com/photo/2016/05/15/12/05/panic-1393619_960_720.png)
+![panicking when loosing computer](https://cdn.pixabay.com/photo/2016/05/15/12/05/panic-1393619_960_720.png)
 
 You may follow all the advice, but the best defences is to assume the 'enemy' get there hands on your computer, hard disks, passwords etc. What will you do next? Do you have this plan of action written down. Has this plan of action been tested? 
 
