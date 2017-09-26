@@ -372,10 +372,9 @@ We will now look at some standalone password managers.
 
 > ["...a freemium password management service that stores encrypted passwords in private accounts. LastPass is standard with a web interface, but also includes plug-ins for many web browsers and apps for many smartphones..."](https://en.wikipedia.org/wiki/LastPass)
 
-A very popular password manage and easy to install as an extension on most browsers. You have to remember (or keep safe in a physical password book) a 'master password'. 
+A very popular password manage and easy to install as an extension on most browsers. You have to remember (or keep safe in a physical password book) a 'master password'. In March 2017 it was reported that a code exploit (which could allow passwords to be stolen) was discovered by a Google security analyst. [LastPass responded quickly to fix the issue]((https://blog.lastpass.com/2017/03/important-security-updates-for-our-users.html/)) and provided feedback to Lastpass users.
 
 Though lastPass has been hacked a number of times so far it appears that its encryption and security has fended of the worst of the cyber attacks. However the big issue with LastPass is that you passwords , though heavily encrypted, are stored in the 'cloud' i.e. someone else's computer, in fact some other country and legal jurisdiction too.
-
 
 -----
 
