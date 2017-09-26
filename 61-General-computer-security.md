@@ -1,6 +1,6 @@
 The advice on this section applies to any domestic or small business computer platform Windows, Mac Linux or any other. Though Linux has been designed to be a very secure operating system, simply using Linux is no guarantee of security if the basics aren't followed too.
 
-# Executive Summary of General Security Advice
+# Executive Summary
 
 * Everybody is impacted by cyber crime, far more than standard street crime.
 
@@ -20,7 +20,7 @@ The advice on this section applies to any domestic or small business computer pl
   * Data stored locally include KeeWeb, KeyPassXC, KeyPass 2.36, Gnome Keyring and KWallet
   * No (or almost no) data stored (stateless) eg LessPass, Forgiva
 
-  **recommend physical book for extremely important passwords (email, bank, Wifi), LastPass, 1Password, KeyPassXC for most typical passwords and possibly for low impact if hacked sites, LessPass
+  **recommend physical book for extremely important passwords (email, bank, Wifi), LastPass, 1Password, KeyPassXC for most typical passwords and possibly for low impact if hacked sites, LessPass**
 
 * Always use two factor identification on important sites such as email, banks, social Media, Google accounts etc
 
