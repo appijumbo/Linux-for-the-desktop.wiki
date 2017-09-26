@@ -675,8 +675,7 @@ Or even better use a password manager of some sort to generate the password.
 
 ### WiFi router Hacking
 
-Lifewire have a good article on how to secure a WIFi router
-https://www.lifewire.com/securing-your-new-wireless-router-2487673
+[Lifewire have a good article on how to secure a WIFi router](https://www.lifewire.com/securing-your-new-wireless-router-2487673)
 
 In summary
 1. Set a Strong Router Admin Password
@@ -687,19 +686,17 @@ In summary
 6. Enable Your Router's 'Stealth Mode' (if available)
 7. Disable Your Router's 'Admin Via Wireless' Feature
 
-To change your WiFi routers password (summarised)
-https://www.lifewire.com/how-to-change-your-wifi-networks-password-2487651
+[To change your WiFi routers password](https://www.lifewire.com/how-to-change-your-wifi-networks-password-2487651) (summarised)
 
 1. Determine The Admin Interface For Your Router And Enter it in Your Web Browser
 2. Log into The Administrative Console on Your Router
 3. Under The Wireless Security Configuration Section, Ensure That You Are Using The Latest Encryption Available
 4. Create a Strong Password For The Pre-Shared Key (Wireless Network Password)
 
-Likewise security engineer Quidsup has produced a video on basic methods to crack (ie break into a Wi-Fi router) and how to defend from these attacks.
+Likewise [security engineer Quidsup has produced a video on basic methods to break Wi-Fi passwords and how to defend from these attacks.](https://youtu.be/F6qmhcR-4Jk)
 
-https://youtu.be/F6qmhcR-4Jk
+<a href="https://youtu.be/F6qmhcR-4Jk"><img src="https://fthmb.tqn.com/U2cE2intqEk8EJYDyH_O_WuSDbo=/768x0/filters:no_upscale()/about/103982623-56a6a5773df78cf7728f91e1.jpg" width="400" alt="video on cracking wifi passwords and defending against these attacks"></a>
 
-https://fthmb.tqn.com/U2cE2intqEk8EJYDyH_O_WuSDbo=/768x0/filters:no_upscale()/about/103982623-56a6a5773df78cf7728f91e1.jpg
 
 In brief
 
