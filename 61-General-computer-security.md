@@ -125,7 +125,7 @@ The UK's National Cyber Security Centre's basic password advice is that in many 
 
 ## Overall basic minimum security password advice: Use 3 random words and include some symbols and numbers
 
-### quality%medicine£purchased
+### quality%medicine£PURCHASED!
 
 ----
 
@@ -303,7 +303,7 @@ Tip: Safari is only available OSX/MacOS and iOS. So if your switching from Mac t
 
 #### Edge
 
-<a href="https://support.apple.com/kb/PH21446?locale=en_GB"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Microsoft_Edge_logo.svg/512px-Microsoft_Edge_logo.svg.png" width="150" alt="Safari password management"></a>
+<a href="https://support.apple.com/kb/PH21446?locale=en_GB"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Microsoft_Edge_logo.svg/512px-Microsoft_Edge_logo.svg.png" width="130" alt="Safari password management"></a>
 
 [Remember passwords in Microsoft Edge](https://support.microsoft.com/en-gb/help/4028534/windows-remember-passwords-in-microsoft-edge)
 
