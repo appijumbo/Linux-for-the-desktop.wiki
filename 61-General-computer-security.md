@@ -527,10 +527,9 @@ However the creator and lead developer [Guillaume Vincent addressed these concer
 
 #### [Forgiva](https://forgiva.com/)
 
-> ["....What is Forgiva can be called in terms? It is called stateless (or deterministic) password manager...it's not a key-derivation algorithm but a "combination algorithm" which generates way-much stronger keys other than bcrypt,scrypt and argon2...."](https://forgiva.com/faq)
-
 <a href="https://forgiva.com/"><img src="https://forgiva.com/r2/fish-logo.png" width="150" alt="Forgiva password manager"></a>
 
+> ["....What is Forgiva can be called in terms? It is called stateless (or deterministic) password manager...it's not a key-derivation algorithm but a "combination algorithm" which generates way-much stronger keys other than bcrypt,scrypt and argon2...."](https://forgiva.com/faq)
 
 ------
 
