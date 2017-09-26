@@ -607,7 +607,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas non leo vitae 
 
 -----
 
-## How to avoid certain attacks
+## Typical Cyber Attacks
 
 Having a very strong password and managing those passwords is a very important security step. However it just the beginning of minimising your 'attack surfaces' in other-words addressing where your likely to be vulnerable.
 
@@ -831,13 +831,12 @@ Finally remember no tool is perfect open source or otherwise, just ask Hilary ;)
 
 ------
 
-### Physical Security
-
+## Physical Security
 
 
 -----
 
-# Social Engineering attacks
+## Social Engineering attacks
 Making someone do something that seems normal and plausible, that is in fact a criminal sting to steal your passwords and private data.
 
 There are many cyber scams, just have a look at the videos on [getsafeonline](https://www.getsafeonline.org/video/)
@@ -865,11 +864,6 @@ You may follow all the advice, but the best defences is to assume the 'enemy' ge
 This is a bit like taking precautions against a fire, but then assuming that somehow a fire takes place and you need an exit strategy. This is your emergency plan B !
 
 It it perhaps the hardest to
-
-------
-
-
-### Physical Security
 
 ------
 
