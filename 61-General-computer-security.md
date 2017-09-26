@@ -500,9 +500,6 @@ In [response to these criticisms](https://rlindsgaard.github.io/rndphrase/2016/1
 
 * [Forgiva](https://forgiva.com/)
 
-* [Master Password](https://ssl.masterpasswordapp.com/)
-
-
 ----
 
 #### [LessPass](https://lesspass.com/#/)
