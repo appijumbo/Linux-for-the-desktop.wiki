@@ -28,7 +28,18 @@ The advice on this section applies to any domestic or small business computer pl
 
 * Consider purchasing a Yubi-key is Google authenticator becomes unworkable.
 
+* Ensure your computers firewall is on
 
+* Ensure your routers firewall is on
+
+* Follow the [data backup 3-2-1 rule](https://youtu.be/rFO6NyLIP7M?t=11s): 
+  * Have at least three copies of your data.
+  * Store the copies on two different media.
+  * Keep one backup copy off-site.
+
+* Make sure regularly clone your machine using [Clonezilla](http://clonezilla.org/) to guard against ransomware , theft or similar catastrophic loss
+
+* 
 
 
 # Advice from the experts
