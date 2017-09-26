@@ -1,5 +1,11 @@
 The advice on this section applies to any domestic or small business computer platform Windows, Mac Linux or any other. Though Linux has been designed to be a very secure operating system, simply using Linux is no guarantee of security if the basics aren't followed too.
 
+## Executive Summary of General Security Advice
+
+
+
+
+
 # Advice from the experts
 
 ## Question: How much are we effected by cyber crime? Answer: a lot
