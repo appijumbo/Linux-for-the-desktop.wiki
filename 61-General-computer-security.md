@@ -37,10 +37,15 @@ The advice on this section applies to any domestic or small business computer pl
   * Store the copies on two different media.
   * Keep one backup copy off-site.
 
-* Make sure regularly clone your machine using [Clonezilla](http://clonezilla.org/) to guard against ransomware , theft or similar catastrophic loss
+* If on Linux Mint, use MintBackup to backup your home directory and (as from Mint 18.3) use Timeshift as a system restore.
 
-* Test your backup mechanism and clone
+* If using Ubuntu MATE use [DejaDup](https://wiki.gnome.org/action/show/Apps/DejaDup?action=show&redirect=DejaDup) which is designed for home and 'casual' users.
 
+* Also make a complete clone of your machine using [Clonezilla](http://clonezilla.org/) to guard against ransomware, theft or similar catastrophic loss
+
+* Schedule and test your backup and clone mechanism
+
+* In Linux Mint set se
 
 # Advice from the experts
 
@@ -687,44 +692,47 @@ Ensure your Firewall is turned ON; Youtuber 'Average Linux User' shows [how to t
 
 ### Ransomware attacks (and catastrophic loss)
 
-### Fundamental strategy: Use backups and clones 
+### Fundamental strategy: Have data band system snapshots backups
 
-* Backup locally
-  *Grsync
-   
-   [Backup and Restore Your Linux System with rsync](https://youtu.be/oS5uH0mzMTg)
+[Linux Mints mintBackup Tool to Get Big Improvements](http://www.omgubuntu.co.uk/2017/09/linux-mint-bring-big-improvements-backup-tool)
 
-   [Linux Tip | Create and Restore Backups](https://youtu.be/NV3N2N1wIa8)
-
-   [Linux Tip | Making Backups with Grsync](https://youtu.be/6nOojLe_CI0)
-  
-[Backup management for Linux Mint](https://books.google.co.uk/books?id=AJ0uDwAAQBAJ&pg=SA9-PA63&lpg=SA9-PA63&dq=linux+mint+mintbackup&source=bl&ots=ct16WSe3zt&sig=2wS2ijN_kuUHA2UHnrUkx3baONo&hl=en&sa=X&ved=0ahUKEwiBvN-wksPWAhUiCsAKHVcGCfUQ6AEIZTAJ#v=onepage&q=linux%20mint%20mintbackup&f=false)
-
-[Linux Mint Backup Tool to Get Big Improvements](http://www.omgubuntu.co.uk/2017/09/linux-mint-bring-big-improvements-backup-tool)
+![linux mint's mint backup tool](https://community.linuxmint.com/img/screenshots/mintbackup.png)
 
 [Backup management for Linux Mint 18.3](http://blog.linuxmint.com/?p=3340) which is anticipated to be released around December 2017 will improve the Linux mint backup tool, MintBackup (for home directory backup) and also include a system restore facility called [Timeshift.](http://www.teejeetech.in/p/timeshift.html)
 
-> Backup Tools
+> Timeshift is an excellent tool which focuses on creating and restoring system snapshots. It’s a great companion to mintBackup which focuses on personal data. The two applications will be installed by default and complement each others in Linux Mint 18.3.
 
-> The feedback you gave us last month helped us further improve our backup tool and identify the need for a system restore utility.
+> [We’re currently working ...to improve translations and desktop integration for Timeshift, add window progress support into it and improve its support for HiDPI.](http://blog.linuxmint.com/?p=3340)
 
-> We talked to Tony George, the developer behind Timeshift.
+[Backup management for Linux Mint is discussed in this book](https://books.google.co.uk/books?id=AJ0uDwAAQBAJ&pg=SA9-PA63&lpg=SA9-PA63&dq=linux+mint+mintbackup&source=bl&ots=ct16WSe3zt&sig=2wS2ijN_kuUHA2UHnrUkx3baONo&hl=en&sa=X&ved=0ahUKEwiBvN-wksPWAhUiCsAKHVcGCfUQ6AEIZTAJ#v=onepage&q=linux%20mint%20mintbackup&f=false)
+  
+And for those who come from Mac's and using Ubuntu MATE, you may wish to try out [Cronopete](http://www.rastersoft.com/programas/cronopete.html)
 
-> Timeshift is an excellent tool which focuses on creating and restoring system snapshots. It’s a great companion to mintBackup which focuses on personal data.
+> Cronopete is a Linux clone of Time Machine, the backup utility for Mac from Apple. It aims to mimic it as closely as possible.
 
-> The two applications will be installed by default and complement each others in Linux Mint 18.3.
+<a href="http://www.makeuseof.com/tag/10-easy-ways-restore-linux-system/"><img src="http://cdn.makeuseof.com/wp-content/uploads/2016/03/linux-system-restore-cronopete.png?x45289" width="400" alt="cronopete backup tool review"></a>
 
-> We’re currently working with Tony to improve translations and desktop integration for Timeshift, add window progress support into it and improve its support for HiDPI.
+> Cronopete combines the backup and snapshot paradigms and forces you to keep snapshots on an external device. By default, it checks your files for changes every hour, but you can change the interval in the configuration dialog. If a file has not changed, Cronopete will only hard-link to it instead of copying the file, which helps save disk space.
 
-http://blog.linuxmint.com/?p=3340
+Another popular choice for backup is Déjà Dup
 
-other tools include BackinTime,  rdiff backup
-   
+> [Déjà Dup aims squarely at the casual user. It is not designed for system administrators, but rather the less technically savvy.](https://wiki.gnome.org/Apps/DejaDup/Mission) 
 
-Clone your machine using [Clonezilla](http://clonezilla.org/)
+Fedora have produced a guide ["Easy backups with Déjà Dup"](https://fedoramagazine.org/easy-backups-with-deja-dup/)
 
+[Grsync](http://www.opbyte.it/grsync/)
+You-tuber Joe Collins who is an avid Linux Mint user favours the Grsync tool and has produced a couple of video guides to [creating and restoring backups](https://youtu.be/NV3N2N1wIa8) and also how to [make backups with Grsync.](https://youtu.be/6nOojLe_CI0)
 
+##### Check your system restore ability
+If for some reason you cannot restore using the above mentioned tools, you may also wish to consider cloning your hard drive using [Clonezilla.](http://clonezilla.org/) this is a popular tool and works on Linux, Windows and Mac too. It is a bit by bit copy and employed properly should gaurentee full recovery. Aswith any other tool its best to keep this clone up to date. Regard this as your 'emergency' backup rather than your regular one.
 
+#### Conclusion
+
+Whatever backup tool you choose backups should be:
+
+* Off-site  (protects from disasters in one location taking out your primary computer and your backup) 
+* Encrypted (protects from unauthorized access to your personal data, especially since backup locations are not always trusted) 
+* Regular (if you only backup when you remember to, you're not backing up frequently enough) 
 
 #### Overall Backup advice
 
@@ -733,13 +741,26 @@ Clone your machine using [Clonezilla](http://clonezilla.org/)
   * Store the copies on two different media.
   * Keep one backup copy off-site.
 
-* Make sure regularly clone your machine using [Clonezilla](http://clonezilla.org/) to guard against ransomware , theft or similar catastrophic loss
+* If on Linux Mint, use MintBackup to backup your home directory and (as from Mint 18.3) use Timeshift as a system restore.
 
-* Test your backup mechanism and clone
+* If using Ubuntu MATE use [DejaDup](https://wiki.gnome.org/action/show/Apps/DejaDup?action=show&redirect=DejaDup) which is designed for home and 'casual' users.
 
-### Kernel updates
-- security settings
-- Mint security settings
+* Also make a complete clone of your machine using [Clonezilla](http://clonezilla.org/) to guard against ransomware, theft or similar catastrophic loss
+
+* Schedule and test your backup and clone mechanism
+
+### System & Kernel updates
+
+#### Linux Mint Security Settings
+
+Some may disagree, but the 'always update everything' option at the bottom is likely the best option even for newbies
+
+![select the always update everything option](https://www.linuxmint.com/pictures/screenshots/sarah/thumb_mintupdate-policy.png)
+
+this option will ensure the latest stable kernels are installed and therefore any security issues such as BlueBorne should be quickly addressed. 
+
+
+
 - Ubuntu MATE security settings
 
 
@@ -835,9 +856,18 @@ In 2005 [Sony was discovered to be deliberately selling audio CD’s with malwar
 
 ### [Viruses and Rootkit scanning tools](https://www.maketecheasier.com/scan-linux-for-viruses-and-rootkits/amp/)
 
-* ClamAV
+[From the Ubuntu MATE FAQ site](https://ubuntu-mate.org/faq/)
+
+> Can Ubuntu MATE get computer viruses and malware?
+
+> Ubuntu MATE can get viruses and other infections… but it doesn’t. Rapid and timely updates ensure that there are very few, if any threats to Linux systems like Ubuntu MATE that persist in the wild. In reality, there have been very few “public” infections in the last 10 years that can affect Ubuntu MATE. They are no longer a threat to anyone installing or using a modern Linux distribution today. Ubuntu MATE is designed to make it difficult for viruses, root kits and other malware to be installed and run without conscious intervention by you, the user. Even if you do accidentally invite in an infection, chances are it’s designed to attack Windows and won’t do much, if any damage to Ubuntu MATE.
+
+You may however wish to scan your machine (typically email directory) for Windows viruses. Whilst these won't effect a Linux system, they might be passed on to your Windows using friends and family
+
+To scan for viruses install ClamAV
 
 * Rootkit
+
 
 ### Drive-by-attack
 The web page has some code which gets your machine to download some malicious code.
