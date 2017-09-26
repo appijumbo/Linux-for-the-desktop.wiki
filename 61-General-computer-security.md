@@ -1,7 +1,8 @@
 The advice on this section applies to any domestic or small business computer platform Windows, Mac Linux or any other. Though Linux has been designed to be a very secure operating system, simply using Linux is no guarantee of security if the basics aren't followed too.
 
-## Executive Summary of General Security Advice
+# Executive Summary of General Security Advice
 
+Everybody is impacted by cyber crime, more than standard street crime
 
 
 
@@ -713,7 +714,6 @@ In brief
 5) Rename your router
 
 
-
 ### Bluetooth attack
 
 Bluetooth attacks such as [Bluejacking, bluesnarfing or Bluebugging](http://www.eetimes.com/document.asp?doc_id=1275730) used to be associated with mobile phones. However in September 2017 a new Bluetooth attack tool called [BlueBorn was discovered by a IT security company Armis.](https://www.armis.com/armis-identifies-new-airborne-cyber-threat-blueborne-exposes-almost-every-device-remote-attack/)
@@ -829,7 +829,23 @@ However [judging by the GiHub repository](https://github.com/gerardpuig/ubuntu-c
 Finally remember no tool is perfect open source or otherwise, just ask Hilary ;)
 
 -----
+# Social Engineering attacks
+Making someone do something that seems normal and plausible, that is in fact a criminal sting to steal your passwords and private data.
 
+There are many cyber scams, just have a look at the videos on [getsafeonline](https://www.getsafeonline.org/video/)
+
+Popular ones include [Vishing scams](https://player.vimeo.com/video/98717583?title=0&byline=0&portrait=0) where bogus fake calls from a bank or police or other authority will cause you to react.
+
+Likewise [computer Support Scams](https://player.vimeo.com/video/98717584?title=0&byline=0&portrait=0) where criminals will pose as being from a telephone supplier or computer company like Microsoft and give you 'free' advice. Again you may feel emotional urged to react and follow instructions.
+
+Another favourite is a [public Wi-Fi sting](https://www.getsafeonline.org/video/), where when you believe your logging into a social media site like Facebook your in fact logging into a fake copy of Facebook, so your private account details are then accessible and that gives the criminals a way in to other accounts too.
+
+Other scams may be from fake charities again creating an emotional response to get you off balance and reacting the way they want you to react. 
+
+Golden rule: The police, a bank, respectable business or government authority will ever contact you this way. 
+
+
+-----
 # Physical Security
 
 <img src="http://ak6.picdn.net/shutterstock/videos/4717904/thumb/2.jpg" width="800" alt="image of a man stealing a computer">
