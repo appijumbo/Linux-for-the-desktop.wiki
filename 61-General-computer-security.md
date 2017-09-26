@@ -695,7 +695,7 @@ In summary
 
 Likewise [security engineer Quidsup has produced a video on basic methods to break Wi-Fi passwords and how to defend from these attacks.](https://youtu.be/F6qmhcR-4Jk)
 
-<a href="https://youtu.be/F6qmhcR-4Jk"><img src="https://i.ytimg.com/vi/F6qmhcR-4Jk/hqdefault.jpg?sqp=-oaymwEXCPYBEIoBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBfIMhdolf8y0TCu9eIo4zNQBAtNQ" width="400" alt="video on cracking wifi passwords and defending against these attacks"></a>
+<a href="https://youtu.be/F6qmhcR-4Jk"><img src="https://i.ytimg.com/vi/F6qmhcR-4Jk/hqdefault.jpg?sqp=-oaymwEXCPYBEIoBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBfIMhdolf8y0TCu9eIo4zNQBAtNQ" width="300" alt="video on cracking wifi passwords and defending against these attacks"></a>
 
 
 In brief
