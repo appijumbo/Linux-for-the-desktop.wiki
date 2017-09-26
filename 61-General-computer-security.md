@@ -2,17 +2,33 @@ The advice on this section applies to any domestic or small business computer pl
 
 # Executive Summary of General Security Advice
 
-Everybody is impacted by cyber crime, more than standard street crime
+* Everybody is impacted by cyber crime, far more than standard street crime.
 
-**Sed suscipit, felis eget lobortis tincidun**
-**ex sapien interdum quam, ut scelerisque risus **
-**est sed odio. Suspendisse accumsan pellentesque **
-**enim ac vehicula. Pellentesque eu felis semper, sodales **
-**massa auctor, bibendum nunc. Vestibulum congue vestibulum **
-**lacus, non gravida tortor suscipit eget. Maecenas non **
-**turpis eget nulla sodales commodo et sit amet massa. **
-**Maecenas varius faucibus ex, eu eleifend neque condimentum**
-**Phasellus placerat arcu velit, nec laoreet sem gravida **
+* Expert advice on cyber security includes for example the [police](https://www.thamesvalley.police.uk/about-us/publications-and-documents/little-book-cyber-scams/), [national agencies](https://www.citizensadvice.org.uk/consumer/scams/scams/common-scams/computer-and-online-scams/how-scammers-can-take-over-your-computer/) and [other resources](https://www.getsafeonline.org/).
+
+* Passwords should be a minimum of three random words with symbols interjected
+
+* Password should be properly managed, not pinned as post-it-notes which is very dangerous.
+
+* Passwords should be managed by using 
+  * A physical book kept safely hidden somewhere
+  * Use a software password manger
+
+* Software password mangers come in 3 forms
+  * Built in to browser (Firefox or Brave's password management are recommend)
+  * Data stored in the cloud include LastPass, 1Password, BitWarden, Encryptr
+  * Data stored locally include KeeWeb, KeyPassXC, KeyPass 2.36, Gnome Keyring and KWallet
+  * No (or almost no) data stored (stateless) eg LessPass, Forgiva
+
+  **recommend physical book for extremely important passwords (email, bank, Wifi), LastPass, 1Password, KeyPassXC for most typical passwords and possibly for low impact if hacked sites, LessPass
+
+* Always use two factor identification on important sites such as email, banks, social Media, Google accounts etc
+
+* If your managing someone else's computer, consider what happens if they loose their mobile and can't use the authenticator.
+
+* Consider purchasing a Yubi-key is Google authenticator becomes unworkable.
+
+
 
 
 # Advice from the experts
@@ -574,7 +590,21 @@ However the creator and lead developer [Guillaume Vincent addressed these concer
 
 ## Password Manager - Overall advice
 
-is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like A
+* Passwords should be a minimum of three random words with symbols interjected
+
+* Password should be properly managed, not pinned as post-it-notes which is very dangerous.
+
+* Passwords should be managed by using 
+  * A physical book kept safely hidden somewhere
+  * Use a software password manger
+
+* Software password mangers come in 3 forms
+  * Built in to browser (Firefox or Brave's password management are recommend)
+  * Data stored in the cloud include LastPass, 1Password, BitWarden, Encryptr
+  * Data stored locally include KeeWeb, KeyPassXC, KeyPass 2.36, Gnome Keyring and KWallet
+  * No (or almost no) data stored (stateless) eg LessPass, Forgiva
+
+  **recommend physical book for extremely important passwords (email, bank, Wifi), LastPass, 1Password, KeyPassXC for most typical passwords and possibly for low impact if hacked sites, LessPass
 
 ------
 
@@ -611,7 +641,12 @@ The Yubi-key can be easily removed from the PC and, for example, worn around the
 
 ### 2FA - Overall advice
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas non leo vitae elit suscipit euismod ut luctus turpis. Maecenas in libero vitae elit vulputate vestibulum eu et eros. Aenean non eros nulla. Nullam molestie tristique mauris, a accumsan nisl. Sed scelerisque ligula sit amet volutpat dapibus. Donec sagittis tortor mollis, ornare neque ac, placerat mi. Aenean consequat eget enim a bibendum. Suspendisse dignissim faucibus enim, et dignissim diam consectetur et. Morbi ultricies mi ac erat fringilla, vitae ornare
+
+* Always use two factor identification on important sites such as email, banks, social Media, Google accounts etc
+
+* If your managing someone else's computer, consider what happens if they loose their mobile and can't use the authenticator.
+
+* Consider purchasing a Yubi-key is Google authenticator becomes unworkable.
 
 -----
 
