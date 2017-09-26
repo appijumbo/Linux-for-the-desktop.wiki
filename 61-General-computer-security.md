@@ -524,6 +524,7 @@ However the creator and lead developer [Guillaume Vincent addressed these concer
 
 [LessPass is **now a 'featured' 5 star add-on for Mozilla's Firefox**](https://addons.mozilla.org/en-US/firefox/addon/lesspass/), which exemplifies its quality as a project.
 
+-----
 
 #### [Forgiva](https://forgiva.com/)
 
