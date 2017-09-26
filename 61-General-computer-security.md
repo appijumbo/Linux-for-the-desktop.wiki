@@ -332,7 +332,7 @@ Note: Though it is closed source (which many will argue implies its inherently l
 
 Brave is available on Linux, Windows, MacOS, Android, iOS. Brave has a password facility similar to Chrome's but not as good as Firefox's "master password" sync system; though that [feature will likely come soon.](https://community.brave.com/t/master-password/289)
 
-Note: Brave is open source and seeks to block website trackers and remove adverts automatically, though it will put its own adverts in instead. It has an extremely talented team behind it being founded by Brendan Eich, the creator of JavaScript.
+Note: Brave is open source and seeks to block website trackers and remove adverts automatically, though it will put its own adverts in instead. It has an extremely talented team behind it being founded by Brendan Eich, the creator of JavaScript and co-founder and [briefly CEO of Mozilla](https://www.newyorker.com/business/currency/how-mozilla-lost-its-c-e-o), the foundation that creates Firefox. 
 
 Canonical, the developer of Ubuntu, is also giving Brave some support too assisting with [full snap implementation](https://snapcraft.io/).
 
