@@ -15,12 +15,12 @@ The advice on this section applies to any domestic or small business computer pl
   * Use a software password manger
 
 * Software password mangers come in 3 forms
-  * Built in to browser (Firefox or Brave's password management are recommend)
+  * Built in to browser (Firefox or Brave's password management are recommended)
   * Data stored in the cloud include LastPass, 1Password, BitWarden, Encryptr
   * Data stored locally include KeeWeb, KeyPassXC, KeyPass 2.36, Gnome Keyring and KWallet
   * No (or almost no) data stored (stateless) eg LessPass, Forgiva
 
-  **recommend physical book for extremely important passwords (email, bank, Wifi), LastPass, 1Password, KeyPassXC for most typical passwords and possibly for low impact if hacked sites, LessPass**
+  **recommend physical book for extremely important passwords (email, bank, Wifi), LastPass, 1Password, BitWarden or KeyPassXC for most typical passwords and possibly for low impact if hacked sites, LessPass**
 
 * Always use two factor identification on important sites such as email, banks, social Media, Google accounts etc
 
@@ -39,7 +39,7 @@ The advice on this section applies to any domestic or small business computer pl
 
 * Make sure regularly clone your machine using [Clonezilla](http://clonezilla.org/) to guard against ransomware , theft or similar catastrophic loss
 
-* 
+* Test your backup mechanism and clone
 
 
 # Advice from the experts
@@ -685,18 +685,42 @@ Ensure your Firewall is turned ON; Youtuber 'Average Linux User' shows [how to t
 
 <a href="http://gufw.org/"><img src="https://help.ubuntu.com/community/Gufw?action=AttachFile&do=get&target=enabled.png" width="300" alt="Gufw firewall"></a>
 
-### Ransomware attacks 
+### Ransomware attacks (and catastrophic loss)
 
-- use backups
+### Use backups and clones 
 
-#### Grsync
+* Backup locally
+  *Grsync
+   
+   [Backup and Restore Your Linux System with rsync](https://youtu.be/oS5uH0mzMTg)
 
-[Backup and Restore Your Linux System with rsync](https://youtu.be/oS5uH0mzMTg)
+   [Linux Tip | Create and Restore Backups](https://youtu.be/NV3N2N1wIa8)
 
-[Linux Tip | Create and Restore Backups](https://youtu.be/NV3N2N1wIa8)
+   [Linux Tip | Making Backups with Grsync](https://youtu.be/6nOojLe_CI0)
+  
+Linux Mint comes with Mint backup as standard. As of Mint 18.2 
+Linux Mint 18.3 which is anticipated to be released around December 2017 will include 
 
-[Linux Tip | Making Backups with Grsync](https://youtu.be/6nOojLe_CI0)
+http://blog.linuxmint.com/?p=3340
 
+other tools include BackinTime,  rdiff backup
+   
+
+Clone your machine using [Clonezilla]()
+
+
+
+
+#### Overall Backup advice
+
+* Follow the [data backup 3-2-1 rule](https://youtu.be/rFO6NyLIP7M?t=11s): 
+  * Have at least three copies of your data.
+  * Store the copies on two different media.
+  * Keep one backup copy off-site.
+
+* Make sure regularly clone your machine using [Clonezilla](http://clonezilla.org/) to guard against ransomware , theft or similar catastrophic loss
+
+* Test your backup mechanism and clone
 
 ### Kernel updates
 - security settings
