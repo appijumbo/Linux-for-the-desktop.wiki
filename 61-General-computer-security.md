@@ -4,7 +4,15 @@ The advice on this section applies to any domestic or small business computer pl
 
 Everybody is impacted by cyber crime, more than standard street crime
 
-
+**Sed suscipit, felis eget lobortis tincidun**
+**ex sapien interdum quam, ut scelerisque risus **
+**est sed odio. Suspendisse accumsan pellentesque **
+**enim ac vehicula. Pellentesque eu felis semper, sodales **
+**massa auctor, bibendum nunc. Vestibulum congue vestibulum **
+**lacus, non gravida tortor suscipit eget. Maecenas non **
+**turpis eget nulla sodales commodo et sit amet massa. **
+**Maecenas varius faucibus ex, eu eleifend neque condimentum**
+**Phasellus placerat arcu velit, nec laoreet sem gravida **
 
 
 # Advice from the experts
@@ -833,7 +841,7 @@ Finally remember no tool is perfect open source or otherwise, just ask Hilary ;)
 
 ## Physical Security
 
-
+![man stealing a computer](https://camo.githubusercontent.com/680940c2189aa0faf3db1a950ce40206027a7dd2/687474703a2f2f616b362e706963646e2e6e65742f7368757474657273746f636b2f766964656f732f343731373930342f7468756d622f322e6a7067)
 -----
 
 ## Social Engineering attacks
