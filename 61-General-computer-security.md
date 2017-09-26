@@ -695,18 +695,19 @@ In summary
 
 Likewise [security engineer Quidsup has produced a video on basic methods to break Wi-Fi passwords and how to defend from these attacks.](https://youtu.be/F6qmhcR-4Jk)
 
-<a href="https://youtu.be/F6qmhcR-4Jk"><img src="https://fthmb.tqn.com/U2cE2intqEk8EJYDyH_O_WuSDbo=/768x0/filters:no_upscale()/about/103982623-56a6a5773df78cf7728f91e1.jpg" width="400" alt="video on cracking wifi passwords and defending against these attacks"></a>
+<a href="https://youtu.be/F6qmhcR-4Jk"><img src="
+https://i.ytimg.com/vi/F6qmhcR-4Jk/hqdefault.jpg?sqp=-oaymwEXCPYBEIoBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBfIMhdolf8y0TCu9eIo4zNQBAtNQ" width="400" alt="video on cracking wifi passwords and defending against these attacks"></a>
 
 
 In brief
 
-1) Don’t assume that your Wi-Fi can’t be picked up, antennas can be easily bought and made to pick up WiFi radio signals from even a mile a way. https://youtu.be/F6qmhcR-4Jk?t=3m26s
+1) Don’t assume that your Wi-Fi can’t be picked up, antennas can be easily bought and [made to pick up WiFi radio signals from even a mile a way.](https://youtu.be/F6qmhcR-4Jk?t=3m26s)
 2) Use WPA2
 3) WPS uses a 7 digit pin number. In 2011 a flaw was found to allows the pin number to be cracked in a matter of hours. Turn WPS OFF.
-4) Perfectly legitimate ‘pen testing’ (security testing) tools can be used to crack WiFi  eg https://youtu.be/F6qmhcR-4Jk?t=6m24s
+4) Perfectly legitimate [security tools can be used to crack WiFi](https://youtu.be/F6qmhcR-4Jk?t=6m24s)
 5) Rename your router
 
-https://i.ytimg.com/vi/F6qmhcR-4Jk/hqdefault.jpg?sqp=-oaymwEXCPYBEIoBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBfIMhdolf8y0TCu9eIo4zNQBAtNQ
+
 
 ### Bluetooth attack
 
