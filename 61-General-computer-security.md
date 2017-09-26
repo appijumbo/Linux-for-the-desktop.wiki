@@ -572,11 +572,11 @@ This makes it much more difficult to attack a site with 2FA set, and why all ema
 
 Bluntly, its dangerous to rely solely on a password for important sites.
 
-#### Google's Android
+### Google's Authenticator
 
 <a href="https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2"><img src="https://lh3.googleusercontent.com/XCnRvmucMApw3Xs27cMeR5I_Mx1qiiDLjq-9fGzjX6VfbVC4IztvTC7NwQUzBl-qhLaW=h900" width="200" alt="Google two factor authentication app at the play store"></a>
 
-#### Apple's iOS
+### Apple's iOS
 
 <a href="https://www.macworld.com/article/3184650/ios/how-to-set-up-two-factor-authentication-for-your-apple-id-and-icloud-account.html"><img src="https://images.techhive.com/images/article/2017/03/two_factor_setup_iphone_2-100715155-orig.jpg" width="300" alt="Google two factor authentication app at the play store"></a>
 
@@ -592,17 +592,11 @@ Bluntly, its dangerous to rely solely on a password for important sites.
 ##### This may suite someone who isn't comfortable, or is frustrated using Google authenticator
 The Yubi-key can be easily removed from the PC and, for example, worn around the neck. You can have a clone that can remain with another user. This might suit a home user who's less technical and getting IT support from a family member perhaps.
 
-<!--
-----
+-----
 
-## Three Factor Identification - "know, have, are"
+### 2FA Conclusions
 
-Something you know (**password**);    have (**smart card**);    are (**fingerprint**)
-
-<a href="https://www.cs.cornell.edu/courses/cs513/2005fa/NNLauthPeople.html"><img src="https://themerkle.com/wp-content/uploads/2017/03/shutterstock_492165340.jpg" width="400" alt="Something You Know, Have, or Are"></a>
-
--->
-
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas non leo vitae elit suscipit euismod ut luctus turpis. Maecenas in libero vitae elit vulputate vestibulum eu et eros. Aenean non eros nulla. Nullam molestie tristique mauris, a accumsan nisl. Sed scelerisque ligula sit amet volutpat dapibus. Donec sagittis tortor mollis, ornare neque ac, placerat mi. Aenean consequat eget enim a bibendum. Suspendisse dignissim faucibus enim, et dignissim diam consectetur et. Morbi ultricies mi ac erat fringilla, vitae ornare
 
 -----
 
