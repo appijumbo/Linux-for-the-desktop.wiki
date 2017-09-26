@@ -755,13 +755,9 @@ Whatever backup tool you choose backups should be:
 
 Some may disagree, but the 'always update everything' option at the bottom is likely the best option even for newbies
 
-![select the always update everything option](https://www.linuxmint.com/pictures/screenshots/sarah/thumb_mintupdate-policy.png)
+![select the always update everything option](https://mintguide.org/uploads/posts/2017-05/1494411019_linux_mint_001.png
 
 this option will ensure the latest stable kernels are installed and therefore any security issues such as BlueBorne should be quickly addressed. 
-
-
-
-- Ubuntu MATE security settings
 
 
 ### Malicious emails
