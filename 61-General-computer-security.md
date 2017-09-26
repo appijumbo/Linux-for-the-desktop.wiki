@@ -614,15 +614,9 @@ we will look at
 * Infected installation attacks
 * Local user attack
 * Wi-Fi Router hacking
-* Bluetooth (BlueBorne)
+* Bluetooth attacks (BlueBorne)
 * Infected media attack
 * Drive by attack
-
-We will also consider privacy issues
-* Search engine exposure 
-* Using a VPN
-
-And finally system cleaning tools.
 
 ### To filter out a lot of unwanted communications, use a Firewall
 
@@ -764,7 +758,14 @@ https://www.opendns.com/home-internet-security/
 
 No flash
 
-### Consider using more privacy centric browsing methods
+----
+
+## Privacy awareness
+
+Regardless of security attacks, we may expose ourselves inadvertently and compromise our privacy. Whilst there is no simple fix, there are a couple of simple approaches that may help.
+
+* Limit and control search engine exposure 
+* Use a VPN
 
 Duckduckgo
 
@@ -776,7 +777,10 @@ Falkon
 VPN
 Opera
 
-#### System Cleaning
+------
+
+## System Cleaning Tools
+
 
 How to clean Your System and Free Disk Space
 There are a number of tools but a popular 
