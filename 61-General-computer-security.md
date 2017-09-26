@@ -687,7 +687,7 @@ Ensure your Firewall is turned ON; Youtuber 'Average Linux User' shows [how to t
 
 ### Ransomware attacks (and catastrophic loss)
 
-### Use backups and clones 
+### Fundamental strategy: Use backups and clones 
 
 * Backup locally
   *Grsync
@@ -698,15 +698,30 @@ Ensure your Firewall is turned ON; Youtuber 'Average Linux User' shows [how to t
 
    [Linux Tip | Making Backups with Grsync](https://youtu.be/6nOojLe_CI0)
   
-Linux Mint comes with Mint backup as standard. As of Mint 18.2 
-Linux Mint 18.3 which is anticipated to be released around December 2017 will include 
+[Backup management for Linux Mint](https://books.google.co.uk/books?id=AJ0uDwAAQBAJ&pg=SA9-PA63&lpg=SA9-PA63&dq=linux+mint+mintbackup&source=bl&ots=ct16WSe3zt&sig=2wS2ijN_kuUHA2UHnrUkx3baONo&hl=en&sa=X&ved=0ahUKEwiBvN-wksPWAhUiCsAKHVcGCfUQ6AEIZTAJ#v=onepage&q=linux%20mint%20mintbackup&f=false)
+
+[Linux Mint Backup Tool to Get Big Improvements](http://www.omgubuntu.co.uk/2017/09/linux-mint-bring-big-improvements-backup-tool)
+
+[Backup management for Linux Mint 18.3](http://blog.linuxmint.com/?p=3340) which is anticipated to be released around December 2017 will improve the Linux mint backup tool, MintBackup (for home directory backup) and also include a system restore facility called [Timeshift.](http://www.teejeetech.in/p/timeshift.html)
+
+> Backup Tools
+
+> The feedback you gave us last month helped us further improve our backup tool and identify the need for a system restore utility.
+
+> We talked to Tony George, the developer behind Timeshift.
+
+> Timeshift is an excellent tool which focuses on creating and restoring system snapshots. It’s a great companion to mintBackup which focuses on personal data.
+
+> The two applications will be installed by default and complement each others in Linux Mint 18.3.
+
+> We’re currently working with Tony to improve translations and desktop integration for Timeshift, add window progress support into it and improve its support for HiDPI.
 
 http://blog.linuxmint.com/?p=3340
 
 other tools include BackinTime,  rdiff backup
    
 
-Clone your machine using [Clonezilla]()
+Clone your machine using [Clonezilla](http://clonezilla.org/)
 
 
 
