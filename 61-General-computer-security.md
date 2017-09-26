@@ -721,6 +721,9 @@ Another popular choice for backup is Déjà Dup
 Fedora have produced a guide ["Easy backups with Déjà Dup"](https://fedoramagazine.org/easy-backups-with-deja-dup/)
 
 [Grsync](http://www.opbyte.it/grsync/)
+
+![grsync](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Grsync_captura_de_pantalla.png/300px-Grsync_captura_de_pantalla.png)
+
 You-tuber Joe Collins who is an avid Linux Mint user favours the Grsync tool and has produced a couple of video guides to [creating and restoring backups](https://youtu.be/NV3N2N1wIa8) and also how to [make backups with Grsync.](https://youtu.be/6nOojLe_CI0)
 
 ##### Check your system restore ability
