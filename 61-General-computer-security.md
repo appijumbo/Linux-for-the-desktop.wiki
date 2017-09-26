@@ -727,7 +727,7 @@ Bluetooth attacks such as [Bluejacking, bluesnarfing or Bluebugging](http://www.
 
 BlueBorne packages Bluetooth vulnerabilities in desktop Linux, Windows, MacOS, Android and iOS and allows the attack to spread silently across a network without anyone being aware or without anyone having to connect to anything. [In short BlueBorne is an extremely dangerous threat](https://youtu.be/LLNtZKpL0P8).
 
-However the good news is if your a Linux desktop user is that as long as you keep your system up-to -date including the kernel this will be soon fixed.
+However the good news is if your a Linux desktop user; so long as you keep your system up-to -date including the kernel these security issues are rapidly fixed.
 
 The real issue is old devices such as Android phones and IoT which can't be easily updated. The only mitigation is to turn Bluetooth off when your not using it.
 
