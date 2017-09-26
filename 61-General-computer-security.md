@@ -594,13 +594,35 @@ The Yubi-key can be easily removed from the PC and, for example, worn around the
 
 -----
 
-### 2FA Conclusions
+### 2FA - Overall advice
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas non leo vitae elit suscipit euismod ut luctus turpis. Maecenas in libero vitae elit vulputate vestibulum eu et eros. Aenean non eros nulla. Nullam molestie tristique mauris, a accumsan nisl. Sed scelerisque ligula sit amet volutpat dapibus. Donec sagittis tortor mollis, ornare neque ac, placerat mi. Aenean consequat eget enim a bibendum. Suspendisse dignissim faucibus enim, et dignissim diam consectetur et. Morbi ultricies mi ac erat fringilla, vitae ornare
 
 -----
 
 ## How to avoid certain attacks
+
+Having a very strong password and managing those passwords is a very important security step. However it just the beginning of minimising your 'attack surfaces' in other-words addressing where your likely to be vulnerable.
+
+To improve our security one obvious way is to look at how criminals typically attack computer systems and how we can mitigate these attacks.
+
+we will look at
+
+* Firewalls
+* Ransomware Attacks
+* Email attacks
+* Infected installation attacks
+* Local user attack
+* Wi-Fi Router hacking
+* Bluetooth (BlueBorne)
+* Infected media attack
+* Drive by attack
+
+We will also consider privacy issues
+* Search engine exposure 
+* Using a VPN
+
+And finally system cleaning tools.
 
 ### To filter out a lot of unwanted communications, use a Firewall
 
@@ -653,7 +675,7 @@ Bottom line, if your unsure don’t download and stick with what's in the softwa
 ### Local user deliberate attack
 Use a random secure password, NOT your pets name and ‘123’, surname, son and daughters names etc. It has to be better than that!
 
-At the bear minimum, three or four random words like ‘bottleexcitedelephant’ or better still random words with numbers inbetween eg  bottle2excited8elephant
+At the bear minimum, three or four random words like ‘bottleexcitedelephant’ or better still random words with numbers in-between eg  bottle2excited8elephant
 
 Or even better use a password manager of some sort to generate the password.
 
@@ -695,6 +717,25 @@ In brief
 
 https://i.ytimg.com/vi/F6qmhcR-4Jk/hqdefault.jpg?sqp=-oaymwEXCPYBEIoBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLBfIMhdolf8y0TCu9eIo4zNQBAtNQ
 
+### Bluetooth attack
+
+Bluetooth attacks such as [Bluejacking, bluesnarfing or Bluebugging](http://www.eetimes.com/document.asp?doc_id=1275730) used to be associated with mobile phones. However in September 2017 a new Bluetooth attack tool called [BlueBorn was discovered by a IT security company Armis.](https://www.armis.com/armis-identifies-new-airborne-cyber-threat-blueborne-exposes-almost-every-device-remote-attack/)
+
+> "...affecting over 5 billion Android, Windows and Linux devices could allow attackers to take control of devices, access corporate data and networks, and easily spread malware to other devices..."
+
+> "..The vulnerabilities were found in the Bluetooth implementations in Android, Microsoft, Linux and iOS versions pre-iOS 10. Armis reported the vulnerabilities to Google, Microsoft, and the Linux community. Google and Microsoft are releasing updates and patches on Tuesday, September 12. Others are preparing patches that are in various stages of being released.."
+
+BlueBorne packages Bluetooth vulnerabilities in desktop Linux, Windows, MacOS, Android and iOS and allows the attack to spread silently across a network without anyone being aware or without anyone having to connect to anything. [In short BlueBorne is an extremely dangerous threat](https://youtu.be/LLNtZKpL0P8).
+
+However the good news is if your a Linux desktop user is that as long as you keep your system up-to -date including the kernel this will be soon fixed.
+
+The real issue is old devices such as Android phones and IoT which can't be easily updated. The only mitigation is to turn Bluetooth off when your not using it.
+
+This is also a good reason to considering switching to [LineageOS](https://lineageos.org/) perhaps if you have an old Android device, though this is outside the context of Linux on the desktop.
+
+
+
+
 ### Infected media
 
 Don't just plug in ‘free’ USB sticks or ones that have bee conveniently accidentally ‘lost’ on a train or public place. You don’t know what people have put on them or if they have been deliberately left there to infect peoples machines. Your potentially dealing with highly organised and sophisticated criminals that will happily leave you a nice ‘present’ for access to your machine, and remember nothing will look broken, things will work perfectly and yet your machine may well be infected.
@@ -723,7 +764,7 @@ https://www.opendns.com/home-internet-security/
 
 No flash
 
-### Consider using more privicy centric browsing methods
+### Consider using more privacy centric browsing methods
 
 Duckduckgo
 
