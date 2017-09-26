@@ -230,19 +230,7 @@ From [the NCSC password manager advice website](https://www.ncsc.gov.uk/blog-pos
 
 >  ### Yes. Password managers are a good thing
 
-
-We will discuss the following password management software tools:
-
-* LastPass
-* Bitwarden
-* KeeWeb
-* LessPass
-* KeyPassXC
-* KeyPass 2.36
-* Gnome Keyring
-* Kwallet
-
-----
+-----
 
 ### Browser based password managers
 
@@ -362,11 +350,35 @@ Vivaldi is available on Linux, Windows, MacOS. As Vivaldi uses the Chrome engine
 > helping you change passwords for some websites, by integrating with your browser
 > multi-factor authentication
 
-We will now look at some standalone password managers.
+Stand-alone password managers fall into three categories
+
+* Cloud based (they store some data on remote computers)
+* Local database (they store some data localy)
+* 'Stateless' or 'deterministic' (they store no data)
+
+#### Cloud based password Managers
+
+* LastPass
+* 1Password
+* Bitwarden
+
+#### Local database password managers
+
+* KeeWeb
+* KeyPassXC
+* KeyPass 2.36
+* Gnome Keyring
+* Kwallet
+
+#### Stateless/ deterministic password managers
+
+* LessPass
+* Forgiva
 
 -----
+#### Cloud based password Managers
 
-#### [LastPass](https://www.lastpass.com/)
+##### [LastPass](https://www.lastpass.com/)
 
 <a href="https://www.lastpass.com/"><img src="https://lh3.googleusercontent.com/0VlfPMhEKP_VKwbWQc9OqPSCLPsrd1rQlYGRkstwWWu83rJGiHVLbMntWzIqH8GNobOi=w300" width="150" alt="Lass pass password manger"></a>
 
@@ -378,7 +390,17 @@ Though lastPass has been hacked a number of times so far it appears that its enc
 
 -----
 
-#### [BitWarden](https://bitwarden.com/)
+###### [1Password](https://1password.com/)
+
+<a href="https://1password.com/"><img src="https://upload.wikimedia.org/wikipedia/en/thumb/1/15/1Password_Icon_%28RGB%29.svg/768px-1Password_Icon_%28RGB%29.svg.png" width="150" alt="1-Password password manger"></a>
+
+1Password has a basic freemium password management service, storing encrypted passwords locally.
+
+> ["...1Password has long supported the use of a local file to store encrypted passwords, and now offers synchronization, monitoring, and other benefits through an optional cloud service. 1Password also supports synchronization of password vaults using Dropbox (all platforms) or iCloud (MacOS and iOS only). If you would prefer not to use the cloud for password synchronization, 1Password can synchronize password vaults across Windows, MacOS, iOS, and Android clients directly via Wi-Fi..."](https://www.csoonline.com/article/3198507/security/the-6-best-password-managers.html)
+
+-----
+
+##### [BitWarden](https://bitwarden.com/)
 
 <a href="https://bitwarden.com/"><img src="https://lh3.googleusercontent.com/3-iosoCIACLFWUQDdaKH9a8EBFqqNTMLTzcgfTlwr8drgaNnb3wMaz6786ozyyYGiF4=w300" width="150" alt="Bit warden password manager"></a>
 
@@ -395,7 +417,7 @@ Though lastPass has been hacked a number of times so far it appears that its enc
 
 ----
 
-#### [Encryptr](https://spideroak.com/encryptr/)
+##### [Encryptr](https://spideroak.com/encryptr/)
 
 > "a cloud-based password manager and e-wallet. It was built on the zero-knowledge Crypton framework and is currently available for Android, Linux, macOS, iOS and Windows. It is free, open source and uses client-side encryption"
 
@@ -403,7 +425,9 @@ Though lastPass has been hacked a number of times so far it appears that its enc
 
 -----
 
-#### [KeeWeb](https://keeweb.info/)
+#### Local database password managers
+
+##### [KeeWeb](https://keeweb.info/)
 
 > ["This webapp is a browser and desktop password manager compatible with KeePass databases. It doesn't require any server or additional resources. The app can run either in browser, or as a desktop app."](https://github.com/keeweb/keeweb/wiki/FAQ)
 
@@ -415,7 +439,7 @@ Judging by [KeeWeb's GitHub contributions](https://github.com/keeweb/keeweb/grap
 
 ------
 
-#### [KeePassXC](https://keepassxc.org/)
+##### [KeePassXC](https://keepassxc.org/)
 
 <a href="https://keepassxc.org/"><img src="https://keepassxc.org/logo.png" width="150" alt="Key pass X C"></a>
 
@@ -441,7 +465,7 @@ somewhat confusingly another password manager is called 'KeyPass' is also availa
 
 -----
 
-#### [KeyPass 2.36 Professional Edition](http://keepass.info/)
+##### [KeyPass 2.36 Professional Edition](http://keepass.info/)
 
 <a href="http://keepass.info/"><img src="http://keepass.info/images/icons/keepass_512x512.png" width="150" alt="Key pass"></a>
 
@@ -467,7 +491,7 @@ to install use the software manager as per normal
 
 ------
 
-### Password and security Keyrings for Linux
+##### Password and security Keyrings for Linux
 
 If you've ever use Windows or [Apples Mac keychain](https://support.apple.com/kb/PH20093?locale=en_US), there are two Linux alternatives Gnome Keyring and KDE KWallet
 
@@ -485,7 +509,7 @@ If you've ever use Windows or [Apples Mac keychain](https://support.apple.com/kb
 
 -----
 
-### Stateless Password Managers
+#### Stateless/ deterministic password managers
 
 With these password managers , they don't have a database either in the cloud or locally stored. Instead you have a simple master password or phrase. Now the other passwords are formed uniquely from a deterministic (always the same) formula using the “master password” plus some public information. Nothing (ideally) is stored anywhere.
 
@@ -501,7 +525,7 @@ In [response to these criticisms](https://rlindsgaard.github.io/rndphrase/2016/1
 
 ----
 
-#### [LessPass](https://lesspass.com/#/)
+##### [LessPass](https://lesspass.com/#/)
 
 <a href="https://lesspass.com/#/"><img src="https://avatars3.githubusercontent.com/u/17266927?v=4&s=400" width="150" alt="Kee web password manager"></a>
 
@@ -525,11 +549,17 @@ However the creator and lead developer [Guillaume Vincent addressed these concer
 
 -----
 
-#### [Forgiva](https://forgiva.com/)
+##### [Forgiva](https://forgiva.com/)
 
 <a href="https://forgiva.com/"><img src="https://forgiva.com/r2/fish-logo.png" width="150" alt="Forgiva password manager"></a>
 
 > ["....What is Forgiva can be called in terms? It is called stateless (or deterministic) password manager...it's not a key-derivation algorithm but a "combination algorithm" which generates way-much stronger keys other than bcrypt,scrypt and argon2...."](https://forgiva.com/faq)
+
+------
+
+## Password Manager - Overall advice
+
+is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like A
 
 ------
 
