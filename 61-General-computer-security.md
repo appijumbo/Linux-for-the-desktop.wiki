@@ -828,7 +828,15 @@ However [judging by the GiHub repository](https://github.com/gerardpuig/ubuntu-c
 
 Finally remember no tool is perfect open source or otherwise, just ask Hilary ;)
 
+
+------
+
+### Physical Security
+
+
+
 -----
+
 # Social Engineering attacks
 Making someone do something that seems normal and plausible, that is in fact a criminal sting to steal your passwords and private data.
 
@@ -842,19 +850,26 @@ Another favourite is a [public Wi-Fi sting](https://www.getsafeonline.org/video/
 
 Other scams may be from fake charities again creating an emotional response to get you off balance and reacting the way they want you to react. 
 
-Golden rule: The police, a bank, respectable business or government authority will ever contact you this way. 
+Golden rules: 
 
+1 A bank, respectable business or government authority will ever contact you via a telephone call or email
+
+2 Ask yourself what would happen if you were to loose your mobile or laptop? The doomsday approach
 
 -----
-# Physical Security
 
-<img src="http://ak6.picdn.net/shutterstock/videos/4717904/thumb/2.jpg" width="800" alt="image of a man stealing a computer">
+# The doomsday approach: If 'everything' were lost what then?
 
-## The doomsday approach: assuming 'everything' is stolen or destroyed - then what?
-
-You may follow all the advice, but the best defences is to assume the 'enemy' get there hands on your computer, hard disks, passwords etc. What will you do next? Do you have this plan of action writen down. Has this plan of action been tested? 
+You may follow all the advice, but the best defences is to assume the 'enemy' get there hands on your computer, hard disks, passwords etc. What will you do next? Do you have this plan of action written down. Has this plan of action been tested? 
 
 This is a bit like taking precautions against a fire, but then assuming that somehow a fire takes place and you need an exit strategy. This is your emergency plan B !
+
+It it perhaps the hardest to
+
+------
+
+
+### Physical Security
 
 ------
 
