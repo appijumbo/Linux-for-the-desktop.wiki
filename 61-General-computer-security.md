@@ -963,15 +963,11 @@ The real issue is old devices such as Android phones and IoT which can't be easi
 
 This is also a good reason to considering switching to [LineageOS](https://lineageos.org/) perhaps if you have an old Android device, though this is outside the context of Linux on the desktop.
 
-
-
-
 ### Infected media
 
 Don't just plug in ‘free’ USB sticks or ones that have bee conveniently accidentally ‘lost’ on a train or public place. You don’t know what people have put on them or if they have been deliberately left there to infect peoples machines. Your potentially dealing with highly organised and sophisticated criminals that will happily leave you a nice ‘present’ for access to your machine, and remember nothing will look broken, things will work perfectly and yet your machine may well be infected.
 
 In 2005 [Sony was discovered to be deliberately selling audio CD’s with malware](https://en.wikipedia.org/wiki/Sony_BMG_copy_protection_rootkit_scandal) on to gain access to their customers machines and discover what they had installed. IT was only because of the diligence of security expert researcher Mark Russinovich (who’s now a CTO at Microsoft) that it was discovered. [Sony were prosecuted for this illegal activity.](http://news.bbc.co.uk/1/hi/technology/4456970.stm)
-
 
 ### [Viruses and Rootkit scanning tools](https://www.maketecheasier.com/scan-linux-for-viruses-and-rootkits/amp/)
 
@@ -981,15 +977,61 @@ In 2005 [Sony was discovered to be deliberately selling audio CD’s with malwar
 
 > Ubuntu MATE can get viruses and other infections… but it doesn’t. Rapid and timely updates ensure that there are very few, if any threats to Linux systems like Ubuntu MATE that persist in the wild. In reality, there have been very few “public” infections in the last 10 years that can affect Ubuntu MATE. They are no longer a threat to anyone installing or using a modern Linux distribution today. Ubuntu MATE is designed to make it difficult for viruses, root kits and other malware to be installed and run without conscious intervention by you, the user. Even if you do accidentally invite in an infection, chances are it’s designed to attack Windows and won’t do much, if any damage to Ubuntu MATE.
 
-You may however wish to scan your machine (typically email directory) for Windows viruses. Whilst these won't effect a Linux system, they might be passed on to your Windows using friends and family
 
-To scan for viruses install ClamAV
+<a href="https://youtu.be/3HY62oA1R6E"><img src="https://i.ytimg.com/vi/3HY62oA1R6E/hqdefault.jpg?sqp=-oaymwEXCPYBEIoBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCIvuPQHlhIasXKl-Q0FLiBtA1p1Q" width="300" alt="do I need antivirus on Linux"></a>
 
-* Rootkit
 
+You may also wish to have a look at YouTuber and security engineer [Quidsup's overview on antivirus for Linux](https://youtu.be/3HY62oA1R6E). He points out that Linux users may indeed be easy targets for criminals as they don't use antivirus. But Quidsup also claims that any antivirus is typically less than 20% effective and suggests that whilst for business, using antivirus as its better than nothing, for home users its an 'optional extra', that if you keep all other areas secure is less of an issue.
+
+However you still may wish to scan your machine (typically email directory) for Windows viruses. Whilst these won't effect a Linux system, that might be passed on to your Windows using friends and family via email for example.
+
+The most popular free and open source Linux antivirus is ClamAV
+
+First install 'clamav-daemon' through the Linux Mint software manager.
+
+Next install [ClamTk](https://dave-theunsub.github.io/clamtk/) which is [CalmAV](https://www.clamav.net/) under the hood but with a nice [GUI.](https://en.wikipedia.org/wiki/Graphical_user_interface)
+
+Hopefully if you start up ClamTk you will be able to set the settings and scan your folders for viruses for example the .thunderbird email folder.
+
+* Rootkits
+--- PLEASE NOTE --- 
+Linux for the desktop is usually very secure by default. And discussing rootkits is more advanced than 'new user' level, so you may wish to leave this until you are more comfortable with Linux as a whole. However I'm including it for the sake of completeness in discussing security and for a point of reference. 
+
+[A rootkit is a](https://en.wikipedia.org/wiki/Rootkit)
+> collection of computer software, typically malicious, designed to enable access to a computer or areas of its software that would not otherwise be allowed (for example, to an unauthorized user) and often masks its existence or the existence of other software.
+
+Now the reality is that the average desktop Linux users is unlikely to come across too many of virus and rootkit issues. 
+
+The two main rootkit scanning tools for Linux are:
+
+* [chkrootkit](http://www.chkrootkit.org/faq/)
+
+* [Rootkit Hunter](http://rootkit.nl/projects/rootkit_hunter.html)
+
+There dosn't seem to me a simple GUI for them so the only way to use them is through the terminal.
+
+To install chkrootkit
+
+The terminal program is pre-installed, just search for 'terminal' like you would any other or control and Alt and T keys at the same time ie CTRL+ALT+T and it should open up.
+
+Click inside the terminal and next to the $ sign type
+   sudo apt-get install chkrootkit
+
+answer yes to any questions
+
+when its finished enter
+    sudo chkrootkit
+
+You may also wish to try RKHunter. This is a [video demonstrating how to install and use RKHunter](https://youtu.be/M6BVhgxyuSU)
+
+--REMINDER--
+As stated previously this is note on rootkits is just for reference; fix the other security issues first!
 
 ### Drive-by-attack
-The web page has some code which gets your machine to download some malicious code.
+This is an easy (relatively) one to fix but could have make a big difference if you stumble across a nasty website.
+Basically web page is deliberately designed with an attacking technique, an image with malware built in, some 'social engineered' method or other which gets your machine to download some malicious code.
+
+
 
 U-block Origin
 
