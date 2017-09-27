@@ -802,7 +802,7 @@ Advice from [Get safe online](https://www.getsafeonline.org/protecting-your-comp
 
 #### Thunderbird Basics
 
-<a href="https://support.mozilla.org/en-US/products/thunderbird"><img src="https://www.mozilla.org/media/img/styleguide/identity/thunderbird/logo.8e4d6e7ae7de.png" width="500" alt="thunderbird basics"></a>
+<a href="https://support.mozilla.org/en-US/products/thunderbird"><img src="https://www.mozilla.org/media/img/styleguide/identity/thunderbird/logo.8e4d6e7ae7de.png" width="300" alt="thunderbird basics"></a>
 
 
 Executable malware can be embedded in images. Also spammers verify your email address by detecting if an image they sent you has been viewed. Therefore by default, images and other content embedded in messages from people you don't know is blocked. 
