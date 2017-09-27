@@ -977,9 +977,11 @@ In 2005 [Sony was discovered to be deliberately selling audio CD’s with malwar
 
 > Ubuntu MATE can get viruses and other infections… but it doesn’t. Rapid and timely updates ensure that there are very few, if any threats to Linux systems like Ubuntu MATE that persist in the wild. In reality, there have been very few “public” infections in the last 10 years that can affect Ubuntu MATE. They are no longer a threat to anyone installing or using a modern Linux distribution today. Ubuntu MATE is designed to make it difficult for viruses, root kits and other malware to be installed and run without conscious intervention by you, the user. Even if you do accidentally invite in an infection, chances are it’s designed to attack Windows and won’t do much, if any damage to Ubuntu MATE.
 
+So basically desktop Linux is very secure by default. That said its always wise to know about viruses and rootkits tools on desktop Linux.
+
+**Viruses**
 
 <a href="https://youtu.be/3HY62oA1R6E"><img src="https://i.ytimg.com/vi/3HY62oA1R6E/hqdefault.jpg?sqp=-oaymwEXCPYBEIoBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCIvuPQHlhIasXKl-Q0FLiBtA1p1Q" width="300" alt="do I need antivirus on Linux"></a>
-
 
 You may also wish to have a look at YouTuber and security engineer [Quidsup's overview on antivirus for Linux](https://youtu.be/3HY62oA1R6E). He points out that Linux users may indeed be easy targets for criminals as they don't use antivirus. But Quidsup also claims that any antivirus is typically less than 20% effective and suggests that whilst for business, using antivirus as its better than nothing, for home users its an 'optional extra', that if you keep all other areas secure is less of an issue.
 
@@ -998,9 +1000,10 @@ Next install [ClamTk](https://dave-theunsub.github.io/clamtk/) which is [CalmAV]
 
 Hopefully if you start up ClamTk you will be able to set the settings and scan your folders for viruses for example the .thunderbird email folder.
 
------
+<br>
+<br>
 
-* Rootkits
+**Rootkits**
 
 --- PLEASE NOTE --- 
 Linux for the desktop is usually very secure by default. And discussing rootkits is more advanced than 'new user' level, so you may wish to leave this until you are more comfortable with Linux as a whole. However I'm including it for the sake of completeness in discussing security and for a point of reference. 
