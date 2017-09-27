@@ -800,20 +800,26 @@ Advice from [Get safe online](https://www.getsafeonline.org/protecting-your-comp
 > * Most internet security packages include spam blocking. Ensure that yours is up to date and has this feature switched on. 
 
 
-#### Thunderbird Basics
+#### [Thunderbird Basics](https://support.mozilla.org/en-US/products/thunderbird)
 
 <a href="https://support.mozilla.org/en-US/products/thunderbird"><img src="https://www.mozilla.org/media/img/styleguide/identity/thunderbird/logo.8e4d6e7ae7de.png" width="200" alt="thunderbird basics"></a>
 
 
 Executable malware can be embedded in images. Also spammers verify your email address by detecting if an image they sent you has been viewed. Therefore by default, images and other content embedded in messages from people you don't know is blocked. 
 
-If you trust the source you can click the "Show Remote Content" button or 
+If you trust the source as a one-off you can click the "Show Remote Content". However if you always want to see content from this trusted source then click 'Allow remote content from'. Note that an email may contain a number of remote source. For example a trusted sender may also be using a marketing campaign tool such as [doubleclick](https://www.doubleclickbygoogle.com/solutions/digital-marketing/campaign-manager/) and this would appear in the preferences list as a separate 'Allow remote content' 
+
+
+<a href="hhttps://support.mozilla.org/en-US/kb/remote-content-in-messages"><img src="https://support.cdn.mozilla.net/media/uploads/gallery/images/2016-06-25-09-51-48-ba4a40.png" width="400" alt="typical thunderbird remote content list"></a>
+
+
+##### Thunderbird scam check
 
 
 ![Thunderbird email spam detection](https://support.cdn.mozilla.net/media/uploads/gallery/images/2012-06-10-14-11-05-9b80de.png)
 
 
-#### Thunderbird Master password
+##### Thunderbird Master password
 
 ![Thunderbird can save passwords for each account, so you don't have to re-enter them when you check for new messages](https://support.cdn.mozilla.net/media/uploads/gallery/images/2011-03-14-10-07-50-0c0fbe.png)
 
