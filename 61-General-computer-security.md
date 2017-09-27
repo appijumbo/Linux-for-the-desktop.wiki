@@ -994,9 +994,13 @@ Joe Collins has produced an [installation and guide to using ClamAV]()
 
 <a href="https://youtu.be/4Ofj2hBlo3Q?t=3m18s"><img src="https://i.ytimg.com/vi/4Ofj2hBlo3Q/hqdefault.jpg?sqp=-oaymwEXCPYBEIoBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCVnfFytuT-lmBWsyBaJGivVvyJUA" width="300" alt="antivirus for Linux"></a>
 
-First install 'clamav-daemon' through the Linux Mint software manager.
+Note: 'the terminal' program is pre-installed, just search for 'terminal' like you would any other program or control and Alt and T keys at the same time ie CTRL+ALT+T and it should open up.
 
-Next install [ClamTk](https://dave-theunsub.github.io/clamtk/) which is [CalmAV](https://www.clamav.net/) under the hood but with a nice [GUI.](https://en.wikipedia.org/wiki/Graphical_user_interface)
+Joe uses the terminal to install and use ClamAV _which is actually much easier_ however since new users often feel a little lost with 'the terminal' to install the graphical version
+
+* First install 'clamav-daemon' through the Linux Mint software manager.
+
+* Next install [ClamTk](https://dave-theunsub.github.io/clamtk/) which is [CalmAV](https://www.clamav.net/) under the hood but with a nice [GUI.](https://en.wikipedia.org/wiki/Graphical_user_interface)
 
 Hopefully if you start up ClamTk you will be able to set the settings and scan your folders for viruses for example the .thunderbird email folder.
 
@@ -1023,7 +1027,7 @@ There dosn't seem to me a simple GUI for them so the only way to use them is thr
 
 **To install chkrootkit**
 
-The terminal program is pre-installed, just search for 'terminal' like you would any other or control and Alt and T keys at the same time ie CTRL+ALT+T and it should open up.
+Open up the terminal program (CTRL+ALT+T)
 
 Click inside the terminal and next to the $ sign type
    sudo apt-get install chkrootkit
