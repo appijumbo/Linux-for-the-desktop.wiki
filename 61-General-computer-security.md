@@ -802,10 +802,17 @@ Advice from [Get safe online](https://www.getsafeonline.org/protecting-your-comp
 
 #### [Thunderbird Basics](https://support.mozilla.org/en-US/products/thunderbird)
 
-Thunderbird has a scam filter option. 
+* Allowing remote content
+* Scam filters
+* Spam detection
+* Master Password
+* Encrypted server default
+* Digitally Signed and encrypted emails
+
 
 <a href="https://support.mozilla.org/en-US/products/thunderbird"><img src="https://www.mozilla.org/media/img/styleguide/identity/thunderbird/logo.8e4d6e7ae7de.png" width="200" alt="thunderbird basics"></a>
 
+[**Allowing remote content**](https://support.mozilla.org/en-US/kb/remote-content-in-messages)
 
 Executable malware can be embedded in images. Also spammers verify your email address by detecting if an image they sent you has been viewed. Therefore by default, images and other content embedded in messages from people you don't know is blocked. 
 
@@ -817,8 +824,7 @@ You can choose just to allow what you want. Very handy if you want to avoid your
 <a href="https://support.mozilla.org/en-US/kb/remote-content-in-messages"><img src="https://support.cdn.mozilla.net/media/uploads/gallery/images/2016-06-25-09-51-48-ba4a40.png" width="400" alt="typical thunderbird remote content list"></a>
 
 
-##### [Thunderbird scam detector](https://support.mozilla.org/en-US/kb/thunderbirds-scam-detection)
-
+[**Thunderbird scam detector**](https://support.mozilla.org/en-US/kb/thunderbirds-scam-detection)
 
 <a href="https://support.mozilla.org/en-US/kb/thunderbirds-scam-detection"><img src="https://support.cdn.mozilla.net/media/uploads/gallery/images/2012-06-10-14-11-05-9b80de.png" width="500" alt="Thunderbird email spam detection"></a>
 
@@ -831,14 +837,35 @@ You can choose just to allow what you want. Very handy if you want to avoid your
 
 > * A remote image link that has different image source than the link points to (spoofing a legitimate web site, similar to the link spoofing described above). 
 
-##### Thunderbird Master password
+
+[*Using the Spam filter*](https://www.lifewire.com/turn-on-spam-filter-thunderbird-1173123)
+
+<a href="https://support.mozilla.org/en-US/kb/thunderbird-and-junk-spam-messages"><img src="https://support.cdn.mozilla.net/media/uploads/gallery/images/2012-03-26-18-06-55-ba572d.jpg" width="400" alt="spam filter options"></a>
+
+> [Make sure the spam filter is enabled in Mozilla Thunderbird if you want it to help you keep your inbox clean.](https://www.lifewire.com/turn-on-spam-filter-thunderbird-1173123) Thunderbird includes a highly efficient spam filters using Bayesian statistical analysis. After a bit of training, its spam detection rate is stellar while false positives are practically nonexistent. If you do not like spam in your Mozilla Thunderbird, Netscape or Mozilla Inbox, you should really turn the junk mail filter on.
+
+> [Tell Thunderbird what is junk:](https://support.mozilla.org/en-US/kb/thunderbird-and-junk-spam-messages) In order for this filter to be effective, you must train it to recognize the messages that you consider to be junk and the messages that you consider to be not junk. So you will want to mark messages as junk, not delete them. 
+
+[**Thunderbird Master password**](https://support.mozilla.org/en-US/kb/protect-your-thunderbird-passwords-master-password)
 
 ![Thunderbird can save passwords for each account, so you don't have to re-enter them when you check for new messages](https://support.cdn.mozilla.net/media/uploads/gallery/images/2011-03-14-10-07-50-0c0fbe.png)
 
-
-##### Thunderbird checks if your server is encrypted
+[**Thunderbird checks if your server is encrypted**](https://support.mozilla.org/en-US/kb/serve)
 
 ![This warning is displayed if you set up a mail server which does not use encryption](https://support.cdn.mozilla.net/media/uploads/gallery/images/2011-09-14-00-53-07-65d5a5.png)
+
+> This warning is displayed if you set up a mail server which does not use encryption (such as SSL or TLS) in order to protect your connection. The consequence is that (in theory) all your communication with this server (including login, password transmission and mail transfer) can be intercepted and read by a third party interloper. 
+
+If you get this warning move to an mail provider which offers a secure connection eg Gmail.
+
+
+[**Digitally Signed and encrypted emails**](https://support.mozilla.org/en-US/kb/digitally-signing-and-encrypting-messages)
+
+> The email infrastructure that everyone uses is, by design, not secure. While most people connect to their email servers using a secure ("SSL") connection, some servers allow unsecured access. Furthermore, as the message moves through its transmission path from sender to recipient, the connections between each server are not necessarily secure. It is possible for third parties to intercept, read and alter email messages as they are transmitted. 
+
+> To encrypt messages, you can use the public-key cryptographic system.
+
+----
 
 ### Infected Installation files
 Use the software manager and official software repositories as much as you can. 
