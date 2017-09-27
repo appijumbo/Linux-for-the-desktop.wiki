@@ -1087,11 +1087,11 @@ Regardless of security attacks, we may expose ourselves inadvertently and compro
 
 Google is dominant as a search engine. However it is not the only one and there are some whose unique selling point is their maintaining your privacy. [DuckDuckGo](https://duckduckgo.com/) is such as search engine.
 
-They claim that
+They claim that they don't
 
-* We don't store your personal info.
-* We don't follow you around with ads.
-* We don't track you. Ever.
+* store your personal info.
+* follow you around with ads.
+* track you. Ever.
 
 Firefox
 
