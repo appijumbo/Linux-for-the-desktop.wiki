@@ -1053,7 +1053,7 @@ As stated previously this is note on rootkits is just for reference; fix the oth
 
 ### Drive-by-attack
 
-![install blockers](http://droidholic.com/wp-content/uploads/2017/06/uBlock-vs-AdBlock-1.png)
+![install blockers](http://www.leulier.fr/wp-content/uploads/2016/04/adblock-adblockplus-ublock-origin.png)
 
 This is an easy (relatively) one to fix but could have make a big difference if you stumble across a nasty website.
 Basically web page is deliberately designed with an attacking technique, an image with malware built in, some 'social engineered' method or other which gets your machine to download some malicious code.
