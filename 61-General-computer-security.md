@@ -1082,7 +1082,7 @@ Regardless of security attacks, we may expose ourselves inadvertently and compro
 * Limit and control search engine exposure 
 * Use a VPN
 
-<img src="https://images.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F11%2FDuckDuckGo_logo_and_wordmark_%25282014-present%2529.svg%2F1200px-DuckDuckGo_logo_and_wordmark_%25282014-present%2529.svg.png&f=1" width="500" alt="the DuckDuckGo search engine">
+<img src="https://images.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F11%2FDuckDuckGo_logo_and_wordmark_%25282014-present%2529.svg%2F1200px-DuckDuckGo_logo_and_wordmark_%25282014-present%2529.svg.png&f=1" width="300" alt="the DuckDuckGo search engine">
 
 
 Google is dominant as a search engine. However it is not the only one and there are some whose unique selling point is their maintaining your privacy. [DuckDuckGo](https://duckduckgo.com/) is such as search engine.
