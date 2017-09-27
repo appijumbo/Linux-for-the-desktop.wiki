@@ -893,6 +893,9 @@ If you get this warning move to an mail provider which offers a secure connectio
 ### Infected Installation files
 Use the software manager and official software repositories as much as you can. 
 
+<a href="https://youtu.be/8_v8sPr9zkA"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9KErjR70aatVQJhgyYHjTCMzjdt4_qVoI5emjNowc4IC6M7sH" width="500" alt="how to Install Applications in Ubuntu Linux"></a>
+
+
 Mozilla recommended Firefox extension may also be considered safe eg LessPass because Mozilla is a respected open source organisation and the LessPass extension code is publicly viewable.
 
 Downloading from popular well known software project homepage eg kdenlive is safe. However never go to a site where you get a paid-for content or software application for free that you would normally pay for. These are highly Ilkley to be illegal and dangerous sites.
