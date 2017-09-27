@@ -1018,7 +1018,7 @@ The two main rootkit scanning tools for Linux are:
 
 There dosn't seem to me a simple GUI for them so the only way to use them is through the terminal.
 
-To install chkrootkit
+**To install chkrootkit**
 
 The terminal program is pre-installed, just search for 'terminal' like you would any other or control and Alt and T keys at the same time ie CTRL+ALT+T and it should open up.
 
@@ -1029,6 +1029,8 @@ answer yes to any questions
 
 when its finished enter
     sudo chkrootkit
+
+**RKHunter**
 
 You may also wish to try RKHunter. This is a [video demonstrating how to install and use RKHunter](https://youtu.be/M6BVhgxyuSU)
 
