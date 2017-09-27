@@ -1055,6 +1055,8 @@ As stated previously this is note on rootkits is just for reference; fix the oth
 
 <img src="http://www.leulier.fr/wp-content/uploads/2016/04/adblock-adblockplus-ublock-origin.png" width="300" alt="install blockers">
 
+<br>
+
 <img src="https://www.eff.org/sites/all/themes/badger/badger-stroke.png" width="100" alt="install blockers">
 
 This is an easy (relatively) one to fix but could have make a big difference if you stumble across a nasty website.
