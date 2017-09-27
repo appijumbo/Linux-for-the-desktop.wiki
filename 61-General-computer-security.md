@@ -810,7 +810,7 @@ Executable malware can be embedded in images. Also spammers verify your email ad
 If you trust the source as a one-off you can click the "Show Remote Content". However if you always want to see content from this trusted source then click 'Allow remote content from'. Note that an email may contain a number of remote source. For example a trusted sender may also be using a marketing campaign tool such as [doubleclick](https://www.doubleclickbygoogle.com/solutions/digital-marketing/campaign-manager/) and this would appear in the preferences list as a separate 'Allow remote content' 
 
 
-<a href="hhttps://support.mozilla.org/en-US/kb/remote-content-in-messages"><img src="https://support.cdn.mozilla.net/media/uploads/gallery/images/2016-06-25-09-51-48-ba4a40.png" width="400" alt="typical thunderbird remote content list"></a>
+<a href="https://support.mozilla.org/en-US/kb/remote-content-in-messages"><img src="https://support.cdn.mozilla.net/media/uploads/gallery/images/2016-06-25-09-51-48-ba4a40.png" width="400" alt="typical thunderbird remote content list"></a>
 
 
 ##### Thunderbird scam check
