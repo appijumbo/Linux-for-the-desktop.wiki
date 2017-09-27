@@ -810,6 +810,9 @@ Advice from [Get safe online](https://www.getsafeonline.org/protecting-your-comp
 * Digitally Signed and encrypted emails
 
 
+<br>
+<br>
+
 <a href="https://support.mozilla.org/en-US/products/thunderbird"><img src="https://www.mozilla.org/media/img/styleguide/identity/thunderbird/logo.8e4d6e7ae7de.png" width="200" alt="thunderbird basics"></a>
 
 [**Allowing remote content**](https://support.mozilla.org/en-US/kb/remote-content-in-messages)
@@ -821,6 +824,9 @@ Executable malware can be embedded in images. Also spammers verify your email ad
 If you trust the source as a one-off you can click the "Show Remote Content". However if you always want to see content from this trusted source then click 'Allow remote content from'. Note that an email may contain a number of remote source. For example a trusted sender may also be using a marketing campaign tool such as [doubleclick](https://www.doubleclickbygoogle.com/solutions/digital-marketing/campaign-manager/) and this would appear in the preferences list as a separate 'Allow remote content'. 
 
 You can choose just to allow what you want. Very handy if you want to avoid your data being used in certain marketing campaigns.
+
+<br>
+<br>
 
 
 [**Thunderbird scam detector**](https://support.mozilla.org/en-US/kb/thunderbirds-scam-detection)
@@ -836,6 +842,8 @@ You can choose just to allow what you want. Very handy if you want to avoid your
 
 > * A remote image link that has different image source than the link points to (spoofing a legitimate web site, similar to the link spoofing described above). 
 
+<br>
+<br>
 
 [*Using the Spam filter*](https://www.lifewire.com/turn-on-spam-filter-thunderbird-1173123)
 
@@ -845,11 +853,17 @@ You can choose just to allow what you want. Very handy if you want to avoid your
 
 > [Tell Thunderbird what is junk:](https://support.mozilla.org/en-US/kb/thunderbird-and-junk-spam-messages) In order for this filter to be effective, you must train it to recognize the messages that you consider to be junk and the messages that you consider to be not junk. So you will want to mark messages as junk, not delete them. 
 
+<br>
+<br>
+
 [**Thunderbird Master password**](https://support.mozilla.org/en-US/kb/protect-your-thunderbird-passwords-master-password)
 
 Thunderbird can save passwords for each account, so you don't have to re-enter them when you check for new messages.
 
 <img src="https://support.cdn.mozilla.net/media/uploads/gallery/images/2011-03-14-10-07-50-0c0fbe.png" width="600" alt="Thunderbird can save passwords for each account, so you don't have to re-enter them when you check for new messages">
+
+<br>
+<br>
 
 [**Thunderbird checks if your server is encrypted**]()
 
@@ -860,6 +874,8 @@ Thunderbird can save passwords for each account, so you don't have to re-enter t
 
 If you get this warning move to an mail provider which offers a secure connection eg Gmail.
 
+<br>
+<br>
 
 [**Digitally Signed and encrypted emails**](https://support.mozilla.org/en-US/kb/digitally-signing-and-encrypting-messages)
 
