@@ -847,7 +847,7 @@ You can choose just to allow what you want. Very handy if you want to avoid your
 <br>
 <br>
 
-[*Using the Spam filter*](https://www.lifewire.com/turn-on-spam-filter-thunderbird-1173123)
+[**Using the Spam filter**](https://www.lifewire.com/turn-on-spam-filter-thunderbird-1173123)
 
 <a href="https://support.mozilla.org/en-US/kb/thunderbird-and-junk-spam-messages"><img src="https://support.cdn.mozilla.net/media/uploads/gallery/images/2012-03-26-18-06-55-ba572d.jpg" width="600" alt="spam filter options"></a>
 
@@ -871,6 +871,7 @@ Thunderbird can save passwords for each account, so you don't have to re-enter t
 
 <img src="https://support.cdn.mozilla.net/media/uploads/gallery/images/2011-09-14-00-53-07-65d5a5.png" width="600" alt="This warning is displayed if you set up a mail server which does not use encryption">
 
+<br>
 
 > This warning is displayed if you set up a mail server which does not use encryption (such as SSL or TLS) in order to protect your connection. The consequence is that (in theory) all your communication with this server (including login, password transmission and mail transfer) can be intercepted and read by a third party interloper. 
 
