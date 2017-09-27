@@ -820,7 +820,7 @@ If you trust the source you can click the "Show Remote Content" button or
 
 ##### Thunderbird checks if your server is encrypted
 
-![This warning is displayed if you set up a mail server which does not use encryption (such as SSL or TLS) in order to protect your connection](https://support.cdn.mozilla.net/media/uploads/gallery/images/2011-09-14-00-53-07-65d5a5.png)
+![This warning is displayed if you set up a mail server which does not use encryption](https://support.cdn.mozilla.net/media/uploads/gallery/images/2011-09-14-00-53-07-65d5a5.png)
 
 ### Infected Installation files
 Use the software manager and official software repositories as much as you can. 
