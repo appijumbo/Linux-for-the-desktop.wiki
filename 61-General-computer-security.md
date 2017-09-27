@@ -1001,6 +1001,7 @@ Hopefully if you start up ClamTk you will be able to set the settings and scan y
 -----
 
 * Rootkits
+
 --- PLEASE NOTE --- 
 Linux for the desktop is usually very secure by default. And discussing rootkits is more advanced than 'new user' level, so you may wish to leave this until you are more comfortable with Linux as a whole. However I'm including it for the sake of completeness in discussing security and for a point of reference. 
 
