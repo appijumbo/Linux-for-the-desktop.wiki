@@ -800,8 +800,23 @@ Advice from [Get safe online](https://www.getsafeonline.org/protecting-your-comp
 > * Most internet security packages include spam blocking. Ensure that yours is up to date and has this feature switched on. 
 
 
-### Thunderbird privacy settings
+#### Thunderbird Privacy and Spam Basics
+Executable malware can be embedded in images. Also spammers verify your email address by detecting if an image they sent you has been viewed. Therefore by default, images and other content embedded in messages from people you don't know is blocked. 
 
+If you trust the source you can click the "Show Remote Content" button or 
+
+
+![Thunderbird email spam detection](https://support.cdn.mozilla.net/media/uploads/gallery/images/2012-06-10-14-11-05-9b80de.png)
+
+
+#### Thunderbird Master password
+
+![Thunderbird can save passwords for each account, so you don't have to re-enter them when you check for new messages](https://support.cdn.mozilla.net/media/uploads/gallery/images/2011-03-14-10-07-50-0c0fbe.png)
+
+
+##### Thunderbird checks if your server is encrypted
+
+![This warning is displayed if you set up a mail server which does not use encryption (such as SSL or TLS) in order to protect your connection](https://support.cdn.mozilla.net/media/uploads/gallery/images/2011-09-14-00-53-07-65d5a5.png)
 
 ### Infected Installation files
 Use the software manager and official software repositories as much as you can. 
