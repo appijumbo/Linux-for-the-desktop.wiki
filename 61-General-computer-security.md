@@ -882,6 +882,8 @@ If you get this warning move to an mail provider which offers a secure connectio
 
 [**Digitally Signed and encrypted emails**](https://support.mozilla.org/en-US/kb/digitally-signing-and-encrypting-messages)
 
+<br>
+
 > The email infrastructure that everyone uses is, by design, not secure. While most people connect to their email servers using a secure ("SSL") connection, some servers allow unsecured access. Furthermore, as the message moves through its transmission path from sender to recipient, the connections between each server are not necessarily secure. It is possible for third parties to intercept, read and alter email messages as they are transmitted. 
 
 > To encrypt messages, you can use the public-key cryptographic system.
