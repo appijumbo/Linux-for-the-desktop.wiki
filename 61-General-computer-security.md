@@ -37,11 +37,11 @@ The advice on this section applies to any domestic or small business computer pl
   * Store the copies on two different media.
   * Keep one backup copy off-site.
 
-* If on Linux Mint, use MintBackup to backup your home directory and (as from Mint 18.3) use Timeshift as a system restore.
+* If on Linux Mint, use [MintBackup](http://www.omgubuntu.co.uk/2017/09/linux-mint-bring-big-improvements-backup-tool) or [grsync](https://youtu.be/6nOojLe_CI0) to backup your home directory and (as from Mint 18.3) use Timeshift as a system restore.
 
-* If using Ubuntu MATE use [DejaDup](https://wiki.gnome.org/action/show/Apps/DejaDup?action=show&redirect=DejaDup) which is designed for home and 'casual' users.
+* If using Ubuntu MATE use [DejaDup](https://wiki.gnome.org/action/show/Apps/DejaDup?action=show&redirect=DejaDup) which is designed for home and 'casual' users, [Cronopete](http://www.rastersoft.com/programas/cronopete.html) or [grsync.](https://youtu.be/6nOojLe_CI0)
 
-* Also make a complete clone of your machine using [Clonezilla](http://clonezilla.org/) to guard against ransomware, theft or similar catastrophic loss
+* Also make a complete clone of your machine using [Clonezilla](http://clonezilla.org/) to guard against ransomware, theft or similar catastrophic loss.
 
 * Schedule and test your backup and clone mechanism
 
@@ -758,9 +758,7 @@ Whatever backup tool you choose backups should be:
 
 Some may disagree, but the 'always update everything' option at the bottom is likely the best option even for newbies
 
-![select the always update everything option](https://mintguide.org/uploads/posts/2017-05/1494411019_linux_mint_001.png
-
-this option will ensure the latest stable kernels are installed and therefore any security issues such as BlueBorne should be quickly addressed. 
+![select the always update everything option](https://mintguide.org/uploads/posts/2017-05/1494411019_linux_mint_001.png)this option will ensure the latest stable kernels are installed and therefore any security issues such as BlueBorne should be quickly addressed. 
 
 
 ### Malicious emails
