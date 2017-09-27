@@ -1059,19 +1059,19 @@ As stated previously this is note on rootkits is just for reference; fix the oth
 
 <img src="https://www.eff.org/sites/all/themes/badger/badger-stroke.png" width="150" alt="install blockers">
 
-This is an easy (relatively) one to fix but could have make a big difference if you stumble across a nasty website.
 Basically web page is deliberately designed with an attacking technique, an image with malware built in, some 'social engineered' method or other which gets your machine to download some malicious code.
 
-* U-block Origin
+1) Install ad and spy blockers into your web browsers including for example
 
-* Privacy badger
+  * U-block Origin
 
-* ad-blocker Ultimate
+  * Privacy badger
 
-OpenDNS
-https://www.opendns.com/home-internet-security/
+  * ad-blocker Ultimate
 
-No flash
+2) Don't install flash, its dated technology and creates a lot of security problems
+
+3) Consider using the 'Brave' web browser which claims to block all ads (except its own)
 
 ----
 
@@ -1082,7 +1082,16 @@ Regardless of security attacks, we may expose ourselves inadvertently and compro
 * Limit and control search engine exposure 
 * Use a VPN
 
-Duckduckgo
+<img src="https://images.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F11%2FDuckDuckGo_logo_and_wordmark_%25282014-present%2529.svg%2F1200px-DuckDuckGo_logo_and_wordmark_%25282014-present%2529.svg.png&f=1" width="500" alt="the DuckDuckGo search engine">
+
+
+Google is dominant as a search engine. However it is not the only one and there are some whose unique selling point is their maintaining your privacy. [DuckDuckGo](https://duckduckgo.com/) is such as search engine.
+
+They claim that
+
+* We don't store your personal info.
+* We don't follow you around with ads.
+* We don't track you. Ever.
 
 Firefox
 
