@@ -872,6 +872,7 @@ Thunderbird can save passwords for each account, so you don't have to re-enter t
 <img src="https://support.cdn.mozilla.net/media/uploads/gallery/images/2011-09-14-00-53-07-65d5a5.png" width="600" alt="This warning is displayed if you set up a mail server which does not use encryption">
 
 <br>
+<br>
 
 > This warning is displayed if you set up a mail server which does not use encryption (such as SSL or TLS) in order to protect your connection. The consequence is that (in theory) all your communication with this server (including login, password transmission and mail transfer) can be intercepted and read by a third party interloper. 
 
@@ -882,7 +883,6 @@ If you get this warning move to an mail provider which offers a secure connectio
 
 [**Digitally Signed and encrypted emails**](https://support.mozilla.org/en-US/kb/digitally-signing-and-encrypting-messages)
 
-<br>
 
 > The email infrastructure that everyone uses is, by design, not secure. While most people connect to their email servers using a secure ("SSL") connection, some servers allow unsecured access. Furthermore, as the message moves through its transmission path from sender to recipient, the connections between each server are not necessarily secure. It is possible for third parties to intercept, read and alter email messages as they are transmitted. 
 
