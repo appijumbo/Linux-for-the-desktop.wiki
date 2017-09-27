@@ -802,6 +802,10 @@ Advice from [Get safe online](https://www.getsafeonline.org/protecting-your-comp
 
 #### [Thunderbird Basics](https://support.mozilla.org/en-US/products/thunderbird)
 
+<a href="https://support.mozilla.org/en-US/products/thunderbird"><img src="https://www.mozilla.org/media/img/styleguide/identity/thunderbird/logo.8e4d6e7ae7de.png" width="200" alt="thunderbird basics"></a>
+
+<br>
+
 * Allowing remote content
 * Scam filters
 * Spam detection
@@ -812,8 +816,6 @@ Advice from [Get safe online](https://www.getsafeonline.org/protecting-your-comp
 
 <br>
 <br>
-
-<a href="https://support.mozilla.org/en-US/products/thunderbird"><img src="https://www.mozilla.org/media/img/styleguide/identity/thunderbird/logo.8e4d6e7ae7de.png" width="200" alt="thunderbird basics"></a>
 
 [**Allowing remote content**](https://support.mozilla.org/en-US/kb/remote-content-in-messages)
 
