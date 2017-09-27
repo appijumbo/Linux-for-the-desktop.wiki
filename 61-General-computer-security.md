@@ -771,25 +771,32 @@ Advice from [Get safe online](https://www.getsafeonline.org/protecting-your-comp
 
 > Scams are generally delivered in the form of a spam email (but remember, not all spam emails contain scams). Scams are designed to trick you into disclosing information that will lead to defrauding you or stealing your identity. 
 
-> email scams include: emails offering financial, physical or emotional benefits, which are in reality linked to a wide variety of frauds. These include emails posing as being from ‘trusted’ sources such as your bank, HMRC or anywhere else that you have an online account. They ask you to click on a link and then disclose personal information.
+> email scams include emails offering financial, physical or emotional benefits, which are in reality linked to a wide variety of frauds. These include emails posing as being from ‘trusted’ sources such as your bank or anywhere else that you have an online account. They ask you to click on a link and then disclose personal information.
 
 ##### email safely
 
-> * Do not open emails which you suspect as being scams.
-> * Do not forward emails which you suspect as being scams.
 > * Do not open attachments from unknown sources.
+
 > * **If in doubt, contact the person or organisation the email claims to have been sent by ... better safe than sorry.**
+
 > * Do not readily click on links in emails from unknown sources. Instead, roll your mouse pointer over the link to reveal its true destination, displayed in the bottom left corner of your screen. Beware if this is different from what is displayed in the text of the link from the email.
+
 > * Do not respond to emails from unknown sources.
+
 > * Do not make purchases or charity donations in response to spam email. 
+
 > * Don’t click on ‘remove’ or reply to unwanted email.
+
 > * Check junk mail folders regularly in case a legitimate email gets through by mistake.
+
 > * When sending emails to multiple recipients, list their addresses in the 'BCC' (blind copy) box instead of in the 'To' box. In this way, no recipient will see the names of the others, and if their addresses fall into the wrong hands there will be less chance of you or anybody else receiving phishing or spam emails.
+
 > * Similarly, delete all addresses of previous parties in the email string, before forwarding or replying.
-> * If you are suspicious of an email, you can check if it is on a list of known spam and scam emails that some internet security vendors such as McAfee and Symantec feature on their websites.
-> * Most Microsoft and other email clients come with spam filtering as standard. Ensure yours is switched on. 
-> * Most spam and junk filters can be set to allow email to be received from trusted sources, and blocked from untrusted sources. 
+
+> * Ensure spam filtering is switched on. 
+
 > * When choosing a webmail account such as gmail, Hotmail and Yahoo! Mail, make sure you select one that includes spam filtering and that it remains switched on.
+
 > * Most internet security packages include spam blocking. Ensure that yours is up to date and has this feature switched on. 
 
 
