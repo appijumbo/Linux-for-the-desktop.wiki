@@ -800,7 +800,11 @@ Advice from [Get safe online](https://www.getsafeonline.org/protecting-your-comp
 > * Most internet security packages include spam blocking. Ensure that yours is up to date and has this feature switched on. 
 
 
-#### Thunderbird Privacy and Spam Basics
+#### Thunderbird Basics
+
+<a href="https://support.mozilla.org/en-US/products/thunderbird"><img src="https://support.cdn.mozilla.net/static/sumo/img/blank.png" width="500" alt="thunderbird basics"></a>
+
+
 Executable malware can be embedded in images. Also spammers verify your email address by detecting if an image they sent you has been viewed. Therefore by default, images and other content embedded in messages from people you don't know is blocked. 
 
 If you trust the source you can click the "Show Remote Content" button or 
