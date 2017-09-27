@@ -998,6 +998,8 @@ Next install [ClamTk](https://dave-theunsub.github.io/clamtk/) which is [CalmAV]
 
 Hopefully if you start up ClamTk you will be able to set the settings and scan your folders for viruses for example the .thunderbird email folder.
 
+-----
+
 * Rootkits
 --- PLEASE NOTE --- 
 Linux for the desktop is usually very secure by default. And discussing rootkits is more advanced than 'new user' level, so you may wish to leave this until you are more comfortable with Linux as a whole. However I'm including it for the sake of completeness in discussing security and for a point of reference. 
@@ -1032,21 +1034,20 @@ You may also wish to try RKHunter. This is a [video demonstrating how to install
 --REMINDER--
 As stated previously this is note on rootkits is just for reference; fix the other security issues first!
 
+-----
+
 ### Drive-by-attack
 This is an easy (relatively) one to fix but could have make a big difference if you stumble across a nasty website.
 Basically web page is deliberately designed with an attacking technique, an image with malware built in, some 'social engineered' method or other which gets your machine to download some malicious code.
 
+* U-block Origin
 
+* Privacy badger
 
-U-block Origin
-
-Privacy badger
-
-ad-blocker Ultimate
+* ad-blocker Ultimate
 
 OpenDNS
 https://www.opendns.com/home-internet-security/
-
 
 No flash
 
