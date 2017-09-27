@@ -891,12 +891,12 @@ If you get this warning move to an mail provider which offers a secure connectio
 ----
 
 ### Infected Installation files
-Use the software manager and official software repositories as much as you can. 
+
+**Use official software repositories** with the software manager as much as you can. 
 
 <a href="https://youtu.be/8_v8sPr9zkA"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9KErjR70aatVQJhgyYHjTCMzjdt4_qVoI5emjNowc4IC6M7sH" width="500" alt="how to Install Applications in Ubuntu Linux"></a>
 
-
-Mozilla recommended Firefox extension may also be considered safe eg LessPass because Mozilla is a respected open source organisation and the LessPass extension code is publicly viewable.
+Also Mozilla's recommended Firefox extensions may also be considered safe (eg LessPass) because Mozilla is a respected open source organisation and the LessPass extension code is publicly viewable.
 
 Downloading from popular well known software project homepage eg kdenlive is safe. However never go to a site where you get a paid-for content or software application for free that you would normally pay for. These are highly Ilkley to be illegal and dangerous sites.
 
@@ -907,11 +907,11 @@ By learning about trusted organisations such as KDE, Mozilla, Gnome you will bec
 Bottom line, if your unsure don’t download and stick with what's in the software repository using the software management tool.
 
 ### Local user deliberate attack
-Use a random secure password, NOT your pets name and ‘123’, surname, son and daughters names etc. It has to be better than that!
 
-At the bear minimum, three or four random words like ‘bottleexcitedelephant’ or better still random words with numbers in-between eg  bottle2excited8elephant
+![catoon guessing password](https://s3.amazonaws.com/lowres.cartoonstock.com/computers-computer_security-password_protected-passwords-security_measures-guesses-aton4176_low.jpg)
 
-Or even better use a password manager of some sort to generate the password.
+This is really only relevant to those with machines in public spaces for example a laptop taken to a coffee shop or a business PC in an open desk enviroment. Basically people guess at your password. So the answer is simple; use a random secure password, NOT your pets name and ‘123’, surname, son and daughters names etc. It has to be better than that!
+
 
 ### WiFi router Hacking
 
