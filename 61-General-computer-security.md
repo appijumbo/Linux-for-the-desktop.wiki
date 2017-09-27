@@ -984,6 +984,9 @@ and from the [Ubuntu MATE FAQ site](https://ubuntu-mate.org/faq/)
 
 So basically desktop Linux is very secure by default. That said its always wise to know about viruses and rootkits tools on desktop Linux.
 
+The Linux Foundation have produced some [advice on security tools to check for viruses and malware on Linux](https://www.linux.com/learn/intro-to-linux/2017/9/security-tools-check-viruses-and-malware-linux) though its aimed at professionals and server users not Linux desktop users.
+
+
 **Viruses**
 
 <a href="https://youtu.be/3HY62oA1R6E"><img src="https://i.ytimg.com/vi/3HY62oA1R6E/hqdefault.jpg?sqp=-oaymwEXCPYBEIoBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCIvuPQHlhIasXKl-Q0FLiBtA1p1Q" width="300" alt="do I need antivirus on Linux"></a>
