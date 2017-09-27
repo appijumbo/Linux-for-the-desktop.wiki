@@ -971,7 +971,12 @@ In 2005 [Sony was discovered to be deliberately selling audio CD’s with malwar
 
 ### [Viruses and Rootkit scanning tools](https://www.maketecheasier.com/scan-linux-for-viruses-and-rootkits/amp/)
 
-[From the Ubuntu MATE FAQ site](https://ubuntu-mate.org/faq/)
+[From the Linux Mint 'about us' site](https://linuxmint.com/about.php)
+
+> It's safe and reliable. Thanks to a conservative approach to software updates, a unique Update Manager and the robustness of its Linux architecture, Linux Mint requires very little maintenance (no regressions, no antivirus, no anti-spyware...etc)
+
+
+and from the [Ubuntu MATE FAQ site](https://ubuntu-mate.org/faq/)
 
 > Can Ubuntu MATE get computer viruses and malware?
 
