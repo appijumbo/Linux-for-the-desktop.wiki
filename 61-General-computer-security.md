@@ -762,10 +762,47 @@ Some may disagree, but the 'always update everything' option at the bottom is li
 
 
 ### Malicious emails
-Are you expected the email
-Don’t click on links from unsolicited emails unless your reasonably confident.
-Typically they will try to cause an emotional reaction like concern or fear to instigate you clicking for instance a letter from a bank, tax department, charity or similar urgency.
-Instead just google the details and use the normal way to find their website not the email
+
+Advice from [Get safe online](https://www.getsafeonline.org/protecting-your-computer/spam-and-scam-email/) is
+
+<a href="https://www.getsafeonline.org/protecting-your-computer/spam-and-scam-email/"><img src="https://www.getsafeonline.org/themes/site_themes/getsafeonline/images/article_images//Spam---Scam-emailN.jpg" width="500" alt="email safety advice"></a>
+
+##### email Scams
+
+> Scams are generally delivered in the form of a spam email (but remember, not all spam emails contain scams). Scams are designed to trick you into disclosing information that will lead to defrauding you or stealing your identity. 
+
+> Examples of email scams include:
+
+>     emails offering financial, physical or emotional benefits, which are in reality linked to a wide variety of frauds.
+>     These include emails posing as being from ‘trusted’ sources such as your bank, HMRC or anywhere else that you have an online account. They ask you to click on a link and then disclose personal information.
+
+> **Phishing emails**
+
+> Phishing is a scam where criminals typically send emails to thousands of people. These emails pretend to come from banks, credit card companies, online shops and auction sites as well as other trusted organisations. They usually try to trick you into going to the site, for example to update your password to avoid your account being suspended. The embedded link in the email itself goes to a website that looks exactly like the real thing but is actually a fake designed to trick victims into entering personal information. 
+
+> Are you expected the email
+> Don’t click on links from unsolicited emails unless your reasonably confident.
+> Typically they will try to cause an emotional reaction like concern or fear to instigate you clicking for instance a letter from a bank, tax department, charity or similar urgency.
+> Instead just google the details and use the normal way to find their website not the email
+
+##### email safely
+
+> * Do not open emails which you suspect as being scams.
+> * Do not forward emails which you suspect as being scams.
+> * Do not open attachments from unknown sources.
+> * If in doubt, contact the person or organisation the email claims to have been sent by ... better safe than sorry.
+> * Do not readily click on links in emails from unknown sources. Instead, roll your mouse pointer over the link to reveal its true destination, displayed in the bottom left corner of your screen. Beware if this is different from what is displayed in the text of the link from the email.
+> * Do not respond to emails from unknown sources.
+> * Do not make purchases or charity donations in response to spam email. 
+> * Don’t click on ‘remove’ or reply to unwanted email.
+> * Check junk mail folders regularly in case a legitimate email gets through by mistake.
+> * When sending emails to multiple recipients, list their addresses in the 'BCC' (blind copy) box instead of in the 'To' box. In this way, no recipient will see the names of the others, and if their addresses fall into the wrong hands there will be less chance of you or anybody else receiving phishing or spam emails.
+> * Similarly, delete all addresses of previous parties in the email string, before forwarding or replying.
+> * If you are suspicious of an email, you can check if it is on a list of known spam and scam emails that some internet security vendors such as McAfee and Symantec feature on their websites.
+> * Most Microsoft and other email clients come with spam filtering as standard. Ensure yours is switched on. 
+> * Most spam and junk filters can be set to allow email to be received from trusted sources, and blocked from untrusted sources. 
+> * When choosing a webmail account such as gmail, Hotmail and Yahoo! Mail, make sure you select one that includes spam filtering and that it remains switched on.
+> * Most internet security packages include spam blocking. Ensure that yours is up to date and has this feature switched on. 
 
 
 ### Thunderbird privacy settings
