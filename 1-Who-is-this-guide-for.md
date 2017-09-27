@@ -1,4 +1,4 @@
-This guide is mainly intended for people coming from Window to Linux and in particular Linux Mint.
+This guide is mainly intended for people coming from Window to Linux and in particular Linux Mint or Ubuntu MATE.
 
 However it may also be useful for those already on Linux Mint or other Ubuntu based distribution that need a one stop resource to installing from scratch.
 
