@@ -987,6 +987,11 @@ However you still may wish to scan your machine (typically email directory) for 
 
 The most popular free and open source Linux antivirus is ClamAV
 
+Joe Collins has produced an [installation and guide to using ClamAV]()
+
+
+<a href="https://youtu.be/4Ofj2hBlo3Q?t=3m18s"><img src="https://i.ytimg.com/vi/4Ofj2hBlo3Q/hqdefault.jpg?sqp=-oaymwEXCPYBEIoBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLCVnfFytuT-lmBWsyBaJGivVvyJUA" width="300" alt="antivirus for Linux"></a>
+
 First install 'clamav-daemon' through the Linux Mint software manager.
 
 Next install [ClamTk](https://dave-theunsub.github.io/clamtk/) which is [CalmAV](https://www.clamav.net/) under the hood but with a nice [GUI.](https://en.wikipedia.org/wiki/Graphical_user_interface)
