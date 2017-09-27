@@ -802,22 +802,34 @@ Advice from [Get safe online](https://www.getsafeonline.org/protecting-your-comp
 
 #### [Thunderbird Basics](https://support.mozilla.org/en-US/products/thunderbird)
 
+Thunderbird has a scam filter option. 
+
 <a href="https://support.mozilla.org/en-US/products/thunderbird"><img src="https://www.mozilla.org/media/img/styleguide/identity/thunderbird/logo.8e4d6e7ae7de.png" width="200" alt="thunderbird basics"></a>
 
 
 Executable malware can be embedded in images. Also spammers verify your email address by detecting if an image they sent you has been viewed. Therefore by default, images and other content embedded in messages from people you don't know is blocked. 
 
-If you trust the source as a one-off you can click the "Show Remote Content". However if you always want to see content from this trusted source then click 'Allow remote content from'. Note that an email may contain a number of remote source. For example a trusted sender may also be using a marketing campaign tool such as [doubleclick](https://www.doubleclickbygoogle.com/solutions/digital-marketing/campaign-manager/) and this would appear in the preferences list as a separate 'Allow remote content' 
+If you trust the source as a one-off you can click the "Show Remote Content". However if you always want to see content from this trusted source then click 'Allow remote content from'. Note that an email may contain a number of remote source. For example a trusted sender may also be using a marketing campaign tool such as [doubleclick](https://www.doubleclickbygoogle.com/solutions/digital-marketing/campaign-manager/) and this would appear in the preferences list as a separate 'Allow remote content'. 
+
+You can choose just to allow what you want. Very handy if you want to avoid your data being used in certain marketing campaigns.
 
 
 <a href="https://support.mozilla.org/en-US/kb/remote-content-in-messages"><img src="https://support.cdn.mozilla.net/media/uploads/gallery/images/2016-06-25-09-51-48-ba4a40.png" width="400" alt="typical thunderbird remote content list"></a>
 
 
-##### Thunderbird scam check
+##### [Thunderbird scam detector](https://support.mozilla.org/en-US/kb/thunderbirds-scam-detection)
 
 
-![Thunderbird email spam detection](https://support.cdn.mozilla.net/media/uploads/gallery/images/2012-06-10-14-11-05-9b80de.png)
+<a href="https://support.mozilla.org/en-US/kb/thunderbirds-scam-detection"><img src="https://support.cdn.mozilla.net/media/uploads/gallery/images/2012-06-10-14-11-05-9b80de.png" width="500" alt="Thunderbird email spam detection"></a>
 
+
+> [Thunderbird uses its built-in scam filtering](https://support.mozilla.org/en-US/kb/) that is part of the junk filtering functions. It looks for characteristics in messages that are common in scam messages, for example:
+
+> * Links with numerical server names (http://127.0.0.1/).
+
+> * Links where the text doesn't match the server name (for example, the text of the message might say "https://secure.example.com" but the link actually goes to "http://phishing.example.com" instead). Phishers do this to fool you into going to their site. Unfortunately some legitimate mailing lists also do this with redirectors for tracking purposes.
+
+> * A remote image link that has different image source than the link points to (spoofing a legitimate web site, similar to the link spoofing described above). 
 
 ##### Thunderbird Master password
 
