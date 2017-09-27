@@ -790,7 +790,7 @@ Advice from [Get safe online](https://www.getsafeonline.org/protecting-your-comp
 > * Do not open emails which you suspect as being scams.
 > * Do not forward emails which you suspect as being scams.
 > * Do not open attachments from unknown sources.
-> * If in doubt, contact the person or organisation the email claims to have been sent by ... better safe than sorry.
+> * **If in doubt, contact the person or organisation the email claims to have been sent by ... better safe than sorry.**
 > * Do not readily click on links in emails from unknown sources. Instead, roll your mouse pointer over the link to reveal its true destination, displayed in the bottom left corner of your screen. Beware if this is different from what is displayed in the text of the link from the email.
 > * Do not respond to emails from unknown sources.
 > * Do not make purchases or charity donations in response to spam email. 
