@@ -763,18 +763,15 @@ Some may disagree, but the 'always update everything' option at the bottom is li
 
 ### Malicious emails
 
-Advice from [Get safe online](https://www.getsafeonline.org/protecting-your-computer/spam-and-scam-email/) is
+<a href="https://www.getsafeonline.org/protecting-your-computer/spam-and-scam-email/"><img src="https://www.getsafeonline.org/themes/site_themes/getsafeonline/images/article_images//Spam---Scam-emailN.jpg" width="800" alt="email safety advice"></a>
 
-<a href="https://www.getsafeonline.org/protecting-your-computer/spam-and-scam-email/"><img src="https://www.getsafeonline.org/themes/site_themes/getsafeonline/images/article_images//Spam---Scam-emailN.jpg" width="500" alt="email safety advice"></a>
+Advice from [Get safe online](https://www.getsafeonline.org/protecting-your-computer/spam-and-scam-email/) is
 
 ##### email Scams
 
 > Scams are generally delivered in the form of a spam email (but remember, not all spam emails contain scams). Scams are designed to trick you into disclosing information that will lead to defrauding you or stealing your identity. 
 
-> Examples of email scams include:
-
->     emails offering financial, physical or emotional benefits, which are in reality linked to a wide variety of frauds.
->     These include emails posing as being from ‘trusted’ sources such as your bank, HMRC or anywhere else that you have an online account. They ask you to click on a link and then disclose personal information.
+> email scams include: emails offering financial, physical or emotional benefits, which are in reality linked to a wide variety of frauds. These include emails posing as being from ‘trusted’ sources such as your bank, HMRC or anywhere else that you have an online account. They ask you to click on a link and then disclose personal information.
 
 > **Phishing emails**
 
