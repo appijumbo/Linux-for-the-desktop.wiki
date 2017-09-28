@@ -1122,7 +1122,7 @@ but [you can opt-out of this data collection](https://support.mozilla.org/en-US/
 
 (old name: Quipzilla)
 
-<a href="https://qupzilla.com/"><img src="https://qupzilla.com/images/computer-laptop-qupzilla.png" width=200><a/>
+<a href="https://qupzilla.com/"><img src="https://qupzilla.com/images/computer-laptop-qupzilla.png" width="200" alt="falkon browser"><a/>
 
 This is a light-weight browser based on Googles browser engine which is open source. The ["project has been originally started only for educational purposes. But from its start, QupZilla has grown into a feature-rich browser."](https://qupzilla.com/about)
 
@@ -1137,7 +1137,7 @@ Its main feature is perhaps its integrated ad-block, which should improve your s
 
 **Opera**
 
-<a href="http://www.opera.com/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Opera_browser_logo_2013_vector.svg/2000px-Opera_browser_logo_2013_vector.svg.png" width=160><a/>
+<a href="http://www.opera.com/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Opera_browser_logo_2013_vector.svg/2000px-Opera_browser_logo_2013_vector.svg.png" width="160" alt="opera browser"><a/>
 
 The [Opera browser](http://www.opera.com/) isn't open source which means its impossible to practically and legally assess its security and privacy independently. Also in 2016 it was [sold to Chinese software company Qihoo](https://www.cnet.com/news/opera-to-be-sold-to-chinese-consortium-for-1-2-billion/#ftag=CAD590a51e) and Qihoo itself is reported to have a [questionable reputation](https://www.computerworld.com/article/2917384/malware-vulnerabilities/antivirus-test-labs-call-out-chinese-security-company-as-cheat.html). However it has satisfied many users over the years. 
 
@@ -1166,7 +1166,7 @@ The VPN ([Virtual Private Network](https://simple.wikipedia.org/wiki/Virtual_pri
 
 For the REALLY privacy paranoid then use the [Tor browser](https://www.torproject.org/projects/torbrowser.html.en)
 
-<a href="https://www.torproject.org/projects/torbrowser.html.en" ><img src="https://images.duckduckgo.com/iu/?u=http%3A%2F%2Flibertarianation.org%2Fwp-content%2Fuploads%2F2013%2F10%2Ftor_browser_logo__no_trans_background__by_j_bob-d5gjsad.png&f=1" width=200 alt="the Tor web browser"><a/>
+<a href="https://www.torproject.org/projects/torbrowser.html.en" ><img src="https://images.duckduckgo.com/iu/?u=http%3A%2F%2Flibertarianation.org%2Fwp-content%2Fuploads%2F2013%2F10%2Ftor_browser_logo__no_trans_background__by_j_bob-d5gjsad.png&f=1" width="200" alt="the Tor web browser"><a/>
 
 <!--   https://www.torproject.org/images/tor-logo.jpg  -->
 
@@ -1176,6 +1176,7 @@ For the REALLY privacy paranoid then use the [Tor browser](https://www.torprojec
 
 ## System Cleaning Tools
 
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Broom_icon.svg/200px-Broom_icon.svg.png" width="200" alt="system cleaning picture">
 
 How to clean Your System and Free Disk Space
 There are a number of tools but a popular 
