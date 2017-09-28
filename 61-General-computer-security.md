@@ -1137,7 +1137,7 @@ Its main feature is perhaps its integrated ad-block, which should improve your s
 
 **Opera**
 
-<a href="http://www.opera.com/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Opera_browser_logo_2013_vector.svg/2000px-Opera_browser_logo_2013_vector.svg.png" width=200><a/>
+<a href="http://www.opera.com/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Opera_browser_logo_2013_vector.svg/2000px-Opera_browser_logo_2013_vector.svg.png" width=160><a/>
 
 The [Opera browser](http://www.opera.com/) isn't open source which means its impossible to practically and legally assess its security and privacy independently. Also in 2016 it was [sold to Chinese software company Qihoo](https://www.cnet.com/news/opera-to-be-sold-to-chinese-consortium-for-1-2-billion/#ftag=CAD590a51e) and Qihoo itself is reported to have a [questionable reputation](https://www.computerworld.com/article/2917384/malware-vulnerabilities/antivirus-test-labs-call-out-chinese-security-company-as-cheat.html). However it has satisfied many users over the years. 
 
