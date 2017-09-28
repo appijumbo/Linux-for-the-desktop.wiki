@@ -944,9 +944,23 @@ By learning about trusted organisations such as KDE, Mozilla, Gnome you will bec
 
 Bottom line, if your unsure don’t download and stick with what's in the software repository using the software management tool.
 
+
+**Be careful adding PPA's**
+
+Personal Package Archive
+The second best way to get software is to use a PPA. These are unofficial repositories that anyone can set up. However if you make sure its from a reputable place it should be safe. PPA's are also a way to get the latest version of an app that might not be as up-to-date in the official repository.
+
+The video ["Adding a PPA the GUI Way in Linux Mint"](https://youtu.be/cRzHp1b4Ji4?t=1m29s) is a reasonable guide for new users on how to add a PPA using a GUI. However typically people use the terminal to add a PPA and that's what Joe Collins demonstrates in his video ["Working with Ubuntu PPAs".](https://youtu.be/t8YgNfgdjAc)
+
+(Remember: A shortcut to open the terminal in Linux Mint is pressing keys CTRL+ALT+T)
+
+Here is how to add a [PPA for the latest version of LibreOffice](http://www.omgubuntu.co.uk/2017/07/how-to-install-libreoffice-5-4-on-ubuntu) using the terminal.
+
+Note: OMGUbuntu is a respected Linux magazine, indeed they have conducted official polls on behalf of Canonical and others for desktop Linux user feedback.
+
 ### Local user deliberate attack
 
-![catoon guessing password](https://s3.amazonaws.com/lowres.cartoonstock.com/computers-computer_security-password_protected-passwords-security_measures-guesses-aton4176_low.jpg)
+![catroon guessing password](https://s3.amazonaws.com/lowres.cartoonstock.com/computers-computer_security-password_protected-passwords-security_measures-guesses-aton4176_low.jpg)
 
 This is really only relevant to those with machines in public spaces for example a laptop taken to a coffee shop or a business PC in an open desk enviroment. Basically people guess at your password. So the answer is simple; use a random secure password, NOT your pets name and ‘123’, surname, son and daughters names etc. It has to be better than that!
 
