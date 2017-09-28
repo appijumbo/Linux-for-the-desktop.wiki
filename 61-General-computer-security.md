@@ -1085,6 +1085,10 @@ Regardless of security attacks, we may expose ourselves inadvertently and compro
 * Limit and control search engine exposure 
 * Use a VPN
 
+<br>
+<br>
+
+
 **DuckDuckGo**
 
 <img src="https://images.duckduckgo.com/iu/?u=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F11%2FDuckDuckGo_logo_and_wordmark_%25282014-present%2529.svg%2F1200px-DuckDuckGo_logo_and_wordmark_%25282014-present%2529.svg.png&f=1" width="200" alt="the DuckDuckGo search engine">
@@ -1111,6 +1115,9 @@ Technical data: Firefox sends data about your Firefox version and language; devi
 but [you can opt-out of this data collection](https://support.mozilla.org/en-US/kb/share-telemetry-data-mozilla-help-improve-firefox?redirectlocale=en-US&redirectslug=send-performance-data-improve-firefox)
 
 
+<br>
+<br>
+
 **[Falkon](https://qupzilla.com/home)**
 
 (old name: Quipzilla)
@@ -1124,6 +1131,9 @@ The project has recently officially been accepted as a KDE project, meaning it w
 Its main feature is perhaps its integrated ad-block, which should improve your security.
 
 > are you bored of websites full of advertisements? Are they eating your bandwidth and time? The only thing you need with QupZilla is to update EasyList or maybe add your own rules and start browsing ad free.
+
+<br>
+<br>
 
 **Opera**
 
@@ -1148,6 +1158,9 @@ The VPN ([Virtual Private Network](https://simple.wikipedia.org/wiki/Virtual_pri
 > "We can't argue with the price of either the desktop or mobile Opera VPN services. But the desktop-browser VPN service shouldn't be used for truly sensitive matters, as its security is no stronger than that of an HTTPS web link. We like the Opera VPN mobile apps, but desktop users will want to consider a paid alternative, such as Private Internet Access."
 
 > "However as with all VPN's remember the provider of the VPN service will know what sites your going to another personal data, so as always be careful."
+
+<br>
+<br>
 
 **Tor browser**
 
