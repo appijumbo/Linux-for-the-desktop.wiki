@@ -1241,6 +1241,8 @@ Finally remember no tool is perfect open source or otherwise, just ask Hilary ;)
 ## Social Engineering attacks
 Making someone do something that seems normal and plausible, that is in fact a criminal sting to steal your passwords and private data.
 
+![social engineering attack technique](https://tr1.cbsistatic.com/hub/i/2015/06/03/92c264e0-098d-11e5-940f-14feb5cc3d2a/r00220020530hin01_03.gif)
+
 There are many cyber scams, just have a look at the videos on [getsafeonline](https://www.getsafeonline.org/video/)
 
 Popular ones include [Vishing scams](https://player.vimeo.com/video/98717583?title=0&byline=0&portrait=0) where bogus fake calls from a bank or police or other authority will cause you to react.
