@@ -1110,7 +1110,7 @@ but [you can opt-out of this data collection](https://support.mozilla.org/en-US/
 
 (old name: Quipzilla)
 
-<a href="https://qupzilla.com/"><img src="https://qupzilla.com/images/computer-laptop-qupzilla.png" width=600><a/>
+<a href="https://qupzilla.com/"><img src="https://qupzilla.com/images/computer-laptop-qupzilla.png" width=200><a/>
 
 This is a light-weight browser based on Googles browser engine which is open source. The ["project has been originally started only for educational purposes. But from its start, QupZilla has grown into a feature-rich browser."](https://qupzilla.com/about)
 
@@ -1119,16 +1119,6 @@ The project has recently officially been accepted as a KDE project, meaning it w
 Its main feature is perhaps its integrated ad-block, which should improve your security.
 
 > are you bored of websites full of advertisements? Are they eating your bandwidth and time? The only thing you need with QupZilla is to update EasyList or maybe add your own rules and start browsing ad free.
-
-**Tor browser**
-
-For the REALLY privacy paranoid then use the [Tor browser](https://www.torproject.org/projects/torbrowser.html.en)
-
-<a href="https://www.torproject.org/projects/torbrowser.html.en" ><img src="https://images.duckduckgo.com/iu/?u=http%3A%2F%2Flibertarianation.org%2Fwp-content%2Fuploads%2F2013%2F10%2Ftor_browser_logo__no_trans_background__by_j_bob-d5gjsad.png&f=1" width=300 alt="the Tor web browser"><a/>
-
-<!--   https://www.torproject.org/images/tor-logo.jpg  -->
-
-> The Tor software protects you by bouncing your communications around a distributed network of relays run by volunteers all around the world: it prevents somebody watching your Internet connection from learning what sites you visit, it prevents the sites you visit from learning your physical location, and it lets you access sites which are blocked.
 
 **Opera**
 
@@ -1154,6 +1144,15 @@ The VPN ([Virtual Private Network](https://simple.wikipedia.org/wiki/Virtual_pri
 
 > "However as with all VPN's remember the provider of the VPN service will know what sites your going to another personal data, so as always be careful."
 
+**Tor browser**
+
+For the REALLY privacy paranoid then use the [Tor browser](https://www.torproject.org/projects/torbrowser.html.en)
+
+<a href="https://www.torproject.org/projects/torbrowser.html.en" ><img src="https://images.duckduckgo.com/iu/?u=http%3A%2F%2Flibertarianation.org%2Fwp-content%2Fuploads%2F2013%2F10%2Ftor_browser_logo__no_trans_background__by_j_bob-d5gjsad.png&f=1" width=200 alt="the Tor web browser"><a/>
+
+<!--   https://www.torproject.org/images/tor-logo.jpg  -->
+
+> The Tor software protects you by bouncing your communications around a distributed network of relays run by volunteers all around the world: it prevents somebody watching your Internet connection from learning what sites you visit, it prevents the sites you visit from learning your physical location, and it lets you access sites which are blocked.
 
 ------
 
