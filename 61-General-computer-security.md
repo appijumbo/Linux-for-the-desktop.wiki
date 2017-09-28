@@ -1269,7 +1269,15 @@ You may follow all the advice, but the best defences is to assume the 'enemy' ge
 
 This is a bit like taking precautions against a fire, but then assuming that somehow a fire takes place and you need an exit strategy. This is your emergency plan B !
 
-It it perhaps the hardest to
+The advice is
+
+1) backups
+2) backups
+3) backups
+4) have very hard passwords
+5) Ensure your master passwords are safe even if your machine is stolen
+6) Try to stop your machine being physically stolen in the first place
+7) Have a way of helping the police find your machine, tracker, webcam etc
 
 ------
 
