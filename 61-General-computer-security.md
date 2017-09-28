@@ -1210,24 +1210,34 @@ Basically Ubuntu cleaner is considered to be a more ‘user friendly’ version 
 
 Ubuntu Cleaner lets you remove:
 
-    App caches (including most major browsers)
-    Apt cache
-    Thumbnail cache
-    Old kernels
+ * App caches (including most major browsers)
+ * Apt cache
+ * Thumbnail cache
+ * Old kernels
 
 Joe reported in December 2016 that its been tested on Ubuntu 14.04 LTS and 16.04 (LTS) so it should work well with Linux Mint 18.2 Sonya and Ubuntu MATE 16.04.3 LTS (Xenial).
 
-However [judging by the GiHub repository](https://github.com/gerardpuig/ubuntu-cleaner) there doesn't seem to be much development on the application at the moment so you might want to explore the other options first.
+However [judging by the GitHub repository](https://github.com/gerardpuig/ubuntu-cleaner) there doesn't seem to be much development on the application at the moment so you might want to explore the other options first.
 
 Finally remember no tool is perfect open source or otherwise, just ask Hilary ;)
-
 
 ------
 
 ## Physical Security
 
-
 <img src="https://camo.githubusercontent.com/680940c2189aa0faf3db1a950ce40206027a7dd2/687474703a2f2f616b362e706963646e2e6e65742f7368757474657273746f636b2f766964656f732f343731373930342f7468756d622f322e6a7067" width="400" alt="man stealing a computer">
+
+* How easy is it to steal your machine?
+* Are any tools (eg screwdriver) kept near your machine that could be used to remove your machine
+
+What about mitigating the risk
+* Would physical case locks such as the Kensington locking kits or a lock-down plate system be helpful?
+
+<a href="https://www.kensington.com/en/gb/v/7330/1892/desktop-peripherals-locking-kits-custom-master-access"><img src="https://acco-product-images.s3.amazonaws.com/mbank286262_w1400_h1400.jpg" width="400" alt="Kensington Desktop & Peripherals Locking Kits"></a>
+
+* Would an alarm system be helpful?
+* Can you use a webcam to record the room and potential criminals
+* Would you consider installing tracking software?
 
 
 ## Social Engineering attacks
