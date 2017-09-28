@@ -45,7 +45,45 @@ The advice on this section applies to any domestic or small business computer pl
 
 * Schedule and test your backup and clone mechanism
 
-* In Linux Mint set se
+* In Linux Mint set set system & Kernel updates to 'Always update everything' or if your or as a bare minimum 'Optimize stability and security'
+
+* Familiarise yourself with email scamming techniques
+
+* be careful what you click on in an email
+
+* Use BCC instead of the TO box when replying to many people
+
+* Ensure Thunderbird scam filter is on
+
+* Make sure the spam filter is enabled and tell Thunderbird what is junk email so it can train the filter
+
+* If Thunderbird warns you that your server dosen't use encryption then change your email provider to Google or similar
+
+* Consider using signed and encrypted emails to guard against third parties reading your emails
+
+* Always install from the software repository or trusted source such as a well known project like KDE or GNOME
+
+* Be careful with PPA's. Again only add a PPA's if your confident its trustworthy.
+
+* Ensure your WiFi is secure with firewall enabled and strong password. Use WPA2 and turn WPS off. Rename the router. 
+
+* Consider if you want to install ClamAV to scan for viruses
+
+* Add U-block origin, privacy badger and ad-block ultimate to your browsers.
+
+* Use DuckDuckGo for search privacy as well as familiarising yourself with browser security capabilities eg Opera
+
+* When reasonably comfortable with Linux try using Stacer or Ubuntu cleaner sytem cleaning tools.
+
+* Ensure your machine is as physically secure as possible as well as its media.
+
+* Familiarise yourself with social engineered cyber scams employed via email, telephone call and physically turning up at your residence. 
+
+* Have a 'doomsday' plan for the worst case when everything is stolen 
+
+* Know where and how you can report cyber crime in you nation.
+
+-----
 
 # Advice from the experts
 
