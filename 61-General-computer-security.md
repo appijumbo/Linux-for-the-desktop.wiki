@@ -1226,8 +1226,9 @@ Finally remember no tool is perfect open source or otherwise, just ask Hilary ;)
 
 ## Physical Security
 
-![man stealing a computer](https://camo.githubusercontent.com/680940c2189aa0faf3db1a950ce40206027a7dd2/687474703a2f2f616b362e706963646e2e6e65742f7368757474657273746f636b2f766964656f732f343731373930342f7468756d622f322e6a7067)
------
+
+<img src="https://camo.githubusercontent.com/680940c2189aa0faf3db1a950ce40206027a7dd2/687474703a2f2f616b362e706963646e2e6e65742f7368757474657273746f636b2f766964656f732f343731373930342f7468756d622f322e6a7067" width="400" alt="man stealing a computer">
+
 
 ## Social Engineering attacks
 Making someone do something that seems normal and plausible, that is in fact a criminal sting to steal your passwords and private data.
