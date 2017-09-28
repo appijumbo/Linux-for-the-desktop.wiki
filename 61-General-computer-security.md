@@ -1096,13 +1096,64 @@ They claim that **they don't**
 * follow you around with ads.
 * track you. Ever.
 
-Firefox
+**Firefox**
+This browser is a popular choice for Linux users. They have both a [privacy policy](https://www.mozilla.org/en-US/privacy/) and a [privacy notice](https://www.mozilla.org/en-US/privacy/firefox/)
 
-Falkon
+Interaction data: Firefox sends data about your interactions with Firefox to us (such as number of open tabs and windows; number of webpages visited; number and type of installed Firefox Add-ons; and session length) and Firefox features offered by Mozilla or our partners (such as interaction with Firefox search features and search partner referrals).
+
+Technical data: Firefox sends data about your Firefox version and language; device operating system and hardware configuration; memory, basic information about crashes and errors; outcome of automated processes like updates, safebrowsing, and activation to us. When Firefox sends data to us, your IP address is temporarily collected as part of our server logs.
+
+but [you can opt-out of this data collection](https://support.mozilla.org/en-US/kb/share-telemetry-data-mozilla-help-improve-firefox?redirectlocale=en-US&redirectslug=send-performance-data-improve-firefox)
 
 
-VPN
-Opera
+**[Falkon](https://qupzilla.com/home)**
+
+(old name: Quipzilla)
+
+<a href="https://qupzilla.com/"><img src="https://qupzilla.com/images/computer-laptop-qupzilla.png" width=600><a/>
+
+This is a light-weight browser based on Googles browser engine which is open source. The ["project has been originally started only for educational purposes. But from its start, QupZilla has grown into a feature-rich browser."](https://qupzilla.com/about)
+
+The project has recently officially been accepted as a KDE project, meaning it will get some project management support.
+
+Its main feature is perhaps its integrated ad-block, which should improve your security.
+
+> are you bored of websites full of advertisements? Are they eating your bandwidth and time? The only thing you need with QupZilla is to update EasyList or maybe add your own rules and start browsing ad free.
+
+**Tor browser**
+
+For the REALLY privacy paranoid then use the [Tor browser](https://www.torproject.org/projects/torbrowser.html.en)
+
+<a href="https://www.torproject.org/projects/torbrowser.html.en" ><img src="https://images.duckduckgo.com/iu/?u=http%3A%2F%2Flibertarianation.org%2Fwp-content%2Fuploads%2F2013%2F10%2Ftor_browser_logo__no_trans_background__by_j_bob-d5gjsad.png&f=1" width=300 alt="the Tor web browser"><a/>
+
+<!--   https://www.torproject.org/images/tor-logo.jpg  -->
+
+> The Tor software protects you by bouncing your communications around a distributed network of relays run by volunteers all around the world: it prevents somebody watching your Internet connection from learning what sites you visit, it prevents the sites you visit from learning your physical location, and it lets you access sites which are blocked.
+
+**Opera**
+
+<a href="http://www.opera.com/"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Opera_browser_logo_2013_vector.svg/2000px-Opera_browser_logo_2013_vector.svg.png" width=200><a/>
+
+The [Opera browser](http://www.opera.com/) isn't open source which means its impossible to practically and legally assess its security and privacy independently. Also in 2016 it was [sold to Chinese software company Qihoo](https://www.cnet.com/news/opera-to-be-sold-to-chinese-consortium-for-1-2-billion/#ftag=CAD590a51e) and Qihoo itself is reported to have a [questionable reputation](https://www.computerworld.com/article/2917384/malware-vulnerabilities/antivirus-test-labs-call-out-chinese-security-company-as-cheat.html). However it has satisfied many users over the years. 
+
+Opera's main selling points
+
+> ...**a built-in ad blocker**, battery saver and **free VPN**
+
+These are both excellent helps when looking for more privacy.
+
+The VPN ([Virtual Private Network](https://simple.wikipedia.org/wiki/Virtual_private_network)) makes it look like your computer is in another location. An article from Lifewire discusses  ["10 Reasons to Use a VPN for Private Web Browsing"](https://www.lifewire.com/reasons-to-use-a-vpn-for-private-web-browsing-2483583) for example:
+
+* Use public or hotel Wi-Fi in confidence
+* Watch home-Specific broadcasts while you are travelling
+* Avoid reprisals and traceback because of your market research
+
+[tomsguide review of Opera's VPN](https://www.tomsguide.com/us/opera-vpn,review-4496.html) concluded that
+
+> "We can't argue with the price of either the desktop or mobile Opera VPN services. But the desktop-browser VPN service shouldn't be used for truly sensitive matters, as its security is no stronger than that of an HTTPS web link. We like the Opera VPN mobile apps, but desktop users will want to consider a paid alternative, such as Private Internet Access."
+
+> "However as with all VPN's remember the provider of the VPN service will know what sites your going to another personal data, so as always be careful."
+
 
 ------
 
