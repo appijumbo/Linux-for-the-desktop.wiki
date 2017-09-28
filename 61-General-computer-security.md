@@ -1098,6 +1098,9 @@ They claim that **they don't**
 * follow you around with ads.
 * track you. Ever.
 
+<br>
+<br>
+
 **Firefox**
 This browser is a popular choice for Linux users. They have both a [privacy policy](https://www.mozilla.org/en-US/privacy/) and a [privacy notice](https://www.mozilla.org/en-US/privacy/firefox/)
 
