@@ -1227,14 +1227,12 @@ Finally remember no tool is perfect open source or otherwise, just ask Hilary ;)
 
 <img src="https://camo.githubusercontent.com/680940c2189aa0faf3db1a950ce40206027a7dd2/687474703a2f2f616b362e706963646e2e6e65742f7368757474657273746f636b2f766964656f732f343731373930342f7468756d622f322e6a7067" width="400" alt="man stealing a computer">
 
+<br>
+<br>
+
 * How easy is it to steal your machine?
 * Are any tools (eg screwdriver) kept near your machine that could be used to remove your machine
-
-What about mitigating the risk
-* Would physical case locks such as the Kensington locking kits or a lock-down plate system be helpful?
-
-<a href="https://www.kensington.com/en/gb/v/7330/1892/desktop-peripherals-locking-kits-custom-master-access"><img src="https://acco-product-images.s3.amazonaws.com/mbank286262_w1400_h1400.jpg" width="400" alt="Kensington Desktop & Peripherals Locking Kits"></a>
-
+* Would physical case locks such as the [Kensington locking kits](https://www.kensington.com/en/gb/v/7330/1892/desktop-peripherals-locking-kits-custom-master-access) or a lock-down plate system be helpful?
 * Would an alarm system be helpful?
 * Can you use a webcam to record the room and potential criminals
 * Would you consider installing tracking software?
