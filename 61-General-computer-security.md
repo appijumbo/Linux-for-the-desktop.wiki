@@ -1231,10 +1231,10 @@ Finally remember no tool is perfect open source or otherwise, just ask Hilary ;)
 <br>
 
 * How easy is it to steal your machine?
-* Are any tools (eg screwdriver) kept near your machine that could be used to remove your machine
+* Are any tools (eg screwdriver) kept near your machine that could be used to remove your machine?
 * Would physical case locks such as the [Kensington locking kits](https://www.kensington.com/en/gb/v/7330/1892/desktop-peripherals-locking-kits-custom-master-access) or a lock-down plate system be helpful?
 * Would an alarm system be helpful?
-* Can you use a webcam to record the room and potential criminals
+* Can you use a webcam to record the room and potential criminals?
 * Would you consider installing tracking software?
 
 
