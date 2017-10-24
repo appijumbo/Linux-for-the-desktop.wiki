@@ -1303,6 +1303,9 @@ Likewise [computer Support Scams](https://player.vimeo.com/video/98717584?title=
 
 <a href="https://youtu.be/Lk32qxiHK0M"><img src="https://i.ytimg.com/vi/Lk32qxiHK0M/hqdefault.jpg" width="400" alt="scamming attack using phone"></a>
 
+**Play video an listen to a typical Wi-Fi router social engineering attack**
+
+
 Another favourite is a [public Wi-Fi sting](https://www.getsafeonline.org/video/), where when you believe your logging into a social media site like Facebook your in fact logging into a fake copy of Facebook, so your private account details are then accessible and that gives the criminals a way in to other accounts too.
 
 Other scams may be from fake charities again creating an emotional response to get you off balance and reacting the way they want you to react. 
