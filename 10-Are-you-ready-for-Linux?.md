@@ -95,7 +95,23 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
 * [TurboCash](http://www.turbocashuk.com/index.html)
 
-  Accountancy Software
+  Powerful, flexible small business accounting software
+
+* [HomeBank](http://homebank.free.fr/en/index.php)
+
+  Personal finance software, money management
+
+* [KMyMoney](https://kmymoney.org/)
+
+  Personal finance software, money management
+
+* [Money Manager Ex](https://www.moneymanagerex.org/)
+
+  Personal finance software, money management
+
+* [Skrooge](https://skrooge.org/)
+
+  Personal finance software, money management
 
 * [GnuCash](http://www.gnucash.org/)
 
