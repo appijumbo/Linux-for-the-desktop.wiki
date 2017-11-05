@@ -93,6 +93,10 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
   Create, play and print beautiful sheet music
 
+* [GnuCash](http://www.gnucash.org/)
+
+  Personal and small-business financial-accounting software
+
 * [TurboCash](http://www.turbocashuk.com/index.html)
 
   Powerful, flexible small business accounting software
@@ -112,10 +116,6 @@ There are many free and open source software (FOSS) apps available for Windows, 
 * [Skrooge](https://skrooge.org/)
 
   Personal finance software, money management
-
-* [GnuCash](http://www.gnucash.org/)
-
-  Accountancy Software
 
 * [Frinika](http://www.frinika.com/)
 
