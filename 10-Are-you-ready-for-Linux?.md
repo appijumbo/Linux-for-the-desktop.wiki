@@ -1,7 +1,7 @@
 ## What open source software do you now use?
 At the end of the day we use a computer to get things done. Its the software we use, the applications that really are the key enabler to any operating system. And if your looking into switching from Windows or Mac to Linux I would take a pause to check how ready to go you are. Have you already used open source Linux apps that are also readily available on your Windows/Mac system?  
 
-There are many free and open source software (FOSS) apps available for Windows, Mac and Linux, indeed **all of the FOSS apps listed below can be installed on Windows and MacOS**. I suggest installing and **use at least some of them to gain competency and confidence in them before you transition to the Linux desktop such as [LibreOffice](https://www.libreoffice.org/) or [Thunderbird](https://www.mozilla.org/en-US/thunderbird/)**
+There are many free and open source software (FOSS) apps available for Windows, Mac and Linux, indeed **most of the FOSS apps listed below can be installed on Windows and MacOS**. I suggest installing and **use at least some of them to gain competency and confidence in them before you transition to the Linux desktop such as [LibreOffice](https://www.libreoffice.org/) or [Thunderbird](https://www.mozilla.org/en-US/thunderbird/)**
 
 ### Free and Open Source Software includes:
 
@@ -64,6 +64,14 @@ There are many free and open source software (FOSS) apps available for Windows, 
 * [Gimp](https://www.gimp.org/)  
 
   A powerful image editor, with many plug-ins an filters available
+
+* [Darktable](http://www.darktable.org/)  
+
+  A powerful photo editor; darktable is an open source photography workflow application and raw developer.
+
+* [RawTherapee](http://rawtherapee.com/)  
+
+  A powerful 96-bit (floating point) processing engine photo editor, many plug-ins an filters available
 
 * [Krita](https://krita.org/en/)  
 
