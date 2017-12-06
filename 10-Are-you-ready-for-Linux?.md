@@ -9,6 +9,22 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
   A professional office suite used by governments eg UK and businesses around the world
 
+* [LaTeX](https://www.latex-project.org/) 
+
+  LaTeX is a high-quality typesetting system with features designed for technical and scientific documentation
+
+* [Mailspring](https://getmailspring.com/) 
+
+  Email with Mailspring, the best mail client for Mac, Linux, and Windows. 
+
+* [VidCutter](https://github.com/ozmartian/vidcutter/blob/master/README.md) 
+
+  A simple video editor
+
+* [Joplin](http://joplin.cozic.net/) 
+
+  An open source note taking and to-do application with synchronisation capabilities (akin to Evernote)
+
 * [Blender](https://www.blender.org/) 
 
   A very powerful professional grade 2D and 3D creation tool used to make Hollywood cartoons, edit videos, create games and even model astrophysics!
@@ -264,7 +280,7 @@ and the [Gnome](https://www.gnome.org/foundation/) Foundation (officially pronou
 Both have a massive influence on the free and open source software (FOSS) movement.
 
 
-In Linux Mint for example there are four desktops to choose from [Cinnamon](https://en.wikipedia.org/wiki/Cinnamon_(software)), [Mate](https://mate-desktop.org/), [XFCE](https://xfce.org/) and [KDE](https://www.kde.org/plasma-desktop). Where as say [Fedora](https://getfedora.org/en/workstation/) focuses on one of the most famous, the [Gnome 3 desktop](https://www.gnome.org/). Indeed Joe Collins has produced a really good explanation of what is a Linux desktop is; [The Linux Desktop Demystified](https://youtu.be/WzhNDlz8X2s) and specifically for Linux Mint [Linux Desktop Roundup | A Look at Five Desktops](https://youtu.be/SBz5A-fqnb4)
+In Linux Mint for example there are four desktops to choose from [Cinnamon](https://en.wikipedia.org/wiki/Cinnamon_(software)), [Mate](https://mate-desktop.org/), [XFCE](https://xfce.org/) and for [KDE](https://www.kde.org/plasma-desktop). Where as say [Fedora](https://getfedora.org/en/workstation/) focuses on one of the most famous, the [Gnome 3 desktop](https://www.gnome.org/). Indeed Joe Collins has produced a really good explanation of what is a Linux desktop is; [The Linux Desktop Demystified](https://youtu.be/WzhNDlz8X2s) and specifically for Linux Mint [Linux Desktop Roundup | A Look at Five Desktops](https://youtu.be/SBz5A-fqnb4)
 
 And if you _really_ want to have a good look at different desktops Linux youtuber Quidsup has reviewed [every single Linux desktop](https://youtu.be/OpjaV7G-J-k?list=PLzZ0JczEkZfmfHe-jSz7lepwu9q2R_0IR)
 
@@ -308,6 +324,9 @@ The stone is the open source. By freely giving some initial value, people can ch
 
 Is it ok not to give? In short no! That's not cool. Giving money donations; this we call an investment. But not everyone has the cash? No problem, help a stranger via Facebook, a neighbour or installing LibreOffice for a friend who's still on Windows are great ways to contribute. For the more creative types perhaps making up artwork for a project using GIMP, or for the geeks yes actually writing code. There are many ways you can give to open source. Its your community now, love it and value it and it will love you back :) 
 
+IF your asking Why?" colleagues would ask. "Why do you bother? Why not just run Windows?" then you might want to read [The politics of the Linux desktop](https://opensource.com/article/17/11/politics-linux-desktop) by Mike Bursell who concludes
+
+> "We have a number of very, very good desktop-compatible distributions these days, and most of the time they just work. If you use well-known or supported hardware, they're likely to "just work" pretty much as well as the two obvious alternatives, Windows or Mac. And they just work because many people have put much time into using them, testing them, and improving them. So it's not a case of why wouldn't I use Windows or Mac, but why would I ever consider not using Linux? If, as I do, you believe in open source, and particularly if you work within the open source community or are employed by an open source organisation, I struggle to see why you would even consider not using Linux."
 
 ---
 
