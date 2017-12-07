@@ -324,7 +324,9 @@ The stone is the open source. By freely giving some initial value, people can ch
 
 Is it ok not to give? In short no! That's not cool. Giving money donations; this we call an investment. But not everyone has the cash? No problem, help a stranger via Facebook, a neighbour or installing LibreOffice for a friend who's still on Windows are great ways to contribute. For the more creative types perhaps making up artwork for a project using GIMP, or for the geeks yes actually writing code. There are many ways you can give to open source. Its your community now, love it and value it and it will love you back :) 
 
-If your asking Why?" colleagues would ask. "Why do you bother? Why not just run Windows?" then you might want to read [The politics of the Linux desktop](https://opensource.com/article/17/11/politics-linux-desktop) by Mike Bursell who concludes
+#### Why not just run Windows?
+
+If your still unsure you might want to read [The politics of the Linux desktop](https://opensource.com/article/17/11/politics-linux-desktop) by Mike Bursell who concludes
 
 > "We have a number of very, very good desktop-compatible distributions these days, and most of the time they just work. If you use well-known or supported hardware, they're likely to "just work" pretty much as well as the two obvious alternatives, Windows or Mac. And they just work because many people have put much time into using them, testing them, and improving them. So it's not a case of why wouldn't I use Windows or Mac, but why would I ever consider not using Linux? If, as I do, you believe in open source, and particularly if you work within the open source community or are employed by an open source organisation, I struggle to see why you would even consider not using Linux."
 
