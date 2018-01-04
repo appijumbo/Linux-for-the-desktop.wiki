@@ -89,6 +89,12 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
   A powerful 96-bit (floating point) processing engine photo editor, many plug-ins an filters available
 
+* [Photoflow](http://aferrero2707.github.io/PhotoFlow/index.html)
+
+  A fully non-destructive RAW photo retouching tool and plug-in for image development to high-quality printing
+
+* [Rapid Photo Downloader](https://www.damonlynch.net/rapid/)
+
 * [Krita](https://krita.org/en/)  
 
   Digital painting program, very popular with professional artists
@@ -180,12 +186,6 @@ There are many free and open source software (FOSS) apps available for Windows, 
 * [DeVeDe](https://devede.org/)
 
   Video to DVD converter. It will transform various formats of video to a DVD Player (Linux only)
-
-* [Photoflow](http://aferrero2707.github.io/PhotoFlow/index.html)
-
-  A fully non-destructive RAW photo retouching from image development to high-quality printing
-
-* [Rapid Photo Downloader](https://www.damonlynch.net/rapid/)
 
   Used by professional photographers and written by a photographer, its aims to be the best photo and video downloader for the Linux Desktop.
 
