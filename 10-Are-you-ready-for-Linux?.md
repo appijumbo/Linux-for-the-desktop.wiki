@@ -95,6 +95,8 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
 * [Rapid Photo Downloader](https://www.damonlynch.net/rapid/)
 
+  Used by professional photographers and written by a photographer, its aims to be the best photo and video downloader for the Linux Desktop.
+
 * [Krita](https://krita.org/en/)  
 
   Digital painting program, very popular with professional artists
@@ -186,8 +188,6 @@ There are many free and open source software (FOSS) apps available for Windows, 
 * [DeVeDe](https://devede.org/)
 
   Video to DVD converter. It will transform various formats of video to a DVD Player (Linux only)
-
-  Used by professional photographers and written by a photographer, its aims to be the best photo and video downloader for the Linux Desktop.
 
 Changing from Windows to Linux means **there will be some programs you may be use to using that simply don't exist for Linux.** But there are **many apps that don't exist in Windows** such as [Darktable](http://www.darktable.org/about/features/) or [Flowblade](http://jliljebl.github.io/flowblade/) and some that do often work better in Linux eg [Kdenlive](https://kdenlive.org/), [Krita](https://krita.org/en/).
 
