@@ -119,34 +119,34 @@ For the most part, Chromium is very similar to Chrome and because the licensing 
 
 ----
 
-# Kbuntu & KDE Plasma Desktop Installation Tips
+## Kbuntu & KDE Plasma Desktop Installation Tips
 
-## Latte-dock
-
-
-## Konsole + Yakuake
+### Latte-dock
 
 
-
-
-## Thunderbird
+### Konsole + Yakuake
 
 
 
 
-## Firefox
+### Thunderbird
 
 
 
 
-
-## Brackets
+### Firefox
 
 
 
 
 
-## Atom
+### Brackets
+
+
+
+
+
+### Atom
 
 
 
