@@ -121,7 +121,11 @@ For the most part, Chromium is very similar to Chrome and because the licensing 
 
 ## Kbuntu & KDE Plasma Desktop Installation Tips
 
-### Dock
+### Add a Dock
+
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/latte%20dock.png)
+
 
 Many people like the MacOS style with the 'dock' at the bottom of the screen. This is easily added in all Linux desktops with a wide choice of apps including.
 
@@ -133,6 +137,8 @@ Many people like the MacOS style with the 'dock' at the bottom of the screen. Th
 
 * [KSmoothDock](https://store.kde.org/p/1081169)
 
+* [Latte dock](https://store.kde.org/p/1169519/)
+
 Which can be installed using the terminal or graphically for example with 'discover'. 
 
 
@@ -141,9 +147,7 @@ Note: AS for all KDE, click on an empty part of the desktop and just type 'disco
 
 ![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/discover%20docks.png)
 
-However for KDE one popular option is Latte dock, which is built with Qt5 technology, which is native to KDE.
-
-![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/latte%20dock.png)
+#### Latte Dock installation
 
 To get latte dock go to the [KDE store](https://store.kde.org/p/1169519/). It is free though you can give a donation to the developers of course. Try the latest version, but for Kubuntu 17.10.1 version 0.6.2 worked well in testing
 
