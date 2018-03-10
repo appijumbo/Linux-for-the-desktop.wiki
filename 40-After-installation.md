@@ -123,7 +123,7 @@ For the most part, Chromium is very similar to Chrome and because the licensing 
 
 ### Latte-dock
 
-MAny people like the MacOS style with the 'dock' at the bottom of the screen. This is easily added in all Linux desktops with a wide choice of apps. However for KDE one poular option is Latte dock, which is built with Qt5 technology, which is native to KDE.
+Many people like the MacOS style with the 'dock' at the bottom of the screen. This is easily added in all Linux desktops with a wide choice of apps. However for KDE one popular option is Latte dock, which is built with Qt5 technology, which is native to KDE.
 
 ![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/latte%20dock.png)
 
