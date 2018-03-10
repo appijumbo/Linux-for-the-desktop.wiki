@@ -119,4 +119,50 @@ For the most part, Chromium is very similar to Chrome and because the licensing 
 
 ----
 
+# Kbuntu & KDE Plasma Desktop Installation Tips
+
+## Latte-dock
+
+
+## Konsole + Yakuake
+
+
+
+
+## Thunderbird
+
+
+
+
+## Firefox
+
+
+
+
+
+## Brackets
+
+
+
+
+
+## Atom
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+---
+
+
 [OMGUbuntu: 10 things to do after installing ubuntu](http://www.omgubuntu.co.uk/2016/04/10-things-to-do-after-installing-ubuntu-16-04-lts)
