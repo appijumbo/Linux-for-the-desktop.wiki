@@ -127,7 +127,7 @@ Many people like the MacOS style with the 'dock' at the bottom of the screen. Th
 
 ![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/latte%20dock.png)
 
-TO get latte dock go to the [KDE store](https://store.kde.org/p/1169519/). It is free though you can give a donation to the developers of course. Try the latest version, but for Kubuntu 17.10.1 version 0.6.2 worked well in testing
+To get latte dock go to the [KDE store](https://store.kde.org/p/1169519/). It is free though you can give a donation to the developers of course. Try the latest version, but for Kubuntu 17.10.1 version 0.6.2 worked well in testing
 
 <a href="https://store.kde.org/p/1169519/"><img src="https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/Latte%20Dock%20download.png" width="800" alt="download latte dock"></a>
 
