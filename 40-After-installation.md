@@ -123,12 +123,35 @@ For the most part, Chromium is very similar to Chrome and because the licensing 
 
 ### Latte-dock
 
-
 Latte dock is available at the [KDE store](https://store.kde.org/p/1169519/)
 
-[Latte dock installation](https://github.com/psifidotos/Latte-Dock/blob/master/INSTALLATION.md)
-
 Try the latest version, but for Kubuntu 17.10.1 version 0.6.2 worked well in testing![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/Latte%20Dock%20download.png)
+
+
+The [Latte dock installation guide](https://github.com/psifidotos/Latte-Dock/blob/master/INSTALLATION.md) says
+
+
+### Kubuntu only
+
+```
+sudo add-apt-repository ppa:kubuntu-ppa/backports
+sudo apt update
+sudo apt dist-upgrade
+```
+
+### Kubuntu and KDE Neon
+
+```
+sudo apt install cmake extra-cmake-modules qtdeclarative5-dev libqt5x11extras5-dev libkf5iconthemes-dev libkf5plasma-dev libkf5windowsystem-dev libkf5declarative-dev libkf5xmlgui-dev libkf5activities-dev build-essential libxcb-util-dev libkf5wayland-dev git gettext libkf5archive-dev libkf5notifications-dev libxcb-util0-dev libsm-dev libkf5crash-dev libkf5newstuff-dev
+```
+
+### Building and Installing
+
+**Now you can run the installation script.**
+
+```
+sh install.sh
+```
 
 
 ### Konsole + Yakuake
