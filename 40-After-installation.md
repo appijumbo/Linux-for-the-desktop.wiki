@@ -125,10 +125,9 @@ For the most part, Chromium is very similar to Chrome and because the licensing 
 
 Latte dock is available at the [KDE store](https://store.kde.org/p/1169519/)
 
-Try the latest version, but for Kubuntu 17.10.1 version 0.6.2 worked well in testing![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/Latte%20Dock%20download.png)
+Try the latest version, but for Kubuntu 17.10.1 version 0.6.2 worked well in testing
 
-
-![KDE desktop](http://www.omgubuntu.co.uk/wp-content/uploads/2017/02/kde-neon-laptop.jpg)
+<a href="https://store.kde.org/p/1169519/"><img src="https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/Latte%20Dock%20download.png" width="800" alt="download latte dock"></a>
 
 
 The [Latte dock installation guide](https://github.com/psifidotos/Latte-Dock/blob/master/INSTALLATION.md) says
