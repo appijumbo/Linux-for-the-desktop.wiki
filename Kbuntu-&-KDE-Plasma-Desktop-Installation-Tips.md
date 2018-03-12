@@ -203,3 +203,74 @@ Keywords= email
 and save this file in /usr/share/applications
 
 If you type 'thunderbird' on an empty desktop the thunderbird app with the thunderbird logo should pop up. Click enter to start it and if you have copied the 'random' folde inside the .thunderbird folder as previously instructed above, all the passwords and email settings of your old Thunderbird setup should be setup.
+
+
+## Firefox
+
+To [backup and restore firefox files](https://support.mozilla.org/en-US/kb/back-and-restore-information-firefox-profiles) open up your Firefox browser and type in the url search area
+
+
+```
+about:support
+```
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/firefox%20about%20support.png)
+
+Note the random looking folder name for the profile information
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/firefox%20profile%20folder.png)
+
+In Dolphin, click control and turn on hidden files, then navigate to home/.mozilla/firefox
+
+Delete the original 'random' folder and replace with the old one from the previous Firefox installation.
+
+### Export and Import bookmarks
+
+This can be dome easily in Firefox 
+
+1) Ctrl+shift+o  (to 'o'pen the bookmarks library up)
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/firefox%20backup%20bookmarks.jpg)
+
+2) click Import & Backup and Backup to a suitable location 
+
+3) On new Firefox installation ctrl+shift+o , Import & Backup then Restore
+
+
+## Brackets
+
+In your old Brackets OS, open up Brackets and go to 
+
+File -> Extension Manager
+
+click on 'Available' tab and then in search type ' Extension Bulk Installation '
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/Bracket%20extension%20installer.png)
+
+Click on install
+
+When its installed restart Brackets then
+
+File -> Extensions Bulk Installer 
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/Brackets%20export.png)
+
+Repeat the same in your new Brackets but Importing
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/Brackets%20import.png)
+
+
+## Atom
+
+Atom is a little fiddly to transfer a profile. Make sure you have setup a Github account first.
+
+[Install and use the sync-settings package](https://github.com/atom-community/sync-settings/blob/master/README.md)
+
+<a href="https://github.com/atom-community/sync-settings/blob/master/README.md"><img src="https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/sync-settings%20Atom.png" width="800" alt="download latte dock"></a>
+
+Find and run available commands using <kbd>cmd-shift-p</kbd> (macOS) or <kbd>ctrl-shift-p</kbd> (Linux/Windows) in Atom.
+
+
+
+
+
