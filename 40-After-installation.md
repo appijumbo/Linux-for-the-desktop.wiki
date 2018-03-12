@@ -207,7 +207,11 @@ Yakuake
 
 Now for both Konsole and Yakuake you should get a men u with tabs. Select the 'Appearance' tab then change the text size and select the theme of colours that you prefer
 
+Konsole
+
 ![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/konsole%20edit%20theme%202b.png)
+
+Yakuake
 
 ![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/yakuake%20edit%20profile%202b.png)
 
