@@ -285,6 +285,46 @@ open up the ' profiles.ini ' file using Kate or other text editor (Kate is stand
 
 ![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/change%20the%20default%20name%20in%20profile.png)
 
+A thunderbird logo can be [found at wikimedia](https://commons.wikimedia.org/wiki/File:Thunderbird_Faenza.svg)
+
+<a href="https://commons.wikimedia.org/wiki/File:Thunderbird_Faenza.svg"><img src="https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/thunderbird%20logo.png" width="800" alt="download latte dock"></a>
+
+Download the 240x240 pixels png (right click -> save as)
+
+```
+sudo chmod 777 /usr/share/pixmaps
+cd Downloads
+mv Thunderbird_Faenza.svg.png /usr/share/pixmaps/thunderbird.png
+sudo chmod 755 /usr/share/pixmaps
+
+```
+
+Now we need to create a desktop link to this image
+
+If you open up /usr/share/applications in Dolphin you can find the desktop link files
+
+```
+sudo chmod 777 /usr/share/applications
+
+```
+
+Now click on an empyty desktopand type 'kate' to open up kate text editor
+
+In Kate text editor type
+
+```
+[Desktop Entry]
+Name=Thunderbird
+Type=Application
+Categories=Office
+Exec=/usr/share/thunderbird/thunderbird %F
+Icon=thunderbird
+MimeType=text/html;
+Keywords= email
+
+```
+and save this file in /usr/share/applications
+
 ## Firefox
 
 
