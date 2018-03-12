@@ -330,7 +330,20 @@ If you type 'thunderbird' on an empty desktop the thunderbird app with the thund
 
 ## Firefox
 
+To backup and restore firefox files open up your Firefox browser and type in the url search area
 
+
+```
+about:support
+```
+
+Note the random looking folder name for the profile information
+
+![]()
+
+In Dolphin, click control and turn on hidden files, then navigate to home/.mozilla/firefox
+
+copy the 'random' folder that 
 
 
 
