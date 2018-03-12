@@ -325,6 +325,9 @@ Keywords= email
 ```
 and save this file in /usr/share/applications
 
+If you type 'thunderbird' on an empty desktop the thunderbird app with the thunderbird logo should pop up. Click enter to start it and if you have copied the 'random' folde inside the .thunderbird folder as previously instructed above, all the passwords and email settings of your old Thunderbird setup should be setup.
+
+
 ## Firefox
 
 
