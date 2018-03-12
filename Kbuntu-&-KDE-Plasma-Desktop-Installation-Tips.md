@@ -103,22 +103,103 @@ You should now be able to adjust the width height and position as you wish.
 
 ## Thunderbird
 
+Thunderbird may well be available from the Kubuntu repository. However in case its not available you may need to install directly from the Thunderbird project.
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/thunderbird%20download.png)
 
 
-
-## Firefox
-
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/thunderbird%20save.png)
 
 
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/thunderbird%20extract%20with%20Ark%201.png)
 
 
-## Brackets
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/Ark%20extract%201.png)
 
 
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/Ark%20extract%202.png)
+
+Open up a terminal using Konsole or Yakuake and allow the share directory in root to be accessed by temporarily resetting its permissions with chmod 777
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/chmod%20777%20usr%20share.png)
 
 
+Now drag the extracted thunderbird folder to share
 
-## Atom
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/copy%20thunderbird%20to%20usr%20share.png)
 
+Then reassert permissions with 
 
+$ chmod 755 /usr/share
 
+You could also do all of this in terminal by typing
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/thunderbird%20terminal%20install.png)
+
+#### Transferring a previous Thunderbird installation
+
+The easiest way to do this is to go to the main home folder where Desktop, Download and other main folders are kept.
+
+In Dolphin click on 'home'
+
+Now click on the 'control' at the top of Dolphin and click on 'hidden files'
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/turn%20hiddenfiles%20on%201.png)
+
+Now double click on the .thunderbird (note its 'dot' thunderbird) hidden folder which is slightly transparent looking.
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/double%20click%20on%20hidden%20thunderbird%20folder.png)
+
+Note the random looking label for one of the folders. Put this random folder in the waste bin.
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/random%20labeled.png)
+
+Find the same folder (though it will have a different random looking label) in your original operating system and copy the folder.
+
+Now paste the folder into the new .thunderbird folder where the other random labeled folder used to be.
+
+open up the ' profiles.ini ' file using Kate or other text editor (Kate is standard in KDE Plasma Linux).
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/change%20the%20default%20name%20in%20profile.png)
+
+A thunderbird logo can be [found at wikimedia](https://commons.wikimedia.org/wiki/File:Thunderbird_Faenza.svg)
+
+<a href="https://commons.wikimedia.org/wiki/File:Thunderbird_Faenza.svg"><img src="https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/thunderbird%20logo.png" width="800" alt="download latte dock"></a>
+
+Download the 240x240 pixels png (right click -> save as)
+
+```
+sudo chmod 777 /usr/share/pixmaps
+cd Downloads
+mv Thunderbird_Faenza.svg.png /usr/share/pixmaps/thunderbird.png
+sudo chmod 755 /usr/share/pixmaps
+
+```
+
+Now we need to create a desktop link to this image
+
+If you open up /usr/share/applications in Dolphin you can find the desktop link files
+
+```
+sudo chmod 777 /usr/share/applications
+
+```
+
+Now click on an empyty desktopand type 'kate' to open up kate text editor
+
+In Kate text editor type
+
+```
+[Desktop Entry]
+Name=Thunderbird
+Type=Application
+Categories=Office
+Exec=/usr/share/thunderbird/thunderbird %F
+Icon=thunderbird
+MimeType=text/html;
+Keywords= email
+
+```
+and save this file in /usr/share/applications
+
+If you type 'thunderbird' on an empty desktop the thunderbird app with the thunderbird logo should pop up. Click enter to start it and if you have copied the 'random' folde inside the .thunderbird folder as previously instructed above, all the passwords and email settings of your old Thunderbird setup should be setup.
