@@ -389,6 +389,7 @@ Atom is a little fiddly to transfer a profile. Make sure you have setup a Github
 
 
 
+Find and run available commands using <kbd>cmd-shift-p</kbd> (macOS) or <kbd>ctrl-shift-p</kbd> (Linux/Windows) in Atom.
 
 
 
