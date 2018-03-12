@@ -219,6 +219,10 @@ In Yakuake you may also wish to adjust the position and size of the terminal. To
 
 ![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/yakuake%20configure%201.png)
 
+You should now be able to adjust the width height and position as you wish.
+
+!()[https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/yakuake%20adjust%20width%20height%20and%20position.png]
+
 
 ## Thunderbird
 
