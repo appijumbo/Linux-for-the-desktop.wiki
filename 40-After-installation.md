@@ -242,6 +242,14 @@ Thunderbird may well be available from the Kubuntu repository. However in case i
 
 ![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/Ark%20extract%202.png)
 
+Open up a terminal using Konsole or Yakuake and allow the share directory in root to be accessed by temporarily resetting its permissions with chmod 777
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/chmod%20777%20usr%20share.png)
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/copy%20thunderbird%20to%20usr%20share.png)
+
+
+
 
 
 ## Firefox
