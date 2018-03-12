@@ -387,7 +387,9 @@ Repeat the same in your new Brackets but Importing
 
 Atom is a little fiddly to transfer a profile. Make sure you have setup a Github account first.
 
+[Install and use the sync-settings package](https://github.com/atom-community/sync-settings/blob/master/README.md)
 
+<a href="https://github.com/atom-community/sync-settings/blob/master/README.md"><img src="https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/sync-settings%20Atom.png" width="800" alt="download latte dock"></a>
 
 Find and run available commands using <kbd>cmd-shift-p</kbd> (macOS) or <kbd>ctrl-shift-p</kbd> (Linux/Windows) in Atom.
 
