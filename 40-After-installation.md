@@ -273,6 +273,16 @@ Now double click on the .thunderbird (note its 'dot' thunderbird) hidden folder 
 
 ![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/double%20click%20on%20hidden%20thunderbird%20folder.png)
 
+Note the random looking label for one of the folders. Put this random folder in the waste bin.
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/random%20labeled.png)
+
+Find the same folder (though it will have a different random looking label) in your original operating system and copy the folder.
+
+Now paste the folder into the new .thunderbird folder where the other random labeled folder used to be.
+
+open op the ' profiles.ini ' file using Kate or other text editor (Kate is standard in KDE Plasma Linux).
+
 
 
 ## Firefox
