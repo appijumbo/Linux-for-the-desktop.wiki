@@ -194,9 +194,26 @@ Select with up down keys and press enter. To create shortcuts for an app simply 
 
 ## Konsole + Yakuake
 
-![]()
+For both Konsole and Yakuake, open the app then on the app right hand click and select 'Edit current profile'
 
-![]()
+Konsole
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/konsole%20edit%20theme%201b.png)
+
+
+Yakuake
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/yakuake%20edit%20profile%201b.png)
+
+Now for both Konsole and Yakuake you should get a men u with tabs. Select the 'Appearance' tab then change the text size and select the theme of colours that you prefer
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/konsole%20edit%20theme%202b.png)
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/yakuake%20edit%20profile%202b.png)
+
+In Yakuake you may also wish to adjust the position and size of the terminal. To do this click on the configure icon at the bottom right of the Yakuake terminal
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/yakuake%20configure%201.png)
 
 
 ## Thunderbird
