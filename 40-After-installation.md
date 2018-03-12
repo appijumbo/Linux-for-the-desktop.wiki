@@ -337,6 +337,8 @@ To [backup and restore firefox files](https://support.mozilla.org/en-US/kb/back-
 about:support
 ```
 
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/firefox%20about%20support.png)
+
 Note the random looking folder name for the profile information
 
 ![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/firefox%20profile%20folder.png)
