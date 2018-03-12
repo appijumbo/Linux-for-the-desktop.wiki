@@ -157,7 +157,7 @@ To get latte dock go to the [KDE store](https://store.kde.org/p/1169519/). It is
 The [Latte dock installation guide](https://github.com/psifidotos/Latte-Dock/blob/master/INSTALLATION.md) says
 
 
-### Kubuntu only
+#### Kubuntu only
 
 ```
 sudo add-apt-repository ppa:kubuntu-ppa/backports
@@ -165,13 +165,13 @@ sudo apt update
 sudo apt dist-upgrade
 ```
 
-### Kubuntu and KDE Neon
+#### Kubuntu and KDE Neon
 
 ```
 sudo apt install cmake extra-cmake-modules qtdeclarative5-dev libqt5x11extras5-dev libkf5iconthemes-dev libkf5plasma-dev libkf5windowsystem-dev libkf5declarative-dev libkf5xmlgui-dev libkf5activities-dev build-essential libxcb-util-dev libkf5wayland-dev git gettext libkf5archive-dev libkf5notifications-dev libxcb-util0-dev libsm-dev libkf5crash-dev libkf5newstuff-dev
 ```
 
-### Building and Installing
+#### Building and Installing
 
 **Now you can run the installation script.**
 
@@ -181,29 +181,29 @@ sh install.sh
 
 
 
-### Konsole + Yakuake
+## Konsole + Yakuake
 
 
 
 
-### Thunderbird
+## Thunderbird
 
 
 
 
-### Firefox
-
-
-
-
-
-### Brackets
+## Firefox
 
 
 
 
 
-### Atom
+## Brackets
+
+
+
+
+
+## Atom
 
 
 
