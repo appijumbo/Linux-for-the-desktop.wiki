@@ -251,7 +251,9 @@ Now drag the extracted thunderbird folder to share
 
 ![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/copy%20thunderbird%20to%20usr%20share.png)
 
-You could also do this in terminal by typing
+Then reassert permissions with   $ chmod 755 /usr/share
+
+You could also do all of this in terminal by typing
 
 ![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/thunderbird%20terminal%20install.png)
 
