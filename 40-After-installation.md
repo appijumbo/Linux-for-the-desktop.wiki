@@ -345,8 +345,15 @@ Note the random looking folder name for the profile information
 
 In Dolphin, click control and turn on hidden files, then navigate to home/.mozilla/firefox
 
-copy the 'random' folder that 
+Delete the original 'random' folder and replace with the old one from the previous Firefox installation.
 
+### Export and Import bookmarks
+
+This can be dome easily in Firefox 
+
+1) Ctrl+shift+o  (to 'o'pen the bookmarks library up)
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/firefox%20backup%20bookmarks.jpg)
 
 
 ## Brackets
