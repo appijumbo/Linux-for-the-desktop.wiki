@@ -355,6 +355,10 @@ This can be dome easily in Firefox
 
 ![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/firefox%20backup%20bookmarks.jpg)
 
+2) click Import & Backup and Backup to a suitable location 
+
+3) On new Firefox installation ctrl+shift+o , Import & Backup then Restore
+
 
 ## Brackets
 
