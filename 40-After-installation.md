@@ -173,7 +173,7 @@ sudo apt install cmake extra-cmake-modules qtdeclarative5-dev libqt5x11extras5-d
 
 #### Building and Installing
 
-**Now you can run the installation script.**
+Now you can run the installation script
 
 ```
 sh install.sh
