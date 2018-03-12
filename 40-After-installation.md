@@ -281,9 +281,9 @@ Find the same folder (though it will have a different random looking label) in y
 
 Now paste the folder into the new .thunderbird folder where the other random labeled folder used to be.
 
-open op the ' profiles.ini ' file using Kate or other text editor (Kate is standard in KDE Plasma Linux).
+open up the ' profiles.ini ' file using Kate or other text editor (Kate is standard in KDE Plasma Linux).
 
-
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/change%20the%20default%20name%20in%20profile.png)
 
 ## Firefox
 
