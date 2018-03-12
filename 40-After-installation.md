@@ -119,9 +119,9 @@ For the most part, Chromium is very similar to Chrome and because the licensing 
 
 ----
 
-## Kbuntu & KDE Plasma Desktop Installation Tips
+# Kbuntu & KDE Plasma Desktop Installation Tips
 
-### Add a Dock
+## Add a Dock
 
 
 ![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/latte%20dock.png)
@@ -147,7 +147,7 @@ Note: AS for all KDE, click on an empty part of the desktop and just type 'disco
 
 ![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/discover%20docks.png)
 
-#### Latte Dock installation
+### Latte Dock installation
 
 To get latte dock go to the [KDE store](https://store.kde.org/p/1169519/). It is free though you can give a donation to the developers of course. Try the latest version, but for Kubuntu 17.10.1 version 0.6.2 worked well in testing
 
