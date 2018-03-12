@@ -339,7 +339,7 @@ about:support
 
 Note the random looking folder name for the profile information
 
-![]()
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/firefox%20profile%20folder.png)
 
 In Dolphin, click control and turn on hidden files, then navigate to home/.mozilla/firefox
 
