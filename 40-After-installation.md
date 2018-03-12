@@ -259,7 +259,7 @@ You could also do all of this in terminal by typing
 
 ![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/thunderbird%20terminal%20install.png)
 
-#### Transfering a previous Thunderbird installation
+#### Transferring a previous Thunderbird installation
 
 The easiest way to do this is to go to the main home folder where Desktop, Download and other main folders are kept.
 
@@ -267,6 +267,11 @@ In Dolphin click on 'home'
 
 Now click on the 'control' at the top of Dolphin and click on 'hidden files'
 
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/turn%20hiddenfiles%20on%201.png)
+
+Now double click on the .thunderbird (note its 'dot' thunderbird) hidden folder which is slightly transparent looking.
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/double%20click%20on%20hidden%20thunderbird%20folder.png)
 
 
 
