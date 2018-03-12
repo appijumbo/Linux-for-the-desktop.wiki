@@ -228,6 +228,18 @@ You should now be able to adjust the width height and position as you wish.
 
 Thunderbird may well be available from the Kubuntu repository. However in case its not available you may need to install directly from the Thunderbird project.
 
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/thunderbird%20download.png)
+
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/thunderbird%20save.png)
+
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/Ark%20extract%201.png)
+
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/Ark%20extract%202.png)
+
+
 ![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/thunderbird%20extract%20with%20Ark%201.png)
 
 
