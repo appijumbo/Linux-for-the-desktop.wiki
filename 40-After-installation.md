@@ -362,9 +362,20 @@ This can be dome easily in Firefox
 
 ## Brackets
 
+Open up Brackets and go to 
+File -> Extension Manager
 
+click on 'Available' tab and then in search type ' Extension Bulk Installation '
 
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/Bracket%20extension%20installer.png)
 
+Click on install
+
+When its installed restart Brackets then
+
+File -> Extensions Bulk Installer 
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/Brackets%20export.png)
 
 ## Atom
 
