@@ -159,6 +159,8 @@ The [Latte dock installation guide](https://github.com/psifidotos/Latte-Dock/blo
 
 #### Kubuntu only
 
+From the terminal (click on desktop and type terminal)
+
 ```
 sudo add-apt-repository ppa:kubuntu-ppa/backports
 sudo apt update
@@ -179,11 +181,22 @@ Now you can run the installation script
 sh install.sh
 ```
 
+## Global Shortcut keys
+
+Type global or shortcut on desktop to find the global shortcut. 
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/global%20shortcut%201.png)
+
+Select with up down keys and press enter. To create shortcuts for an app simply press the ' + ' key, then search for the app you want. Once select click on the central column under 'Global' and press the keys you want to become the shortcut keys.
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/gloabl%20shortcut%20key%20setup.png)
 
 
 ## Konsole + Yakuake
 
+![]()
 
+![]()
 
 
 ## Thunderbird
