@@ -330,7 +330,7 @@ If you type 'thunderbird' on an empty desktop the thunderbird app with the thund
 
 ## Firefox
 
-To backup and restore firefox files open up your Firefox browser and type in the url search area
+To [backup and restore firefox files](https://support.mozilla.org/en-US/kb/back-and-restore-information-firefox-profiles) open up your Firefox browser and type in the url search area
 
 
 ```
