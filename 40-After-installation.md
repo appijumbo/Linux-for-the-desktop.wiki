@@ -385,7 +385,7 @@ Repeat the same in your new Brackets but Importing
 
 ## Atom
 
-
+Atom is a little fiddly to transfer a profile. Make sure you have setup a Github account first.
 
 
 
