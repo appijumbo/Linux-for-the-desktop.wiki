@@ -393,6 +393,27 @@ Atom is a little fiddly to transfer a profile. Make sure you have setup a Github
 
 Find and run available commands using <kbd>cmd-shift-p</kbd> (macOS) or <kbd>ctrl-shift-p</kbd> (Linux/Windows) in Atom.
 
+## Tomboy Notes
+
+Install Tomboy notes from say Discovery or terminal ie
+
+```
+sudo apt update
+sudo apt install tomboy
+sudo apt upgrade
+
+```
+
+Tomboy notes are contained in the home directory i.e.
+
+```
+~/.local/share/tomboy
+
+```
+
+If transferring old Tomboy notes to new OS copy and past this tomboy folder
+
+## 
 
 
 
