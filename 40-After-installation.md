@@ -450,6 +450,11 @@ Keywords=Git;Github
 
 ```
 
+In Kate  file-> save as ' git-it.desktop '
+
+In directory Root -> usr -> share -> applications
+
+
 
 
 
