@@ -407,7 +407,7 @@ sudo apt upgrade
 Tomboy notes are contained in the home directory i.e.
 
 ```
-~/.local/share/tomboy
+/home/tomdom/.local/share
 
 ```
 
