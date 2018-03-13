@@ -421,6 +421,12 @@ Download the [git-it-electron icon](https://github.com/jlord/git-it-electron/blo
 
 right hand click 'save as' to the Downloads directory
 
+```
+sudo chmod 777 /usr/share/applications
+mv /Downloads/git-it.png /usr/share/applications
+
+
+```
 
 <a href="https://github.com/jlord/git-it-electron/releases"><img src="https://cloud.githubusercontent.com/assets/1305617/14594613/23873f64-04ed-11e6-9d3b-72f424dd0842.png" width="800" alt="download latte dock"></a>
 
