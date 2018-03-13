@@ -455,6 +455,7 @@ In Kate  file-> save as ' git-it.desktop '
 In directory Root -> usr -> share -> applications
 
 
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/create%20git-it_desktop%20script.png)
 
 
 
