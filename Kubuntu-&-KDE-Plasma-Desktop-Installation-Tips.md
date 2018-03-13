@@ -270,6 +270,76 @@ Atom is a little fiddly to transfer a profile. Make sure you have setup a Github
 
 Find and run available commands using <kbd>cmd-shift-p</kbd> (macOS) or <kbd>ctrl-shift-p</kbd> (Linux/Windows) in Atom.
 
+## Tomboy Notes
+
+Install Tomboy notes from say Discovery or terminal ie
+
+```
+sudo apt update
+sudo apt install tomboy
+sudo apt upgrade
+
+```
+
+Tomboy notes are contained in the home directory i.e.
+
+```
+/home/tomdom/.local/share
+
+```
+
+If transferring old Tomboy notes to new OS copy and past this tomboy folder
+
+## Git-it
+
+A useful reminder of [git tools](https://github.com/jlord/git-it-electron)
+
+
+<a href="https://github.com/jlord/git-it-electron/releases"><img src="https://cloud.githubusercontent.com/assets/1305617/14594613/23873f64-04ed-11e6-9d3b-72f424dd0842.png" width="800" alt="download latte dock"></a>
+
+You can get the [Linux version of Git-it here](https://github.com/jlord/git-it-electron/releases/download/4.2.3/Git-it-Linux-x64.zip)
+
+In Downloads folder find Git Git-it-Linux-x64.zip then right hand click it and 'extract here'.
+
+
+Download the [git-it-electron icon](https://github.com/jlord/git-it-electron/blob/master/assets/git-it.png)
+
+right hand click 'save as' to the Downloads directory
+
+```
+sudo chmod 777 /usr/share/applications
+sudo chmod 777 /usr/share/pixmaps
+mv ~/Downloads/git-it.png /usr/share/pixmaps
+mv ~/Downloads/Git-it-linux-x64 ~/.local/share
+
+```
+Then open of Kate or other text editor and create
+
+```
+[Desktop Entry]
+Name=Git-it
+Type=Application
+Categories=Git;Github;Development
+Exec=~/.local/share/Git-it-linux-x64/Git-it %F
+Icon=git-it
+MimeType=text/html;
+Keywords=Git;Github
+
+```
+
+In Kate  file-> save as ' git-it.desktop '
+
+In directory Root -> usr -> share -> applications
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/create%20git-it_desktop%20script.png)
+
+Now put permissions back as they were
+
+```
+sudo chmod 755 /usr/share/pixmaps
+sudo chmod 755 /usr/share/applications
+
+```
 
 
 
