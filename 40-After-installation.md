@@ -417,6 +417,14 @@ If transferring old Tomboy notes to new OS copy and past this tomboy folder
 
 A useful reminder of [git tools](https://github.com/jlord/git-it-electron)
 
+
+<a href="https://github.com/jlord/git-it-electron/releases"><img src="https://cloud.githubusercontent.com/assets/1305617/14594613/23873f64-04ed-11e6-9d3b-72f424dd0842.png" width="800" alt="download latte dock"></a>
+
+You can get the [Linux version of Git-it here](https://github.com/jlord/git-it-electron/releases/download/4.2.3/Git-it-Linux-x64.zip)
+
+In Downloads folder find Git Git-it-Linux-x64.zip then right hand click it and extract here.
+
+
 Download the [git-it-electron icon](https://github.com/jlord/git-it-electron/blob/master/assets/git-it.png)
 
 right hand click 'save as' to the Downloads directory
@@ -441,19 +449,6 @@ MimeType=text/html;
 Keywords=Git;Github
 
 ```
-
-
-<a href="https://github.com/jlord/git-it-electron/releases"><img src="https://cloud.githubusercontent.com/assets/1305617/14594613/23873f64-04ed-11e6-9d3b-72f424dd0842.png" width="800" alt="download latte dock"></a>
-
-You can get the [Linux version of Git-it here](https://github.com/jlord/git-it-electron/releases/download/4.2.3/Git-it-Linux-x64.zip)
-
-In Downloads folder find Git Git-it-Linux-x64.zip then right hand click it and extract here.
-
-
-
-
-
-
 
 
 
