@@ -119,6 +119,34 @@ For the most part, Chromium is very similar to Chrome and because the licensing 
 
 ----
 
+# Install Development Tools via Terminal
+
+
+* [curl](https://curl.haxx.se/)
+
+* [nodejs](https://nodejs.org/en/download/package-manager/)
+
+* [npm](https://www.npmjs.com/get-npm?utm_source=house&utm_medium=homepage&utm_campaign=free%20orgs&utm_term=Install%20npm)
+
+```
+sudo apt install curl
+curl -sL https://deb.nodesource.com/setup_9.x | sudo -E bash -
+sudo apt-get install -y nodejs
+sudo apt install npm
+sudo npm install npm@latest -g
+
+```
+check the node is now up to date with current [node](https://nodejs.org/en/) version.
+
+```
+node -v
+npm -v
+
+```
+
+
+----
+
 # Kbuntu & KDE Plasma Desktop Installation Tips
 
 ## Add a Dock
@@ -156,31 +184,6 @@ To get latte dock go to the [KDE store](https://store.kde.org/p/1169519/). It is
 
 The [Latte dock installation guide](https://github.com/psifidotos/Latte-Dock/blob/master/INSTALLATION.md) says
 
-#### Install Development and other Tools via Terminal
-
-Install 
-
-* [curl](https://curl.haxx.se/)
-
-* [nodejs](https://nodejs.org/en/download/package-manager/)
-
-* [npm](https://www.npmjs.com/get-npm?utm_source=house&utm_medium=homepage&utm_campaign=free%20orgs&utm_term=Install%20npm)
-
-```
-sudo apt install curl
-curl -sL https://deb.nodesource.com/setup_9.x | sudo -E bash -
-sudo apt-get install -y nodejs
-sudo apt install npm
-sudo npm install npm@latest -g
-
-```
-check the node is now up to date with current [node](https://nodejs.org/en/) version.
-
-```
-node -v
-npm -v
-
-```
 
 
 #### Kubuntu only
