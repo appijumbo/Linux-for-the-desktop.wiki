@@ -364,7 +364,15 @@ mv Downloads/fooBar.AppImage .appimages
 chmod a+x .appimages/fooBar.AppImage
 ```
 
-Remember ```chmod a+x``` is the same as ```chmod 777```
+Remember ```chmod a+x``` assigns execute privilege to user, group and others (anybody can execute this file)
+
+[Note that](https://stackoverflow.com/a/18596840/4793716)
+
+```chmod a+x``` will add the exec bits to the file but will not touch other bits. For example file might be still unreadable to others and group.
+
+```chmod 755``` will always make the file with perms 755 no matter what initial permissions were.
+
+This may or may not matter for your script.
 
 ---
 
