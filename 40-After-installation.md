@@ -494,7 +494,7 @@ Remember ```chmod a+x``` assigns execute privilege to user, group and others (an
 
 ```chmod 755``` will always make the file with perms 755 no matter what initial permissions were.
 
-This may or may not matter is a bash script.
+This may or may not matter in a bash script.
 
 ---
 
