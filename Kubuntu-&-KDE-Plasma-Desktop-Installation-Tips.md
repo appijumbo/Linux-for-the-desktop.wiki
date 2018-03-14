@@ -341,6 +341,32 @@ sudo chmod 755 /usr/share/applications
 
 ```
 
+---
+## Create an Appimage directory
+
+I prefer to keep all my appimages downloads in one place, namely a hidden directory in 'home'. 
+
+```
+mkdir ~/.appimages
+```
+
+Then to check
+```
+cd ~
+ls -a
+```
+
+After downloading an appimage eg 'fooBar.AppImage'
+
+```
+cd ~
+mv Downloads/fooBar.AppImage .appimages
+chmod a+x .appimages/fooBar.AppImage
+```
+
+Remember ```chmod a+x``` is the same as ```chmod 777```
+
+---
 
 
 
