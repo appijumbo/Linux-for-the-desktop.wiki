@@ -464,7 +464,7 @@ sudo chmod 755 /usr/share/applications
 
 ```
 
-## Create an Appimage directory
+## Create an [Appimage](https://appimage.org/) directory
 
 I prefer to keep all my appimages downloads in one place, namely a hidden directory in 'home'. 
 
