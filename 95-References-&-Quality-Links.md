@@ -7,6 +7,31 @@
 
 ----
 
+## Average Linux User
+
+
+> The [Linux Command Line Ultimate Tutorial](https://www.youtube.com/watch?v=px8D72loRVg&list=PLSmXPSsgkZLuJKJhvL1U384aHesbVDekO) series aims to help you to master the power of the Linux Command Line.  
+00 [Why you MUST use the Command Line](https://youtu.be/px8D72loRVg) (MOTIVATION)
+
+01 [NAVIGATING in the Linux Command Line](https://youtu.be/U1lhEmwE7io) (Tutorial)
+
+02 [Manipulating FILES AND FOLDERS in the terminal](https://youtu.be/1DX8bH5Rgeo)
+
+03 [Get FILE INFORMATION from the Linux Command Line](https://youtu.be/mxBlNNfKh9M)
+
+04 [HARD vs SYMBOLIC Links in Linux](https://youtu.be/mxBlNNfKh9M) (Tutorial)
+
+05 [Linux Root Folders Explained](https://youtu.be/ucctAawSnj8)
+
+06 [WILDCARDs in the Linux Terminal](https://youtu.be/UN-RCJeX5gw) (not gaming!)
+
+07 [Linux Commands: cp, mv, rm](https://youtu.be/UN-RCJeX5gw) (ADVANCED)
+
+08 [Working with Linux commands](https://youtu.be/UN-RCJeX5gw) (HowTo)
+
+
+----
+
 ## Steven Gordon
 
 [Introduction to Command Line](https://www.youtube.com/playlist?list=PLvifRcqOOwF9PznrFzbysm0tTxgOOcGTx)
