@@ -5,7 +5,7 @@
 
 ### The Linux Command Line Ultimate Tutorial
 
-> series aims to help you to [master the power of the Linux Command Line]((https://www.youtube.com/watch?v=px8D72loRVg&list=PLSmXPSsgkZLuJKJhvL1U384aHesbVDekO)
+> series aims to help you to [master the power of the Linux Command Line](https://www.youtube.com/watch?v=px8D72loRVg&list=PLSmXPSsgkZLuJKJhvL1U384aHesbVDekO)
 
   
 00 [Why you MUST use the Command Line](https://youtu.be/px8D72loRVg) (MOTIVATION)
