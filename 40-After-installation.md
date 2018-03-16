@@ -425,6 +425,8 @@ Find and run available commands using <kbd>cmd-shift-p</kbd> (macOS) or <kbd>ctr
 
 ## Tomboy Notes
 
+![](https://git.gnome.org/browse/tomboy/plain/data/icons/hicolor_apps_256x256_tomboy.png)
+
 Install Tomboy notes from say Discovery or terminal ie
 
 ```
@@ -433,7 +435,6 @@ sudo apt install tomboy
 sudo apt upgrade
 
 ```
-![](https://git.gnome.org/browse/tomboy/plain/data/icons/hicolor_apps_256x256_tomboy.png)
 
 Tomboy notes are contained in the home directory i.e.
 
