@@ -433,6 +433,7 @@ sudo apt install tomboy
 sudo apt upgrade
 
 ```
+![](https://git.gnome.org/browse/tomboy/plain/data/icons/hicolor_apps_256x256_tomboy.png)
 
 Tomboy notes are contained in the home directory i.e.
 
