@@ -51,8 +51,6 @@
 
 -----
 
-----
-
 ## tutorialLinux
 
 [Linux basic course](https://www.youtube.com/playlist?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
