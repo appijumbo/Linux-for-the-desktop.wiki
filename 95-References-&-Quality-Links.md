@@ -1,12 +1,5 @@
 
 
-## tutorialLinux
-
-[Linux basic course](https://www.youtube.com/playlist?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
-(pro grade )
-
-----
-
 ## Average Linux User
 
 
@@ -31,6 +24,12 @@
 
 08 [Working with Linux commands](https://youtu.be/UN-RCJeX5gw) (HowTo)
 
+----
+
+## tutorialLinux
+
+[Linux basic course](https://www.youtube.com/playlist?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
+(pro grade )
 
 ----
 
