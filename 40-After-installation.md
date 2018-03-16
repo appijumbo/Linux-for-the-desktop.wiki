@@ -149,6 +149,7 @@ npm -v
 
 # Kbuntu & KDE Plasma Desktop Installation Tips
 
+
 ## Add a Dock
 
 
@@ -527,5 +528,16 @@ This may or may not matter in a bash script.
 
 ---
 
+## Install Redshift
+
+```
+sudo apt install redshift
+
+```
+you may also need to [install a widget](http://www.lostsaloon.com/technology/kde-plasma-5-how-to-add-and-remove-a-widget-from-panel-in-kde/). 
+
+Go to widgets and search for redshift, drag and drop into the tool bar then right click on the 'light bulb' icon to configure
+
+-----
 
 [OMGUbuntu: 10 things to do after installing ubuntu](http://www.omgubuntu.co.uk/2016/04/10-things-to-do-after-installing-ubuntu-16-04-lts)
