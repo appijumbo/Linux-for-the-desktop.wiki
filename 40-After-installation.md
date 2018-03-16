@@ -526,11 +526,14 @@ Remember ```chmod a+x``` assigns execute privilege to user, group and others (an
 
 This may or may not matter in a bash script.
 
+
 ---
 
-![](http://simgunz.org/wp-content/uploads/2012/10/redshift.png)
+![](http://jonls.dk/assets/redshift-icon-256.png)
 
 ## Install Redshift
+
+> [Redshift adjusts the color temperature of your screen](http://jonls.dk/redshift/) according to your surroundings. This may help your eyes hurt less if you are working in front of the screen at night. This program is inspired by f.lux (please see this post for the reason why I started this project).
 
 > [Redshift Plasmoid](http://simgunz.org/projects/redshift-plasmoid/) provide a graphical configuration interface to redshift and it allows the user to start/stop the redshift daemon. The program automatically retrieves the user coordinates from the KDE settings, permitting redshift to determine the current position of the sun, needed to perform the color regulation.
 
@@ -545,6 +548,6 @@ you may also need to [install a widget](http://www.lostsaloon.com/technology/kde
 
 Go to widgets and search for redshift, drag and drop into the tool bar then right click on the 'light bulb' icon to configure
 
------
+----
 
 [OMGUbuntu: 10 things to do after installing ubuntu](http://www.omgubuntu.co.uk/2016/04/10-things-to-do-after-installing-ubuntu-16-04-lts)
