@@ -528,13 +528,20 @@ This may or may not matter in a bash script.
 
 ---
 
+![]http://simgunz.org/wp-content/uploads/2012/10/redshift.png)
+
 ## Install Redshift
+
+> [Redshift Plasmoid](http://simgunz.org/projects/redshift-plasmoid/) provide a graphical configuration interface to redshift and it allows the user to start/stop the redshift daemon. The program automatically retrieves the user coordinates from the KDE settings, permitting redshift to determine the current position of the sun, needed to perform the color regulation.
+
 
 ```
 sudo apt install redshift
 
 ```
 you may also need to [install a widget](http://www.lostsaloon.com/technology/kde-plasma-5-how-to-add-and-remove-a-widget-from-panel-in-kde/). 
+
+![](http://www.lostsaloon.com/wp-content/uploads/kde-widget-list.png)
 
 Go to widgets and search for redshift, drag and drop into the tool bar then right click on the 'light bulb' icon to configure
 
