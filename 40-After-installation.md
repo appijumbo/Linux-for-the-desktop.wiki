@@ -528,7 +528,7 @@ This may or may not matter in a bash script.
 
 ---
 
-![]http://simgunz.org/wp-content/uploads/2012/10/redshift.png)
+![](http://simgunz.org/wp-content/uploads/2012/10/redshift.png)
 
 ## Install Redshift
 
