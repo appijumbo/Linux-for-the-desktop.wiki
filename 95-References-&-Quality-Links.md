@@ -2,12 +2,9 @@
 
 ## Average Linux User
 
-
 ### The Linux Command Line Ultimate Tutorial
 
-
 > series aims to help you to [master the power of the Linux Command Line](https://www.youtube.com/watch?v=px8D72loRVg&list=PLSmXPSsgkZLuJKJhvL1U384aHesbVDekO)
-
   
 
 00 [Why you MUST use the Command Line](https://youtu.be/px8D72loRVg) (MOTIVATION)
@@ -50,13 +47,6 @@
 [Why and How to install the LTS kernel in Arch Linux](https://youtu.be/b-H3jURTgqk)
 
 -----
-
-## tutorialLinux
-
-[Linux basic course](https://www.youtube.com/playlist?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
-(pro grade )
-
-----
 
 ## Steven Gordon
 
@@ -956,4 +946,13 @@ Before graphical user interfaces, computer users interacted with the computer us
 
 * [Unix terminals and shells 5 of 5: ](https://youtu.be/N8kT2XRNEAg)
 
+
+-----
+
+## tutorialLinux
+
+[Linux basic course](https://www.youtube.com/playlist?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK)
+(pro grade )
+
+----
 
