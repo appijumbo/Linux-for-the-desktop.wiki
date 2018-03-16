@@ -376,9 +376,11 @@ This may or may not matter in a bash script.
 
 ---
 
-![](http://simgunz.org/wp-content/uploads/2012/10/redshift.png)
+![](http://jonls.dk/assets/redshift-icon-256.png)
 
 ## Install Redshift
+
+> [Redshift adjusts the color temperature of your screen](http://jonls.dk/redshift/) according to your surroundings. This may help your eyes hurt less if you are working in front of the screen at night. This program is inspired by f.lux (please see this post for the reason why I started this project).
 
 > [Redshift Plasmoid](http://simgunz.org/projects/redshift-plasmoid/) provide a graphical configuration interface to redshift and it allows the user to start/stop the redshift daemon. The program automatically retrieves the user coordinates from the KDE settings, permitting redshift to determine the current position of the sun, needed to perform the color regulation.
 
