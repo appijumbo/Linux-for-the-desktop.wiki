@@ -3,7 +3,9 @@
 ## Average Linux User
 
 
-> The [Linux Command Line Ultimate Tutorial](https://www.youtube.com/watch?v=px8D72loRVg&list=PLSmXPSsgkZLuJKJhvL1U384aHesbVDekO) series aims to help you to master the power of the Linux Command Line.
+The [Linux Command Line Ultimate Tutorial](https://www.youtube.com/watch?v=px8D72loRVg&list=PLSmXPSsgkZLuJKJhvL1U384aHesbVDekO) 
+
+> series aims to help you to master the power of the Linux Command Line
 
   
 00 [Why you MUST use the Command Line](https://youtu.be/px8D72loRVg) (MOTIVATION)
@@ -23,6 +25,29 @@
 07 [Linux Commands: cp, mv, rm](https://youtu.be/UN-RCJeX5gw) (ADVANCED)
 
 08 [Working with Linux commands](https://youtu.be/UN-RCJeX5gw) (HowTo)
+
+
+### Also from Average Linux User
+
+[Encrypt your Hard Drive in Linux](https://youtu.be/ch-wzDyo-wU)
+
+[Linux Mint Installation Guide for Beginners](https://youtu.be/xbQu4QRud6g)
+
+[15 Things To Do First in Linux Mint](https://youtu.be/RXV6FXVL6xI)
+
+[Linux Mint 18 Cinnamon Themes and Icons beyond the default](https://youtu.be/osA-ZEEz6Zw)
+
+[4 Ways to Uninstall Software in Linux Mint](https://youtu.be/VvFySmPKabg)
+
+[Backup and Restore Your Linux System with rsync](https://youtu.be/oS5uH0mzMTg)
+
+[Make a bootable USB drive on any Linux distro](https://youtu.be/rpGgTTFKwiU)
+
+[How to shrink a partition without losing data?](https://youtu.be/ribKSCX85w4)
+
+[Why and How to install the LTS kernel in Arch Linux](https://youtu.be/b-H3jURTgqk)
+
+-----
 
 ----
 
@@ -183,26 +208,6 @@ Tom Lawrence owner of Lawrence Technology Services / PC Pickup : has a computer 
 [How to Create a Bootable Linux USB Drive From Windows 10](https://youtu.be/yS4qZGb0-V4)
 
 ------
-
-## Average Linux User
-
-[Linux Mint Installation Guide for Beginners](https://youtu.be/xbQu4QRud6g)
-
-[15 Things To Do First in Linux Mint](https://youtu.be/RXV6FXVL6xI)
-
-[Linux Mint 18 Cinnamon Themes and Icons beyond the default](https://youtu.be/osA-ZEEz6Zw)
-
-[4 Ways to Uninstall Software in Linux Mint](https://youtu.be/VvFySmPKabg)
-
-[Backup and Restore Your Linux System with rsync](https://youtu.be/oS5uH0mzMTg)
-
-[Make a bootable USB drive on any Linux distro](https://youtu.be/rpGgTTFKwiU)
-
-[How to shrink a partition without losing data?](https://youtu.be/ribKSCX85w4)
-
-[Why and How to install the LTS kernel in Arch Linux](https://youtu.be/b-H3jURTgqk)
-
------
 
 ## LearnLinux.tv 
 
