@@ -144,6 +144,57 @@ npm -v
 
 ```
 
+----
+
+# Rename USB dives
+
+When you install a USB hard disk it will be given a name that isn't human friendly.
+
+To see your disks go to terminal and do a 'list block devicesqq' ie 'lsblk' but since we also want the mount points, acording to 'man lsblk' 
+
+> -f, --fs   Output    info    about    filesystems. This    option    is    equivalent   to -o NAME,FSTYPE,LABEL,UUID,MOUNTPOINT.  
+
+hence 
+```
+$ lsblk -f
+```
+
+This will produce an output of which part could look something like
+
+```
+NAME   FSTYPE  LABEL        UUID                                 MOUNTPOINT
+|
+|
+sdc                                                              
+├─sdc1 vfat    LINUXY       6F8B-C452                            
+├─sdc2 swap    swap         cb645006-5f29-4aa0-a6e7-3b2d562c28c9 
+└─sdc3 ext4                 a381d75a-0232-40fd-85fd-35b75efdf8d8 /media/tomdom/a381e74b-0243-41fe-62
+sde                                                              
+├─sde1 vfat                 181E-38F7                            
+├─sde2 ext4                 fd9b7d11-06f8-460b-b88a-fe1e0965ca5e 
+└─sde3 swap                 78d1d0db-2120-4967-bec3-3ac5904c42d0 
+```
+
+### Long unhelpful mountpoint's
+
+We see that one of our external USB hard disks could do with being given a more useful name than 'a381e74b-0243-41fe-62' 
+
+## To rename via GUI (mostly) method
+
+Install 'KDE Partition Manager' or 'GParted' from your package manger
+
+For Gparted in terminal
+```
+sudo apt update
+sudo apt install gparted
+sudo apt update && upgrade
+
+```
+
+## To rename via terminal
+
+
+
 
 ----
 
