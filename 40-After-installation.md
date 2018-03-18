@@ -13,7 +13,7 @@
 
 * find drivers in search; select driver manager. Select intelmicrocode or other drivers as required
 
-* Check firewall is on
+* Ensure Firewall is on and CUPS on port 631 is enabled. Also id KDE is installed ensure ports 1714 to 1764 enabled.
 
 * Setup desktop theming using possibly previous screen system saves as a guide
 
@@ -108,8 +108,6 @@ For the most part, Chromium is very similar to Chrome and because the licensing 
 * If using SSD; Adjust TRIM from weekly to daily
 
 * If SSD Adjust SWAP
-
-* Ensure Firewall is on and CUPS on port 631 is enabled. Also id KDE is installed ensure ports 1714 to 1764 enabled.
 
 * Add printers
 
