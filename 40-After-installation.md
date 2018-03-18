@@ -190,6 +190,27 @@ sudo apt update && upgrade
 
 [Instructions for Gparted here](https://gparted.org/display-doc.php%3Fname%3Dhelp-manual#gparted-name-partition)
 
+Choose correct hard disk
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/gparted%20choose%20correct%20hard%20disk%202.png)
+
+
+Choose correct partition
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/gparted%20choose%20correct%20partition%203.png)
+
+
+Unmount
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/gparted%20unmount%204.png)
+
+Re-label the partition
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/gparted%20re-label%20filesystem.png)
+
+Apply changes
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/gparted%20Apply%20the%20change%205.png)
 
 
 ## To rename via terminal
@@ -390,7 +411,7 @@ sudo chmod 777 /usr/share/applications
 
 ```
 
-Now click on an empyty desktopand type 'kate' to open up kate text editor
+Now click on an empty desktop and type 'kate' to open up kate text editor
 
 In Kate text editor type
 
