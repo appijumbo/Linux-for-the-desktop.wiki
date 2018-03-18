@@ -267,6 +267,16 @@ for example
 `sudo e2label /dev/sdc3 my_external`
 
 
+### Comparison before and after relabeling using KDE Disk Partition
+
+Before labeling
+
+![]()
+
+After labeling
+
+![]()
+
 ----
 
 # Kbuntu & KDE Plasma Desktop Installation Tips
