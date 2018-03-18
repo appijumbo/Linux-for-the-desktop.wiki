@@ -238,7 +238,7 @@ to unmount the device
 
 for example
 
-`sudo unmount /dev/sdc3`
+`sudo umount /dev/sdc3`
 
 To handle the different types of file systems , FAT16, FAT32, NTFS, ext2, ext3,ext4, JFS, XFS etc
 
