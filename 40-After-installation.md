@@ -177,7 +177,7 @@ sde
 
 ### Long unhelpful mountpoint's
 
-We see that one of our external USB hard disks could do with being given a more useful name than '381e74b-0243-51fe-62' 
+We see for /media/tom our external USB hard disk partition could do with being given a more useful name than '381e74b-0243-51fe-62' 
 
 ## To rename via GUI (mostly) method
 
