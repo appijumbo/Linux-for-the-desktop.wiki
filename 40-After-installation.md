@@ -213,7 +213,58 @@ Apply changes
 
 ## To rename via terminal
 
+The following comes from a more detailed note at the [Ubuntu community called 'Rename USB Devices'](https://help.ubuntu.com/community/RenameUSBDrive) 
 
+Note that for here
+
+<device>  =  your device eg. `/dev/sdc3`
+
+<label>  =  the desired label eg. `my_external`
+
+
+list your mounted devices to find disk your looking for
+
+`mount`
+
+Part of the output might typically look a bit like
+
+```
+/dev/sdc3 on /media/tom/a381e74b-0243-41fe-85fd-35b75efdf8d8 type ext4 (rw,nosuid,nodev,relatime,stripe=8191,data=ordered,uhelper=udisks2)
+
+```
+to unmount the device
+
+`sudo umount <device>`
+
+for example
+
+`sudo unmount /dev/sdc3`
+
+To handle the different types of file systems , FAT16, FAT32, NTFS, ext2, ext3,ext4, JFS, XFS etc
+
+Install the following 
+
+`sudo apt install mtools && ntfsprogs && e2fsprogs && jfsutils && reiserfsprogs && xfsprogs`
+
+But for just ext2/3/4 you just need 
+
+`sudo apt install e2fsprogs`
+
+To check the current label
+
+`sudo e2label <device>`
+
+for example
+
+`sudo e2label /dev/sdc3`
+
+and to change the label
+
+`sudo e2label <device> <label>`
+
+for example 
+
+`sudo e2label /dev/sdc3 my_external`
 
 
 ----
