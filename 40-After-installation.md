@@ -271,11 +271,11 @@ for example
 
 Before labeling
 
-![]()
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/KDE%20disk%20partion%20before%20changing%20label%201.png)
 
 After labeling
 
-![]()
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/KDE%20disk%20partion%20after%20changing%20label%201.png)
 
 ----
 
