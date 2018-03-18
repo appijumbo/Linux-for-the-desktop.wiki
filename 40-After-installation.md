@@ -168,7 +168,7 @@ NAME   FSTYPE  LABEL        UUID                                 MOUNTPOINT
 sdc                                                              
 ├─sdc1 vfat    LINUXY       6A8A-C350                            
 ├─sdc2 swap    swap         cb645006-5f39-4ab0-b6e7-3b2446ec28c9 
-└─sdc3 ext4                 a381d75a-0212-40fd-85fd-35b75efdf8d8 /media/tom/a381e74b-0243-41fe-62
+└─sdc3 ext4                 a381e74b-0243-41fe-85fd-35b75efdf8d8 /media/tom/a381e74b-0243-51fe-62
 sde                                                              
 ├─sde1 vfat                 181E-38F7                            
 ├─sde2 ext4                 fd9b7d11-06f8-460b-b88a-ff1e0965cc3e 
