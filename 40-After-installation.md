@@ -188,6 +188,10 @@ sudo apt update && upgrade
 
 ```
 
+[Instructions for Gparted here](https://gparted.org/display-doc.php%3Fname%3Dhelp-manual#gparted-name-partition)
+
+
+
 ## To rename via terminal
 
 
