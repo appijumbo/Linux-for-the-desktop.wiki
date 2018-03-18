@@ -150,11 +150,8 @@ npm -v
 
 When you install a USB hard disk it will be given a name that isn't human friendly.
 
-To see your disks go to terminal and do a 'list block devicesqq' ie 'lsblk' but since we also want the mount points, acording to 'man lsblk' 
+To see your disks go to terminal and do a 'list block device' ie 'lsblk' but since we also want the mount points, we need the -f option too hence 
 
-> -f, --fs   Output    info    about    filesystems. This    option    is    equivalent   to -o NAME,FSTYPE,LABEL,UUID,MOUNTPOINT.  
-
-hence 
 ```
 $ lsblk -f
 ```
