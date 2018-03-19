@@ -23,7 +23,7 @@
 
 To install from terminal
 
-`sudo apt-get install gufw`
+`sudo apt install gufw`
 
 * Ensure Firewall is on
 
