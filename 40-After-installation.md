@@ -13,7 +13,33 @@
 
 * find drivers in search; select driver manager. Select intelmicrocode or other drivers as required
 
-* Ensure Firewall is on and CUPS on port 631 is enabled. Also id KDE is installed ensure ports 1714 to 1764 enabled.
+----
+
+## Install [Gufw (Graphical Uncomplicated Firewall)](http://gufw.org/)
+
+<a href=https://help.ubuntu.com/community/Gufw>
+<img src="https://help.ubuntu.com/community/Gufw?action=AttachFile&do=get&target=disabled.png" width="400" alt="Graphical uncomplicated firewall documentation">
+</a>
+
+To install from terminal
+
+`sudo apt-get install gufw`
+
+* Ensure Firewall is on
+
+<a href=https://help.ubuntu.com/community/Gufw>
+<img src="https://help.ubuntu.com/community/Gufw?action=AttachFile&do=get&target=enabled.png" width="400" alt="Graphical uncomplicated firewall documentation">
+</a>
+
+> To configure the firewall, we add rules. Simply click the Add button and a new window will pop up. For details about this implementation, see the UFW page. Rules can be configured for TCP and UDP ports, and UFW has some preconfigured programs/services to make setting up rules for them easy.
+
+* Printer (CUPS) - ensure port 631 is enabled. 
+
+* KDE Connect - ensure ports 1714 to 1764 enabled.
+
+
+
+----
 
 * Setup desktop theming using possibly previous screen system saves as a guide
 
