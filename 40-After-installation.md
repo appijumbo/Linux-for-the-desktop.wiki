@@ -161,7 +161,7 @@ The MS fonts should now be installed
 
 Add local dictionary eg English-GB 
 
-Note: If you just need just the [English GB dictionary (dict-en-20180301.oxt) click here for shortcut to it](https://extensions.libreoffice.org/extensions/english-dictionaries/2018-03.01/@@download/file/dict-en-20180301.oxt) then skip to setup on LibreOffice
+Note: If you just need just the [English GB dictionary click here](https://extensions.libreoffice.org/extensions/english-dictionaries/2018-03.01/@@download/file/dict-en-20180301.oxt) then skip to setup on LibreOffice
 
 Set spell checker to correct language variant
 
