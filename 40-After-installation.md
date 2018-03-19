@@ -37,7 +37,7 @@ This is how we configure the Gufw, this is important because its often the reaso
 
 Click the 'rules' button and the Gufw should look like
 
-![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe)
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/gufw%20no%20rules.png)
 
 * For printers (CUPS) - ensure port 631 is enabled
 
