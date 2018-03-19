@@ -49,9 +49,9 @@ A basic Gufw rule setup might look like
 
 ----
 
-## Uncomplicated Firewall (Ufw)- the terminal only version
+## Uncomplicated Firewall (Ufw) - the terminal only version
 
-** For advanced users only! **
+**For advanced users only!**
 
 [Ubuntu firewall setup dvice](https://wiki.ubuntu.com/UncomplicatedFirewall?action=show&redirect=UbuntuFirewall)
 
