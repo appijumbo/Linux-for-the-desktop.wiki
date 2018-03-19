@@ -53,7 +53,7 @@ A basic Gufw rule setup might look like
 
 **For advanced users only!**
 
-[Ubuntu firewall setup dvice](https://wiki.ubuntu.com/UncomplicatedFirewall?action=show&redirect=UbuntuFirewall)
+[Ubuntu firewall setup](https://wiki.ubuntu.com/UncomplicatedFirewall?action=show&redirect=UbuntuFirewall)
 
 [Ubuntu Community Ufw advice](https://help.ubuntu.com/community/UFW)
 
