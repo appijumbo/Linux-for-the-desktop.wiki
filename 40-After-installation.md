@@ -134,11 +134,20 @@ For the most part, Chromium is very similar to Chrome and because the licensing 
 
 * Add ppas for software including LibreOffice, Kdenlive etc
 
-* To LibreOffice add
+---
+
+## LibreOffice 
+
+### Install MS fonts
+
+`sudo apt-get install ttf-mscorefonts-installer`
+
+
      * MS fonts
      * local disctionary
      * Set spellchecker to correct language varient
      * themes like Breeze to libreOffice
+----
 
 * Install GIMP 2.8 gimp-plugin-registry from linux mint, set spell check to UK
 
