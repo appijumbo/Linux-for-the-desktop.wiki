@@ -142,6 +142,15 @@ For the most part, Chromium is very similar to Chrome and because the licensing 
 
 `sudo apt-get install ttf-mscorefonts-installer`
 
+You will asked if you agree to the EULA. Click right arrow key '>' to highlight the ' <ok> ' and 'enter'
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/MS%20fonts%20EULA%20-%20right%20shift%20and%20enter%20to%20OK.png)
+
+Noe left arrow key '<' to highlight '<yes>' 'enter' then to agree.
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/MS%20Eula%20-%20left%20shift%20and%20enter%20to%20agree.png)
+
+The MS fonts should now be installed
 
      * MS fonts
      * local disctionary
