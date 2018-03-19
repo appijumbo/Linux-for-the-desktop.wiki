@@ -157,16 +157,14 @@ Now left arrow key '<' to highlight '<yes>' 'enter' then to agree
 
 The MS fonts should now be installed
 
-## Dictionary setup
+### Set correct language to LibreOffice
 
 Add local dictionary eg English-GB 
-
-
 
 Set spell checker to correct language variant
 
 
-## Themes
+### Add themes to LibreOffice
 
 Install themes like Breeze to LibreOffice
 
