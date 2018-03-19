@@ -161,6 +161,8 @@ The MS fonts should now be installed
 
 Add local dictionary eg English-GB 
 
+Note: If you just need just the [English GB dictionary (dict-en-20180301.oxt) click here for shortcut to it](https://extensions.libreoffice.org/extensions/english-dictionaries/2018-03.01/@@download/file/dict-en-20180301.oxt) then skip to setup on LibreOffice
+
 Set spell checker to correct language variant
 
 ![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/extensions.png)
@@ -175,7 +177,7 @@ Set spell checker to correct language variant
 
 ![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/extensions%20website%206.png)
 
-If you need just the [English GB dictionary (dict-en-20180301.oxt) click here for shortcut to it](https://extensions.libreoffice.org/extensions/english-dictionaries/2018-03.01/@@download/file/dict-en-20180301.oxt)
+Now you can install the English GB dictionary for example
 
 ![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/lo%20-%20tools-%20extension%20manager%20-%20click%20add.png)
 
