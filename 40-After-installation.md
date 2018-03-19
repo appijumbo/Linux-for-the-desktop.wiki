@@ -163,6 +163,24 @@ Add local dictionary eg English-GB
 
 Set spell checker to correct language variant
 
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/extensions.png)
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/extensions%20website%202.png)
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/extensions%20website%203.png)
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/extensions%20website%204.png)
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/extensions%20website%205.png)
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/extensions%20website%206.png)
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/lo%20-%20tools-%20extension%20manager%20-%20click%20add.png)
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/lo%20-%20tools-%20extension%20manager%20-%20click%20add%20-%20select%20for%20example%20dict-en-20180301_oxt%20from%20Dowloads%20-%20click%20add%20-%20and%20restart%20.png)
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/set%20langauge%20to%20correct%20dictionary%202%20-%20LO%20tools%20-%20options-%20langauges.png)
+
 
 ### Add themes to LibreOffice
 
