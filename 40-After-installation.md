@@ -142,7 +142,7 @@ For the most part, Chromium is very similar to Chrome and because the licensing 
 
 `sudo apt-get install ttf-mscorefonts-installer`
 
-You will asked if you agree to the EULA. Click right arrow key '>' to highlight the ' <ok> ' and 'enter'
+You will asked if you agree to the EULA. Click right arrow key '>' to highlight the '<ok> ' and 'enter'
 
 ![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/MS%20fonts%20EULA%20-%20right%20shift%20and%20enter%20to%20OK.png)
 
@@ -152,10 +152,9 @@ Noe left arrow key '<' to highlight '<yes>' 'enter' then to agree.
 
 The MS fonts should now be installed
 
-     * MS fonts
-     * local disctionary
-     * Set spellchecker to correct language varient
-     * themes like Breeze to libreOffice
+     * local dictionary
+     * Set spell checker to correct language variant
+     * themes like Breeze to LibreOffice
 ----
 
 * Install GIMP 2.8 gimp-plugin-registry from linux mint, set spell check to UK
