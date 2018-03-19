@@ -33,11 +33,13 @@ To install from terminal
 
 > To configure the firewall, we add rules. Simply click the Add button and a new window will pop up. For details about this implementation, see the UFW page. Rules can be configured for TCP and UDP ports, and UFW has some preconfigured programs/services to make setting up rules for them easy.
 
-* Printer (CUPS) - ensure port 631 is enabled. 
+* Printer (CUPS) - ensure port 631 is enabled
 
-* KDE Connect - ensure ports 1714 to 1764 enabled.
+* KDE Connect - ensure ports 1714 to 1764 enabled
 
+A basic Gufw rule setup might look like
 
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/gufw%20rules.png)
 
 ----
 
