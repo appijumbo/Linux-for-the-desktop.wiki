@@ -31,15 +31,32 @@ To install from terminal
 <img src="https://help.ubuntu.com/community/Gufw?action=AttachFile&do=get&target=enabled.png" width="400" alt="Graphical uncomplicated firewall documentation">
 </a>
 
-> To configure the firewall, we add rules. Simply click the Add button and a new window will pop up. For details about this implementation, see the UFW page. Rules can be configured for TCP and UDP ports, and UFW has some preconfigured programs/services to make setting up rules for them easy.
+### Apply Rules to the Gufw
 
-* Printer (CUPS) - ensure port 631 is enabled
+This is how we configure the Gufw, this is important because its often the reason why some programs or a printer for example, may appear not to work properly.
+
+Click the 'rules' button and the Gufw should look like
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe)
+
+* For printers (CUPS) - ensure port 631 is enabled
 
 * KDE Connect - ensure ports 1714 to 1764 enabled
 
 A basic Gufw rule setup might look like
 
 ![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/gufw%20rules.png)
+
+----
+
+## Uncomplicated Firewall (Ufw)- the terminal only version
+
+** For advanced users only! **
+
+[Ubuntu firewall setup dvice](https://wiki.ubuntu.com/UncomplicatedFirewall?action=show&redirect=UbuntuFirewall)
+
+[Ubuntu Community Ufw advice](https://help.ubuntu.com/community/UFW)
+
 
 ----
 
