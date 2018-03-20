@@ -100,8 +100,6 @@ Tick the block requests box
 ![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/setting%20notifications%20---%20about:preferences%23privacy%20---%20permissions%20--%20notifications%20---%20settings%20--%20block%20new%20requests.png)
 
 
-
-
    1. Get rid of the down arrows next to the folder icons in the bookmarks toolbar 
       
       * Navigate to your home directory and enable hidden files.
@@ -111,16 +109,12 @@ Tick the block requests box
         (mwad0hks.default, or similar, will be your profile folder) 
 
       * Next create a text file in the chrome directory and paste this once:
-```
-        @namespace url("http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul");
-        #personal-bookmarks .bookmark-item[container] > .toolbarbutton-menu-dropmarker { display:none !important; }
-```
+
+        `@namespace url("http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul");`
+
+         `#personal-bookmarks .bookmark-item[container] > .toolbarbutton-menu-dropmarker { display:none !important; }`
+
       * Save the file as userChrome.css and restart Firefox 
-
-
-
-
-
 
     
    2. When you press the Backspace button, the web page should go to the previous page 
