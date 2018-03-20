@@ -62,6 +62,9 @@ A basic Gufw rule setup might look like
 
 * Setup desktop theming using possibly previous screen system saves as a guide
 
+----
+## Firefox
+
 * Setup bookmarks, tabs and for Firefox
 
 * Install extensions into Firefox including 
@@ -72,9 +75,30 @@ A basic Gufw rule setup might look like
 
   * dictionaries/ language packs
 
-* Ensure Firefox spellchecker set to your language (default is English US) 
+## Ensure Firefox spellchecker set to your language (default is English US) 
 
-* Tweak Firefox
+ * Add dictionaries/ language packs
+
+## Tweak Firefox
+
+### Turn off push notifications
+
+In Firefox search bar enter `about:preferences#privacy`
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/setting%20notifications%20---%20about:preferences%23privacy.png)
+
+Click on permissions and notifications
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/setting%20notifications%20---%20about:preferences%23privacy%20---%20permissions%20--%20notifications.png)
+
+Click on settings
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/setting%20notifications%20---%20about:preferences%23privacy%20---%20permissions%20--%20notifications%20---%20settings.png)
+
+Tick the 'block requests' box
+
+![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/setting%20notifications%20---%20about:preferences%23privacy%20---%20permissions%20--%20notifications%20---%20settings%20--%20block%20new%20requests.png)
+
 
     1. Get rid of the down arrows next to the folder icons in the bookmarks toolbar 
       
