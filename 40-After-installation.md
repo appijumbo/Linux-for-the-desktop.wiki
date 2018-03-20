@@ -140,7 +140,11 @@ For the most part, Chromium is very similar to Chrome and because the licensing 
 
 ### Install MS fonts
 
-`sudo apt-get install ttf-mscorefonts-installer`
+```
+sudo apt-get install ttf-mscorefonts-installer`
+sudo add-apt-repository ppa:libreoffice/ppa
+sudo apt-get update
+```
 
 
 You will asked if you agree to the EULA. 
