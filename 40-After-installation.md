@@ -107,10 +107,10 @@ Tick the 'block requests' box
       * Then go to /home/user/.mozilla/firefox/mwad0hks.default/chrome/ (mwad0hks.default, or similar, will be your profile folder) 
 
       * Next create a text file in the chrome directory and paste this once: 
-        ``` @namespace url("http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul");```
+        ` @namespace url("http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul");`
 
 
-        ``` #personal-bookmarks .bookmark-item[container] > .toolbarbutton-menu-dropmarker { display:none !important; } ``` 
+        ` #personal-bookmarks .bookmark-item[container] > .toolbarbutton-menu-dropmarker { display:none !important; } `
 
       * Save the file as userChrome.css and restart Firefox 
 
