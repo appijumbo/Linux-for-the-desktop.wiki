@@ -188,6 +188,27 @@ Now left arrow key '<' to highlight '<yes>' 'enter' then to agree
 
 The MS fonts should now be installed
 
+
+### Add Google Fonts
+
+1. Go to [Google Font site](https://fonts.google.com/). 
+2. Choose your desired font
+3. Click the Add to Collection button next to your favourite font
+4. Now download the collection of fonts you made
+5. Unzip the font file
+6. Go to your fonts directory and create a folder for the downloaded font:
+7. Creat a folder for your font eg. googlefonts
+```
+cd /usr/share/fonts/truetype/
+sudo mkdir googlefonts
+
+```
+Move the content of the zip file to the newly created folder:
+
+`sudo mv ~/Escritorio/Font_file.ttf ./`
+
+
+
 ### Set correct language to LibreOffice
 
 Add local dictionary eg English-GB 
@@ -215,7 +236,6 @@ Now you can install the English GB dictionary for example
 ![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/lo%20-%20tools-%20extension%20manager%20-%20click%20add%20-%20select%20for%20example%20dict-en-20180301_oxt%20from%20Dowloads%20-%20click%20add%20-%20and%20restart%20.png)
 
 ![](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/set%20langauge%20to%20correct%20dictionary%202%20-%20LO%20tools%20-%20options-%20langauges.png)
-
 
 ### Add themes to LibreOffice
 
