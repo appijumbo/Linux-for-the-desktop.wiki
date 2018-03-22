@@ -1297,6 +1297,8 @@ Making someone do something that seems normal and plausible, that is in fact a c
 
 There are many cyber scams, just have a look at the videos on [getsafeonline](https://www.getsafeonline.org/video/)
 
+Take [the Fraud Defence Test](https://frauddefencetest.com/ ). The test, developed by City of London Police and built with funding from the Home Office’s Police Innovation Fund, takes just a couple of minutes and is designed to help you understand how you could become a victim of fraud in relation to your circumstances and knowledge of fraud. 
+
 Popular ones include [Vishing scams](https://player.vimeo.com/video/98717583?title=0&byline=0&portrait=0) where bogus fake calls from a bank or police or other authority will cause you to react.
 
 Likewise [computer Support Scams](https://player.vimeo.com/video/98717584?title=0&byline=0&portrait=0) where criminals will pose as being from a telephone supplier or computer company like Microsoft and give you 'free' advice. Again you may feel emotional urged to react and follow instructions.
@@ -1304,6 +1306,19 @@ Likewise [computer Support Scams](https://player.vimeo.com/video/98717584?title=
 <a href="https://youtu.be/Lk32qxiHK0M"><img src="https://i.ytimg.com/vi/Lk32qxiHK0M/hqdefault.jpg" width="400" alt="scamming attack using phone"></a>
 
 **Play video an listen to a typical Wi-Fi router social engineering attack**
+
+A scam caller trying to break into my Wi-Fi using social engineering techniques. He claimed to be from the UK's BT on 0121 835 5932 . Be careful folks! These fraudsters 'spoof' the number they're calling from so if you dial 1471 you might see a fictitious number that masks the real destination. They may also offer you a call-back number to confirm the legitimacy of their call. [BT Scams](https://btplc.com/Inclusion/ProductsAndServices/Scams/index.htm) have several tips of which two are:-
+
+Don’t make it easy for fraudsters, be wary who you give your personal information to and how be careful what you say about yourself on social media set your privacy settings keep your media profiles, such as Facebook and LinkedIn to a minimum (your name) and don’t post your address or date of birth be very cautious about giving out personal information on the phone to people you don’t know make sure nobody can look over your shoulder when banking, shopping or doing online transactions. 
+
+Be suspicious of unsolicited phone calls or emails Fraudsters are increasingly targeting people over the telephone, posing as bank staff, police officers and other officials including BT employees to extract personal and financial information. 
+
+Often the fraudster will claim there has been fraud on your account and that you need to take action. Your bank, the police or BT will never: ask for your 4-digit card PIN or your online banking password ask you to transfer money to a new account for fraud reasons ask for your payment card details over email or Live Chat send someone to your home to collect your cash, PIN, payment card or cheque book if you are a victim of fraud 
+
+
+[An example of how bad it can be from Mobile PC Rescue](http://www.mobilepcrescue.co.uk/new-scam-from-people-pretending-to-be-from-b-t-etc/) "My customer was asked to fill in an ONLINE form that asked for name/address/phone number etc and then Payment details, yes, they wanted paying of course, and the SMALL fee as the scumbag put it was just £100 – so they steal all your bank details, passwords etc then they want you to pay for the privilege! The phone number used was 01763242594 and 01763242595 ..... BT, VIRGIN, Microsoft etc will NEVER phone you to tell you your computer has a virus or is running slow! Simply HANG UP! Do not be a statistic that funds terrorism and global hacking networks that use YOUR hard earned cash for criminal/war activity." 
+
+Report any attempted scamming in the UK to [Action Fraud](https://www.actionfraud.police.uk/report_fraud) or phone 0300 123 2040
 
 
 Another favourite is a [public Wi-Fi sting](https://www.getsafeonline.org/video/), where when you believe your logging into a social media site like Facebook your in fact logging into a fake copy of Facebook, so your private account details are then accessible and that gives the criminals a way in to other accounts too.
