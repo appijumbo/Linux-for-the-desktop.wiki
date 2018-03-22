@@ -198,15 +198,16 @@ The MS fonts should now be installed
 5. Unzip the font file
 6. Go to your fonts directory and create a folder for the downloaded font:
 7. Creat a folder for your font eg. googlefonts
+
 ```
 cd /usr/share/fonts/truetype/
 sudo mkdir googlefonts
-
 ```
 Move the content of the zip file to the newly created folder:
 
-`sudo mv ~/Escritorio/Font_file.ttf ./`
-
+```
+sudo mv ~/Escritorio/Font_file.ttf ./
+```
 
 
 ### Set correct language to LibreOffice
