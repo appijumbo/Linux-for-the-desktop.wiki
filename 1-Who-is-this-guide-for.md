@@ -1,5 +1,3 @@
-This guide is mainly intended for people coming from Window to Linux and in particular Linux Mint or Ubuntu MATE.
+This guide is a guide to Linux on the desktop in particular Linux Mint, Ubuntu MATE and KDE Plasma desktop based desktop operating systems such as Neon or Kubuntu.
 
-However it may also be useful for those already on Linux Mint or other Ubuntu based distribution that need a one stop resource to installing from scratch.
-
-It is called a 'recipe' because just like a food recipe it can be adapted to suit the 'flavour' of the readers needs but at the same time provides some structure. It is not by any means considered to be 'perfect' or ideal, but a pragmatic series of steps that can be followed and built upon.
+It is a continuous work in progress and sections will alter over time.
