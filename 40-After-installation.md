@@ -57,14 +57,32 @@ A basic Gufw rule setup might look like
 
 [Ubuntu Community Ufw advice](https://help.ubuntu.com/community/UFW)
 
-To use [KDE connect you need to open ports](https://community.kde.org/KDEConnect) 1717 to 17164 
+For [CUPS]() port 631 and for [KDE connect ports 1717 to 1764](https://community.kde.org/KDEConnect) 
+
+
+Install the 'uncomplicated firewall' (ufw) on your system by opening a terminal windows and enter:
+
+`Sudo apt-get install ufw gufw`
+
+enabe the ufw and open ports as you desire
 
 ```
+sudo ufw enable
+
+sudo ufw allow 631/tcp
 sudo ufw allow 1714:1764/udp
 sudo ufw allow 1714:1764/tcp
 sudo ufw reload
 
 ```
+To disable the ufw
+
+`sudo ufw disable`
+
+and to see its current status
+
+`sudo ufw status`
+
 ----
 
 * Setup desktop theming using possibly previous screen system saves as a guide
