@@ -83,6 +83,20 @@ and to see its current status
 
 `sudo ufw status`
 
+This will produce a table looking something like
+
+```
+Status: active
+
+To                         Action      From
+--                         ------      ----
+631                        ALLOW       Anywhere                  
+1764                       ALLOW       1714                      
+631 (v6)                   ALLOW       Anywhere (v6)             
+1764 (v6)                  ALLOW       1714 (v6)    
+
+```
+
 ----
 
 * Setup desktop theming using possibly previous screen system saves as a guide
