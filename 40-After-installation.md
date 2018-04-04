@@ -861,5 +861,32 @@ you may also need to [install a widget](http://www.lostsaloon.com/technology/kde
 Go to widgets and search for redshift, drag and drop into the tool bar then right click on the 'light bulb' icon to configure
 
 ----
+## Install [Signal](https://signal.org/)
+
+![Signal open source messenger app](https://signal.org/)
+
+For Debian based Linux desktops like Mint or Ubuntu
+
+```
+curl -s https://updates.signal.org/desktop/apt/keys.asc | sudo apt-key add -
+echo "deb [arch=amd64] https://updates.signal.org/desktop/apt xenial main" | sudo tee -a /etc/apt/sources.list.d/signal-xenial.list
+sudo apt update && sudo apt install signal-desktop
+
+```
+
+  * curl -s
+Download from this URL in silent mode ie. don't show progress meter or error messages. 
+
+  * apt-key 
+Then authenticate the package downloaded using apt-key which uses the OpenPGP format, to become a trusted package.
+
+  * tee -a
+Finally pass this 'trusted package' result to the terminal as well as also append it to  /etc/apt/sources.list.d/signal-xenial.list
+
+
+
+
+
+----
 
 [OMGUbuntu: 10 things to do after installing ubuntu](http://www.omgubuntu.co.uk/2016/04/10-things-to-do-after-installing-ubuntu-16-04-lts)
