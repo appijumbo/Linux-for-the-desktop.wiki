@@ -867,13 +867,13 @@ Go to widgets and search for redshift, drag and drop into the tool bar then righ
 <img src="https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/Signal%20Home.png" alt="signal messenger open source app" width="800px">
 </a>
 
-For Debian based Linux desktops like Mint or Ubuntu
+First install Signal on your phone as you would any other app. It is available for Android and iOS. You will have to register your phone number.
+
+Next install Signal on your desktop. For Debian based Linux desktops like Mint or Ubuntu
 
 ```
 curl -s https://updates.signal.org/desktop/apt/keys.asc | sudo apt-key add -
 echo "deb [arch=amd64] https://updates.signal.org/desktop/apt xenial main" | sudo tee -a /etc/apt/sources.list.d/signal-xenial.list
-sudo apt update && sudo apt install signal-desktop
-
 ```
 
   * curl -s  : Download from this URL in silent mode ie. don't show progress meter or error messages. 
@@ -882,7 +882,16 @@ sudo apt update && sudo apt install signal-desktop
 
   * tee -a  :  Finally pass this 'trusted package' result to the terminal as well as also append it to  /etc/apt/sources.list.d/signal-xenial.list
 
+Assuming authentication successful
+```
+sudo apt update && sudo apt install signal-desktop
 
+``` 
+Signal will now install.
+
+Start-up Signal as you would any other app, first time it will look to link to your phone
+
+![Signal desktop wants to link to signal on your phone](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/Signal%20-%20link%20to%20phone.png)
 
 
 
