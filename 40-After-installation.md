@@ -893,7 +893,15 @@ Start-up Signal as you would any other app, first time it will look to link to y
 
 ![Signal desktop wants to link to signal on your phone](https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/Signal%20-%20link%20to%20phone.png)
 
+On your phone 
 
+1. Tap on signal app
+2. tap on the 'three dots' for the menu
+3. tap on settings
+4. tap on 'Linked devices'
+5. tap on ' + ' sign
+6. Carefully align box to image of the desktop black and white code; you should be about 30cm / 1ft from the screen. After a few seconds it should say its linked.
+click the 'tick' sign to confirm
 
 ----
 
