@@ -863,7 +863,9 @@ Go to widgets and search for redshift, drag and drop into the tool bar then righ
 ----
 ## Install [Signal](https://signal.org/)
 
-![Signal open source messenger app](https://signal.org/)
+<a href="https://signal.org/">
+<img src="https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/Signal%20Home.png" alt="signal messenger open source app" width="400px">
+</a>
 
 For Debian based Linux desktops like Mint or Ubuntu
 
@@ -874,14 +876,11 @@ sudo apt update && sudo apt install signal-desktop
 
 ```
 
-  * curl -s
-Download from this URL in silent mode ie. don't show progress meter or error messages. 
+  * curl -s  : Download from this URL in silent mode ie. don't show progress meter or error messages. 
 
-  * apt-key 
-Then authenticate the package downloaded using apt-key which uses the OpenPGP format, to become a trusted package.
+  * apt-key  : Then authenticate the package downloaded using apt-key which uses the OpenPGP format, to become a trusted package.
 
-  * tee -a
-Finally pass this 'trusted package' result to the terminal as well as also append it to  /etc/apt/sources.list.d/signal-xenial.list
+  * tee -a  :  Finally pass this 'trusted package' result to the terminal as well as also append it to  /etc/apt/sources.list.d/signal-xenial.list
 
 
 
