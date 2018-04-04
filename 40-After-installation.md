@@ -864,7 +864,7 @@ Go to widgets and search for redshift, drag and drop into the tool bar then righ
 ## Install [Signal](https://signal.org/)
 
 <a href="https://signal.org/">
-<img src="https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/Signal%20Home.png" alt="signal messenger open source app" width="400px">
+<img src="https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/Signal%20Home.png" alt="signal messenger open source app" width="600px">
 </a>
 
 For Debian based Linux desktops like Mint or Ubuntu
