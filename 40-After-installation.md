@@ -901,7 +901,7 @@ On your phone
 4. tap on 'Linked devices'
 5. tap on ' + ' sign
 6. Carefully align box to image of the desktop black and white code; you should be about 30cm / 1ft from the screen. After a few seconds it should say its linked.
-click the 'tick' sign to confirm
+7. tap on the 'tick' sign to confirm
 
 ----
 
