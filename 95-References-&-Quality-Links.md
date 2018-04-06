@@ -25,7 +25,7 @@
 
 -----
 
-## [Keith (Keifer) Hunniford](https://blur.bz/)
+## Keith (Keifer) Hunniford
 
 A [Professional Linux based photographer](http://www.keiferhunnifordphotography.com) based in Denver USA. 
 
