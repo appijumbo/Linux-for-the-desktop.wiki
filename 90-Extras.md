@@ -46,6 +46,15 @@ YouTube resources
 
 > This is not a comprehensive list by any means, but this should give you a jumpstart on some of the common Linux commands. Bookmark this article for your future reference
 
+### [Archive under Linux tar, gz, bz2, zip](https://www.thomas-krenn.com/en/wiki/Archive_under_Linux_(tar,_gz,_bz2,_zip))
+
+> On Linux-based operating systems, different archive formats are available. This article shows a list of the most common archive formats and the their parameters.
+
+* tar
+* gz, bzw. gzip
+* bz2, bzw. bzip2
+* zip
+
 
 ## Using bash scripts
 
