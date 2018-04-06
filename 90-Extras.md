@@ -40,7 +40,11 @@ YouTube resources
 
 ### Professional level Command line
 
+## [50 Most Frequently Used UNIX / Linux Commands -With Examples](https://www.thegeekstuff.com/2010/11/50-linux-commands/)
 
+> This article provides practical examples for 50 most frequently used commands in Linux / UNIX.
+
+> This is not a comprehensive list by any means, but this should give you a jumpstart on some of the common Linux commands. Bookmark this article for your future reference
 
 
 ## Using bash scripts
