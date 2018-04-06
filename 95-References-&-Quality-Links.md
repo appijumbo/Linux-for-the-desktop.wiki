@@ -21,6 +21,18 @@
 
 [Why and How to install the LTS kernel in Arch Linux](https://youtu.be/b-H3jURTgqk)
 
+
+
+-----
+
+## [Keith (Keifer) Hunniford](https://blur.bz/)
+
+A [Professional Linux based photographer](http://www.keiferhunnifordphotography.com) based in Denver USA. 
+
+[Ubuntu Linux (or OSX) folder structure and scripts for photographers](https://blur.bz/)
+
+> I'm a tech guy and a photographer, and as a long time Ubuntu Linux user I have over the years built some workflow scripts, and practices that make importing and organizing files a breeze.
+
 -----
 
 ## Steven Gordon
