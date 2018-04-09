@@ -40,13 +40,33 @@ YouTube resources
 
 ### Professional level Command line
 
-### [50 Most Frequently Used Linux Commands with examples](https://www.thegeekstuff.com/2010/11/50-linux-commands/)
+
+#### [cheat.sh](http://cheat.sh/)
+
+<a href="http://cheat.sh/">
+<img src="https://github.com/appijumbo/linux_mint_and_Ubuntu_MATE_installation_recipe/blob/master/cheat_sh.png" alt="cheat sheet website image" width="400">
+</a>
+
+To show a cheat sheet:
+
+`$ curl cheat.sh/command`
+
+To find a cheat sheet (details in /:help):
+
+`$ curl cheat.sh/~keyword`
+
+To post a cheat sheet (details in /:post):
+
+`$ curl -F 'newcmd=<-' cheat.sh`
+
+
+#### [50 Most Frequently Used Linux Commands with examples](https://www.thegeekstuff.com/2010/11/50-linux-commands/)
 
 > This article provides practical examples for 50 most frequently used commands in Linux / UNIX.
 
 > This is not a comprehensive list by any means, but this should give you a jumpstart on some of the common Linux commands. Bookmark this article for your future reference
 
-### [Archive under Linux tar, gz, bz2, zip](https://www.thomas-krenn.com/en/wiki/Archive_under_Linux_(tar,_gz,_bz2,_zip))
+#### [Archive under Linux tar, gz, bz2, zip](https://www.thomas-krenn.com/en/wiki/Archive_under_Linux_(tar,_gz,_bz2,_zip))
 
 > On Linux-based operating systems, different archive formats are available. This article shows a list of the most common archive formats and the their parameters.
 
