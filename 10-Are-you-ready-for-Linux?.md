@@ -35,7 +35,7 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
 * [SimpleNote](https://simplenote.com/)
 
-  Note-taking application with markdown support, it can be accessed via most web browsers ans well as via an app
+  Note-taking application with markdown support, it can be accessed via most web browsers as well as via an app
 
 * [QOwnNotes](https://www.qownnotes.org/)
 
