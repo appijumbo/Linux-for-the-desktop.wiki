@@ -33,6 +33,16 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
   2D animation software designed to be relatively simple to use
 
+* [SimpleNote](https://simplenote.com/)
+
+  Note-taking application with markdown support, it can be accessed via most web browsers ans well as via an app
+
+* [QOwnNotes](https://www.qownnotes.org/)
+
+  Note-taking application, its a free open source (GPL) plain-text notepad with markdown support and todo list manager
+  for GNU/Linux, MacOS and Windows, that (optionally) works together with the notes application of ownCloud or
+  Nextcloud.
+
 * [Thunderbird](https://www.mozilla.org/en-US/thunderbird/) 
 
   A reliable email client. This can be [themed in Linux to look more modern.](http://www.omgubuntu.co.uk/2017/04/a-modern-thunderbird-theme-font)
