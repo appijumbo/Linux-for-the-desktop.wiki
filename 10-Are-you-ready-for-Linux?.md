@@ -63,9 +63,9 @@ There are many free and open source software (FOSS) apps available for Windows, 
  
   "The 100% fresh, free-range, ethical browser"
 
-* [Quipzilla / Falkon](https://qupzilla.com/)
+* [Falkon](https://www.falkon.org/)
 
-  A simple web browser, uses Googles browser engine. Recently re-named Falkon
+  Falkon is a KDE web browser, previously known as QupZilla. It aims to be a lightweight web browser available through all major platforms but Falkon has grown into a feature-rich browser.
 
 * [Chromium](https://www.chromium.org/getting-involved/download-chromium)
 
