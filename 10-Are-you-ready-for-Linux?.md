@@ -49,8 +49,7 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
 * [Telegram](https://telegram.org/) 
 
-  Messenger app like WhatsApp but advert free as well as free to use.
-
+  Telegram is a messaging app with a focus on speed and security, it’s super-fast, simple and free. You can send messages, photos, videos and files, create groups for up to 100,000 people or channels for broadcasting to unlimited audiences with end-to-end encrypted voice calls.
 
 * [Signal](https://signal.org/) 
 
