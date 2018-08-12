@@ -49,17 +49,21 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
 * [Telegram](https://telegram.org/) 
 
-  Telegram is a messaging app with a focus on speed and security, it’s super-fast, simple and free. You can send messages, photos, videos and files, create groups for up to 100,000 people or channels for broadcasting to unlimited audiences with end-to-end encrypted voice calls.
+  Telegram is a messaging app with a focus on speed and security, it’s super-fast, simple and free. You can send messages, photos, videos and files, create groups for up to 100,000 people or channels for broadcasting to unlimited audiences with end-to-end encrypted voice calls. 
+
+Telegram is has many technology groups for example the [Ubuntu podcast Telegram group](https://telegram.me/joinchat/AVKyxj5X3dPTT98ME3U06Q) And is more popular with users interested in financial features, though WhatsApp now has an active user base of [900m, compared to Telegram’s 62m](http://www.businessofapps.com/data/telegram-statistics/).
 
 * [Signal](https://signal.org/) 
 
-  Signal is is a messaging app for for desktop and mobile to send files, voice notes, images and videos, and make one-to-one voice and video calls.
+  Signal is is a messaging app for for desktop and mobile to send files, voice notes, images and videos, and make one-to-one voice and video calls. It has been considered to be more secure than Telegram by some security experts.
 
-  The non-profit Signal Foundation was launched with an initial funding of $50 million from one of the founders of WhatsApp.
+  The non-profit Signal Foundation was launched with an initial funding of $50 million from one of the founders of WhatsApp. It is very similar to WhatsApp, but there is no commercial 'pressure'. The only downside is that you have to register your mobile number on a US server unless you set up your own signal server platform.
+
+IT is the [preferred messenger app for some technology users](https://medium.freecodecamp.org/why-i-asked-my-friends-to-stop-using-whatsapp-and-telegram-e93346b3c1f0) switching off WhatsApp which will become more commercial focused in the coming years, as its [start charging businesses](https://www.reuters.com/article/us-facebook-whatsapp/whatsapp-to-start-charging-business-users-idUSKBN1KM5I0) for sending marketing and customer service messages. 
 
 * [Ring](https://ring.cx/)
 
-  A messaging app app for desktop and mobile that is both open source and uses a distributed network which respects users' confidentiality that, unlike Signal or Telegram, does not having any centralized servers. 
+  A messaging app app for desktop and mobile that is both open source and uses a distributed network which respects users' confidentiality that, unlike Signal or Telegram, does not having any centralized servers. As of 2018 it's perhaps not quite as developed as Signal or Telegram but may ultimately prove to be the most secure and reliable way given its distributed nature. 
 
   It can be used as a telephone, teleconferencing , media sharing, or a text messenger tool
 
