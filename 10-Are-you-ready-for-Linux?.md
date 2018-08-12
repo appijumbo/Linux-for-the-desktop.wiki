@@ -53,13 +53,13 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
 * [Signal](https://signal.org/) 
 
-  Signal is is a messaging app for Android and iOS with a desktop version is also available for Linux, Windows, and macOS to send files, voice notes, images and videos, and make one-to-one voice and video calls.
+  Signal is is a messaging app for for desktop and mobile to send files, voice notes, images and videos, and make one-to-one voice and video calls.
 
   The non-profit Signal Foundation was launched with an initial funding of $50 million from one of the founders of WhatsApp.
 
 * [Ring](https://ring.cx/)
 
-  A communication app for desktop and mobile that is both open source and uses a distributed network which respects users' confidentiality that, unlike Signal or Telegram, does not having any centralized servers. 
+  A messaging app app for desktop and mobile that is both open source and uses a distributed network which respects users' confidentiality that, unlike Signal or Telegram, does not having any centralized servers. 
 
   It can be used as a telephone, teleconferencing , media sharing, or a text messenger tool
 
