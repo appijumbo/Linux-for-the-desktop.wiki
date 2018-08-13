@@ -63,9 +63,7 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
 * [Ring](https://ring.cx/)
 
-  A messaging app app for desktop and mobile that is both open source and uses a distributed network which respects users' confidentiality that, unlike Signal or Telegram, does not having any centralized servers. As of 2018 it's perhaps not quite as developed as Signal or Telegram but may ultimately prove to be the most secure and reliable way given its distributed nature. 
-
-  It can be used as a telephone, teleconferencing , media sharing, or a text messenger tool
+  A messaging app for desktop and mobile, seen as a open source rival to Skype or Google hangouts, it uses a distributed network which respects users confidentiality that, unlike Signal or Telegram, does not having any centralised servers. It may ultimately prove to be the most secure and reliable way given its distributed nature as there is no need to register personal data with a third party.
 
 * [Audacity](http://www.audacityteam.org/) 
 
