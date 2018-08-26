@@ -25,6 +25,11 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
   An open source note taking and to-do application with synchronisation capabilities (akin to Evernote)
 
+* [Tomboy](https://wiki.gnome.org/Apps/Tomboy) 
+
+  Tomboy is a simple note-taking application for Linux, Unix, Windows, and Mac OS X, easy to use but with potential to help you organize the ideas and information you deal with every day.
+
+
 * [Blender](https://www.blender.org/) 
 
   A very powerful professional grade 2D and 3D creation tool used to make Hollywood cartoons, edit videos, create games and even model astrophysics!
