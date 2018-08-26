@@ -196,7 +196,11 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
 * [FreeCAD](https://www.freecadweb.org/)
 
-  3D modelling tool
+  3D modeller made primarily to design real-life objects of any size with parametric modelling. This allows easy modification of a design through its history and changing its parameters. 
+
+* [LibreCAD](https://librecad.org/)
+
+  3D modelling CAD tool for Windows, Apple and Linux. Support and documentation via a community of users, contributors and developers.
 
 * [SugarCRM](https://www.sugarcrm.com/download)
 
