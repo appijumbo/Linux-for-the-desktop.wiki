@@ -138,6 +138,10 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
   Video editor with a Mac FCPX look and feel
 
+* [Natron](https://natrongithub.github.io/)
+
+  Open-source video compositor for visual effects and motion graphics industry
+
 * [OBS](https://obsproject.com/)
 
   excellent for video recording and live streaming
