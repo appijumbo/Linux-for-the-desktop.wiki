@@ -226,6 +226,16 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
   Video to DVD converter. It will transform various formats of video to a DVD Player (Linux only)
 
+* [Kstars](https://edu.kde.org/kstars/)
+
+  A cross-platform Astronomy Software. It provides an accurate graphical simulation of the night sky, from any location on Earth, at any date and time. The display includes up to 100 million stars, 13,000 deep-sky objects,all 8 planets, the Sun and Moon, and thousands of comets, asteroids, supernovae, and satellites. For students and teachers
+
+A [review of Kstars](https://www.linuxjournal.com/content/astronomy-kde-0) said " Although several options are available for doing astronomy from the desktop, if you're already using the KDE environment, you definitely should look at KStars. It has all of the usual features that you will need, and it's tightly integrated to the KDE environment of applications. Visit https://edu.kde.org/kstars for more information." by Joey Bernard
+
+
+***
+
+
 Changing from Windows to Linux means **there will be some programs you may be use to using that simply don't exist for Linux.** But there are **many apps that don't exist in Windows** such as [Darktable](http://www.darktable.org/about/features/) or [Flowblade](http://jliljebl.github.io/flowblade/) and some that do often work better in Linux eg [Kdenlive](https://kdenlive.org/), [Krita](https://krita.org/en/).
 
 If you find you really need to use Windows based software checkout ["How do I run Windows software on Linux?"](https://opensource.com/article/17/8/windows-software-linux) an excellent article that gives the basics on how to do this. 
