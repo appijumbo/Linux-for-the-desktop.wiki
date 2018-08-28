@@ -232,6 +232,28 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
 A [review of Kstars](https://www.linuxjournal.com/content/astronomy-kde-0) said " Although several options are available for doing astronomy from the desktop, if you're already using the KDE environment, you definitely should look at KStars. It has all of the usual features that you will need, and it's tightly integrated to the KDE environment of applications. Visit https://edu.kde.org/kstars for more information." by Joey Bernard
 
+* [The KDE applications](https://www.kde.org/applications/)
+
+  KDE has created a myriad of applications for desktop Linux that are free and open source. The quality of these apps ranges from very basic to extremely high professional grade. You have try out and see if it suits your needs.
+
+[Education](https://www.kde.org/applications/education/) : pronunciation trainer, memory enhancement game,frontend to mathematical software, educational suite, graph calculator, periodic table of elements,
+letter order game, exercise fractions, geography trainer, hangman game, interactive geometry, Japanese reference/study tool, alphabet tool, mathematical function plotter, data viewer, desktop planetarium, touch typing tutor, educational programming environment, flash card trainer, scientific data plotter, virtual globe, music education software, vocabulary trainer, graph theory, interactive physical simulator
+
+[Games](https://www.kde.org/applications/games/) : There's around 42 games of the simple 2d/ traditional variety from Space-invader-likes, to Yahtzee-like, card games and table style games like Mah Jongg and chess.
+
+[Graphics](https://www.kde.org/applications/graphics/): Photo management, image viewer, photo album, digital painting and drawing, screen capture, cross Stitch Pattern Editor [yes stitching as in clothes!], document viewer, image Scanning, screenshot capture
+
+[Internet](https://www.kde.org/applications/internet/): feed Reader, micro-blogging, FTP client download Manager, mail client, network monitor, IRC client, instant messenger, remote desktop client, bitTorrent client, wireless Lan manager
+
+[Multimedia](https://www.kde.org/applications/multimedia/): audio Player, video Player, music Player, disk Burning, media player, CD ripper, video editor,sound mixer,media player, sound editor, CD player
+
+[Office](https://www.kde.org/applications/office/): Flowchart & Diagram Editing, contact manager, currency converter and calculator,database Creator, LaTeX Frontend, personal finance manager,personal organizer, project Management, spreadsheet, money management, presentation, collection manager, word Processor
+
+[System](https://www.kde.org/applications/system/) : If you use a KDE plasma desktop you will already have many of these apps pre-installed with plasma. But you can install and run them on other non-KDE distros too. They include software management, file manager, menu updating tool, partition editor, view disk usage, info center, help center, kiosk framework admin, terminal, desktop sharing, system monitor, system Log viewer, wallet management tool, drop-down Terminal
+
+[Utilities](https://www.kde.org/applications/utilities/) : archiving, disk statistics, personal alarm scheduler, text editor, backup program, scientific calculator, character selector, find files/folders, loppy formatter, encryption tool, screen magnifier, popup notes, stopwatch, system Cleaner, TODO Management Application 
+
+[Development](https://www.kde.org/applications/development/) : For software creators - CVS frontend, KDE Template Generator, profiler Frontend, IDE, HTML image map editor, Qt designer UI file viewer, computer-aided translation system, UML Modeller
 
 ***
 
