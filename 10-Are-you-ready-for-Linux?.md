@@ -74,6 +74,57 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
   For recording and editing and converting audio
 
+
+* [KXStudio](http://kxstudio.linuxaudio.org/) 
+   
+   KXStudio is a collection of applications and plugins for professional audio production
+
+
+* [Linux Sampler](http://www.linuxsampler.org/about.html) 
+
+  An open source pure software audio sampler with high stability, efficiency and very low latency, providing professional grade features
+
+
+* [Fluidsynth](http://www.fluidsynth.org/) 
+
+  a real-time software synthesizer that has reached widespread distribution
+
+
+* [Qsynth](https://qsynth.sourceforge.io/qsynth-index.html) 
+
+  A GUI front-end for fluidsynth
+
+
+* [Amsynth](http://amsynth.github.io/) 
+
+  Analog Modelling Synthesizer
+
+
+* [terminatorx](https://terminatorx.org/about/) 
+
+  A real-time audio synthesizer that allows “scratching” on digitally sampled audio data
+
+
+* [terminatorx](https://terminatorx.org/about/) 
+
+  A real-time audio synthesizer that allows “scratching” on digitally sampled audio data
+
+
+* [Bristol](http://bristol.sourceforge.net/index.html) 
+
+  Bristol is an emulation package for a number of different 'classic' audio synthesisers
+
+
+* [Cecilia](http://ajaxsoundstudio.com/software/cecilia/) 
+
+  Cecilia is an audio signal processing environment aimed at sound designers
+
+
+* [JACK](http://jackaudio.org/faq/about.html) 
+
+  JACK lets you to take the audio output of one piece of software and send it to another, very handy if you need to record the sound of a game for instance.
+
+
 * [SmPlayer](http://www.smplayer.info/en/info)
 
   Plays all audio and video formats with support for Chromecast
