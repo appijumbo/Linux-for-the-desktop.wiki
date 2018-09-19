@@ -194,7 +194,7 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
 * [OBS](https://obsproject.com/)
 
-  excellent for video recording and live streaming
+  excellent for recording a video live stream or a the video and sounds from your desktop
 
 * [Handbrake](https://handbrake.fr/)
 
