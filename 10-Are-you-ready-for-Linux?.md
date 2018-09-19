@@ -86,17 +86,17 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
 * [Fluidsynth](http://www.fluidsynth.org/) 
 
-  a real-time software synthesizer that has reached widespread distribution
+  a real-time audio synthesizer that has reached widespread distribution
 
 
 * [Qsynth](https://qsynth.sourceforge.io/qsynth-index.html) 
 
-  A GUI front-end for fluidsynth
+  A graphical front-end for fluidsynth
 
 
 * [Amsynth](http://amsynth.github.io/) 
 
-  Analog Modelling Synthesizer
+  An analog audio modelling synthesizer
 
 
 * [terminatorx](https://terminatorx.org/about/) 
