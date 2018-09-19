@@ -108,16 +108,21 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
   Bristol is an emulation package for a number of different 'classic' audio synthesisers
 
-
 * [Cecilia](http://ajaxsoundstudio.com/software/cecilia/) 
 
   Cecilia is an audio signal processing environment aimed at sound designers
-
 
 * [JACK](http://jackaudio.org/faq/about.html) 
 
   JACK lets you to take the audio output of one piece of software and send it to another, very handy if you need to record the sound of a game for instance.
 
+* [Frinika](http://www.frinika.com/)
+
+  Music creation tool
+
+* [LMMS](https://lmms.io/)
+
+  Music creation tool
 
 * [SmPlayer](http://www.smplayer.info/en/info)
 
@@ -226,14 +231,6 @@ There are many free and open source software (FOSS) apps available for Windows, 
 * [Skrooge](https://skrooge.org/)
 
   Personal finance software, money management
-
-* [Frinika](http://www.frinika.com/)
-
-  Music creation tool
-
-* [LMMS](https://lmms.io/)
-
-  Music creation tool
 
 * [KNIME](https://www.knime.com/downloads)
 
