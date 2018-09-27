@@ -226,7 +226,7 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
 * [Invoice Ninja](https://www.invoiceninja.com/)
 
-  For freelancers & small-businesses providing invoicing, quotations, proposals, time-tracking, project management. Free option include 100 clients & unlimited invoices & quotes, four professional invoice & quotation templates; brand Invoices with your company logo; auto-billing & recurring invoices; and much much more. Paid pro plan is (as of 2018 $8/month).
+  For freelancers & small-businesses providing invoicing, quotations, proposals, time-tracking, project management. Free option include 100 clients & unlimited invoices & quotes, 4 professional invoice & quotation templates; brand Invoices with your company logo; auto-billing & recurring invoices; and much much more. Paid pro plan is (as of 2018 $8/month).
 
 * [HomeBank](http://homebank.free.fr/en/index.php)
 
