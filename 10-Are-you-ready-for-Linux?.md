@@ -178,7 +178,7 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
 * [DisplayCAL](https://displaycal.net/)
 
-  Used by professional photographers an open Source Display Calibration and Characterization with a focus on accuracy and versatility and "may be the most accurate and versatile ICC compatible display profiling solution available anywhere"
+  Used by professional photographers an open source display calibration and characterization with a focus on accuracy and versatility and "may be the most accurate and versatile ICC compatible display profiling solution available anywhere"
 
 * [Krita](https://krita.org/en/)
 
