@@ -226,7 +226,7 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
 * [Invoice Ninja](https://www.invoiceninja.com/)
 
-  For freelancers & small-businesses providing invoicing, quotations, proposals, time-tracking, project management. Open-source allowing users to self-host on their own servers. As a small business tech company we build and refine the tools our Users request week to week. 
+  For freelancers & small-businesses providing invoicing, quotations, proposals, time-tracking, project management. Open-source allowing users to self-host on their own servers.
 Free option include 100 Clients & Unlimited Invoices & Quotes, four professional invoice & quotation templates; brand Invoices with your Company Logo; auto-billing & recurring invoices; and much much more.
 Paid pro plan is (as of 2018 $8/month).
 
