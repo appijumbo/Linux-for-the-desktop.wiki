@@ -174,9 +174,17 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
 * [Rapid Photo Downloader](https://www.damonlynch.net/rapid/)
 
-  Used by professional photographers and written by a photographer, its aims to be the best photo and video downloader for the Linux Desktop.
+  Used by professional photographers and written by a photographer, its aims to be the best photo and video downloader for the Linux Desktop. Generates meaningful, user configurable file and folder names; downloads photos and videos from multiple devices simultaneously; backs up photos and videos as they are downloaded and much more
 
-* [Krita](https://krita.org/en/)  
+* [DisplayCAL](https://displaycal.net/)
+
+  Used by professional photographers an open Source Display Calibration and Characterization with a focus on accuracy and versatility and "may be the most accurate and versatile ICC compatible display profiling solution available anywhere"
+
+* [Krita](https://krita.org/en/)
+
+  Digital painting program, very popular with professional artists
+
+* [Krita](https://krita.org/en/)
 
   Digital painting program, very popular with professional artists
 
@@ -212,9 +220,15 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
   Personal and small-business financial-accounting software
 
-* [TurboCash](http://www.turbocashuk.com/index.html)
+* [GnuCash](http://www.gnucash.org/)
 
-  Powerful, flexible small business accounting software
+  Personal and small-business financial-accounting software
+
+* [Invoice Ninja](https://www.invoiceninja.com/)
+
+  For freelancers & small-businesses providing invoicing, quotations, proposals, time-tracking, project management. Open-source allowing users to self-host on their own servers. As a small business tech company we build and refine the tools our Users request week to week. 
+Free option include 100 Clients & Unlimited Invoices & Quotes, four professional invoice & quotation templates; brand Invoices with your Company Logo; auto-billing & recurring invoices; and much much more.
+Paid pro plan is (as of 2018 $8/month).
 
 * [HomeBank](http://homebank.free.fr/en/index.php)
 
