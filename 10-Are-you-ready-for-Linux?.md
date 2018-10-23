@@ -508,6 +508,30 @@ Prolific Linux YouTuber Joe Collins has produced many videos and articles on Lin
 
 He starts with Windows 7 and then discusses the features of Linux and specifically Linux Mint and how they relate to typical Windows users.
 
+
+### [Elementary OS](https://elementary.io/)
+
+Probably the most aesthetically pleasing and well thought out UX for desktop Linux, based on an Ubuntu core. Elementary OS is very different from many other Linux desktops because of how its put together and funded (there is a company at its core just making Elementary), it emerged through a lot of hard work and polish as a a very unique distribution with a clear focus. They develop a lot of there own apps, or take open source apps and 'polish' them to improve the user experience. even the  keep naming conventions is kept simple with the Mail app called 'mail' and the file manager 'files' etc.
+
+Though its free and open source software, they operate on a 'pay what you want' basis. Bottom line, if you get long term value out of the software you are expected to contribute to support the growth of the community as they are heavily reliant on such contributions from users to keep improving it.
+
+The lead developers have earned respect in the Linux desktop community having made contributions to both Ubuntu official with Canonical and Pop_OS with System 76 (also based on Ubuntu)
+
+> elementary OS is made up of two main parts: the “desktop” which includes the core user experience, look and feel, and system pieces; and the apps that come with the OS out of the box. elementary OS 5 Juno includes major updates across several of these core apps.
+
+> AppCenter is our built-in app store where users can download free and paid apps that are purpose-built for elementary OS.
+
+> **Our goal is a sustainable open source ecosystem of quality apps that people love.**
+
+See the [full 31minute review of Elementary OS refinements](https://medium.com/elementaryos/elementary-os-5-juno-is-here-471dfdedc7b3) and improved developer platform by one of Elementary OS developers Cassidy James Blaed at Medium
+
+AppCenter is our built-in app store where users can download free and paid apps that are purpose-built for elementary OS. With AppCenter we’re doing things a bit differently from our competitors. First, every single app in AppCenter is open source because we firmly believe in the world-changing power of freely-licensed code and open source software. Second, all paid apps are offered with a developer-provided suggested price, but are ultimately pay-what-you-want. Users choose what to pay — if anything at all — when they download paid apps.
+
+<a href="https://elementary.io/"><img src="https://elementary.io/images/screenshots/desktop.jpg" width="800" alt="Elementary OS"></a>
+
+
+
+
 ## Just want to know which Linux version to pick ? If your _completely unsure_ , just pick [Linux Mint Cinnamon](http://blog.linuxmint.com/?p=3289) for now.
 
 -----
