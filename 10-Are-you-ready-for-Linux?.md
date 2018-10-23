@@ -529,7 +529,7 @@ The lead developers have earned respect in the Linux desktop community having ma
 
 See the [full 31minute review of Elementary OS refinements](https://medium.com/elementaryos/elementary-os-5-juno-is-here-471dfdedc7b3) and improved developer platform by one of Elementary OS developers Cassidy James Blaed at Medium
 
-AppCenter is our built-in app store where users can download free and paid apps that are purpose-built for elementary OS. With AppCenter we’re doing things a bit differently from our competitors. First, every single app in AppCenter is open source because we firmly believe in the world-changing power of freely-licensed code and open source software. Second, all paid apps are offered with a developer-provided suggested price, but are ultimately pay-what-you-want. Users choose what to pay — if anything at all — when they download paid apps.
+> AppCenter is our built-in app store where users can download free and paid apps that are purpose-built for elementary OS. With AppCenter we’re doing things a bit differently from our competitors. First, every single app in AppCenter is open source because we firmly believe in the world-changing power of freely-licensed code and open source software. Second, all paid apps are offered with a developer-provided suggested price, but are ultimately pay-what-you-want. Users choose what to pay — if anything at all — when they download paid apps.
 
 
 ### [Pop_OS](https://system76.com/pop)
