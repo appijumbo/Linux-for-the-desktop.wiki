@@ -511,6 +511,10 @@ He starts with Windows 7 and then discusses the features of Linux and specifical
 
 ### [Elementary OS](https://elementary.io/)
 
+
+<a href="https://elementary.io/"><img src="https://elementary.io/images/screenshots/desktop.jpg" width="800" alt="Elementary OS"></a>
+
+
 Probably the most aesthetically pleasing and well thought out UX for desktop Linux, based on an Ubuntu core. Elementary OS is very different from many other Linux desktops because of how its put together and funded (there is a company at its core just making Elementary), it emerged through a lot of hard work and polish as a a very unique distribution with a clear focus. They develop a lot of there own apps, or take open source apps and 'polish' them to improve the user experience. even the  keep naming conventions is kept simple with the Mail app called 'mail' and the file manager 'files' etc.
 
 Though its free and open source software, they operate on a 'pay what you want' basis. Bottom line, if you get long term value out of the software you are expected to contribute to support the growth of the community as they are heavily reliant on such contributions from users to keep improving it.
@@ -527,9 +531,26 @@ See the [full 31minute review of Elementary OS refinements](https://medium.com/e
 
 AppCenter is our built-in app store where users can download free and paid apps that are purpose-built for elementary OS. With AppCenter we’re doing things a bit differently from our competitors. First, every single app in AppCenter is open source because we firmly believe in the world-changing power of freely-licensed code and open source software. Second, all paid apps are offered with a developer-provided suggested price, but are ultimately pay-what-you-want. Users choose what to pay — if anything at all — when they download paid apps.
 
-<a href="https://elementary.io/"><img src="https://elementary.io/images/screenshots/desktop.jpg" width="800" alt="Elementary OS"></a>
+
+### [Pop_OS](https://system76.com/pop)
+
+<a href="https://system76.com/pop"><img src="https://distrowatch.com/images/cgfjoewdlbc/popos.png" width="800" alt="Pop_OS"></a>
+
+  Based on Ubuntu core, this distribution is produced by developers at System76, the Linux desktop and Laptop suppliers and now manufacturers. Its desktop is based on Gnome but is tweaked and 'polished' to give high aesthetics and usability for the typical user.
+
+> We believe the computer and operating system are the most powerful and versatile tools ever created. We’re building an OS for the software developer, maker, and computer science professional who uses their computer as a tool to discover and create
 
 
+Typical user types System76 targets for Pop_OS include:
+
+* Block-chain and Crypto Development, Gaming, Drones
+* Machine Learning
+* Development, Gaming, Design
+* Development, DevOps, Browsing, Pentesting
+* Java / Python Development
+* C / C++ Development
+
+but of course a regular non-technical user can also use it!
 
 
 ## Just want to know which Linux version to pick ? If your _completely unsure_ , just pick [Linux Mint Cinnamon](http://blog.linuxmint.com/?p=3289) for now.
