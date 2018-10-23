@@ -218,7 +218,7 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
    Godot is a free and open-source multi-platform 2D and 3D open source game engine
 
-* [Perrtube](https://joinpeertube.org/en/#getting-started)
+* [Peertube](https://joinpeertube.org/en/#getting-started)
 
   Plays videos like Youtube but unlike Youtube is not a single centralized controlled platform, paid for by ads and data leakage, (as YouTube, Dailymotion or Vimeo can be), but a software that brings together many PeerTube installations of the PeerTube software in whats known as a a 'federation'. Peertube allows you to watch videos and if several people are watching the same video at the same time, they download small pieces of the video from your server, but also from the devices of other people who are watching the same video in the same time. 
 
