@@ -515,7 +515,7 @@ He starts with Windows 7 and then discusses the features of Linux and specifical
 <a href="https://elementary.io/"><img src="https://elementary.io/images/screenshots/desktop.jpg" width="800" alt="Elementary OS"></a>
 
 
-Probably the most aesthetically pleasing and well thought out UX for desktop Linux, based on an Ubuntu core. Elementary OS is very different from many other Linux desktops because of how its put together and funded (there is a company at its core just making Elementary), it emerged through a lot of hard work and polish as a a very unique distribution with a clear focus. They develop a lot of there own apps, or take open source apps and 'polish' them to improve the user experience. even the  keep naming conventions is kept simple with the Mail app called 'mail' and the file manager 'files' etc.
+Probably the most aesthetically pleasing and well thought out UX for desktop Linux, based on an Ubuntu core. Elementary OS is very different from many other Linux desktops because of how its put together and funded (there is a company at its core just making Elementary), it emerged through a lot of hard work and polish as a a very unique distribution with a clear focus. They develop a lot of there own apps, or take open source apps and 'polish' them to improve the user experience. Even the naming conventions are kept simple with the Mail app called 'Mail', the file manager 'Files' and photo app called 'Photos' etc.
 
 Though its free and open source software, they operate on a 'pay what you want' basis. Bottom line, if you get long term value out of the software you are expected to contribute to support the growth of the community as they are heavily reliant on such contributions from users to keep improving it.
 
