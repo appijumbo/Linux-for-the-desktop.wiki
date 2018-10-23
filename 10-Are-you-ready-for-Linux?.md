@@ -47,6 +47,11 @@ There are many free and open source software (FOSS) apps available for Windows, 
   for GNU/Linux, MacOS and Windows, that (optionally) works together with the notes application of ownCloud or
   Nextcloud.
 
+* [Turtlapp](https://turtlapp.com/)
+
+  Turtl lets you take notes, bookmark websites, and store documents for sensitive projects. From sharing passwords with your coworkers to tracking research on an article you're writing, Turtl keeps it all safe from everyone but you and those you share with. 
+
+
 * [Thunderbird](https://www.mozilla.org/en-US/thunderbird/) 
 
   A reliable email client. This can be [themed in Linux to look more modern.](http://www.omgubuntu.co.uk/2017/04/a-modern-thunderbird-theme-font)
@@ -120,6 +125,10 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
   Music creation tool
 
+* [Musescore](https://musescore.org/en)
+
+  Create, play and print beautiful sheet music
+
 * [LMMS](https://lmms.io/)
 
   Music creation tool
@@ -184,9 +193,6 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
   Digital painting program, very popular with professional artists
 
-* [Krita](https://krita.org/en/)
-
-  Digital painting program, very popular with professional artists
 
 * [Kdenlive](https://kdenlive.org/) 
 
@@ -210,11 +216,12 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
 * [Godot Engine](https://godotengine.org/)
 
-  a multi-platform 2D and 3D open source game engine
+   Godot is a free and open-source multi-platform 2D and 3D open source game engine
 
-* [Musescore](https://musescore.org/en)
+* [Perrtube](https://joinpeertube.org/en/#getting-started)
 
-  Create, play and print beautiful sheet music
+  Plays videos like Youtube but unlike Youtube is not a single centralized controlled platform, paid for by ads and data leakage, (as YouTube, Dailymotion or Vimeo can be), but a software that brings together many PeerTube installations of the PeerTube software in whats known as a a 'federation'. Peertube allows you to watch videos and if several people are watching the same video at the same time, they download small pieces of the video from your server, but also from the devices of other people who are watching the same video in the same time. 
+
 
 * [GnuCash](http://www.gnucash.org/)
 
@@ -280,7 +287,7 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
   A cross-platform Astronomy Software. It provides an accurate graphical simulation of the night sky, from any location on Earth, at any date and time. The display includes up to 100 million stars, 13,000 deep-sky objects,all 8 planets, the Sun and Moon, and thousands of comets, asteroids, supernovae, and satellites. For students and teachers
 
-A [review of Kstars](https://www.linuxjournal.com/content/astronomy-kde-0) said " Although several options are available for doing astronomy from the desktop, if you're already using the KDE environment, you definitely should look at KStars. It has all of the usual features that you will need, and it's tightly integrated to the KDE environment of applications. Visit https://edu.kde.org/kstars for more information." by Joey Bernard
+  A [review of Kstars](https://www.linuxjournal.com/content/astronomy-kde-0) said " Although several options are available for doing astronomy from the desktop, if you're already using the KDE environment, you definitely should look at KStars. It has all of the usual features that you will need, and it's tightly integrated to the KDE environment of applications. Visit https://edu.kde.org/kstars for more information." by Joey Bernard
 
 * [The KDE applications](https://www.kde.org/applications/)
 
