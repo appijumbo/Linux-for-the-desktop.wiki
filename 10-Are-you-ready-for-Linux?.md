@@ -174,7 +174,7 @@ There are many free and open source software (FOSS) apps available for Windows, 
   Photopea web based photo editor, though it's code is *NOT* free and open source the website is no financial cost to use with support for PSD, XCF and Sketch files. They do plan to offer an offline version for paying users.
 The conversion from Photoshop to Gimp's xcf is particularity valuable to Linux users should Gimp's built in one doesn't satisfy. 
 
-Note: Though not a comfortable fit into this list of generally Foss tools community and ethos, Photopea may be the only pragmatic alternative for a select type of user presently thus is included here
+  Note: Though not a comfortable fit into this list of generally Foss tools community and ethos, Photopea may be the only pragmatic alternative for a select type of user presently thus is included here
 
 * [Darktable](http://www.darktable.org/)  
 
