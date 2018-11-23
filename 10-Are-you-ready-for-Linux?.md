@@ -55,11 +55,11 @@ Its NOT FOSS and there is no free version. The basic version is around $89 USD a
 
 * [PDFsam Basic ](https://pdfsam.org/download-pdfsam-basic/)
 
-  Split, merge, rotate, mix and extract pages from PDF files with PDFsam Basic, free and open source, at home or at work. Your PDF documents stay private on your computer, no need to upload them to a third party service. Typically Available from your Linux repository.
+  Split, merge, rotate, mix and extract pages from PDF files with PDFSam Basic, free and open source, at home or at work. Your PDF documents stay private on your computer, no need to upload them to a third party service. Typically Available from your Linux repository.
 
- PDFSam Basic is Foss but there are also a 'Enhanced' version. PDFSam Enhanced PDFsam Enhanced is a professional PDF editor to convert, review, fill forms, OCR, sign, secure and edit PDF files and is $59 to $129 USD (as of Nov 2018) though they are not an Open Source license.
+  PDFSam Basic is Foss but there are also a 'Enhanced' version. PDFsam Enhanced is a professional PDF editor to convert, review, fill forms, OCR, sign, secure and edit PDF files and is $59 to $129 USD (as of Nov 2018) though they are not an Open Source license.
 
- PDFSam Enhanced does however give a few parts away for free, the 'View and Create modules to read any PDF file and convert to PDF from Word, Excel, PowerPoint and many other file formats. You can download [PDFSam Enhanced here](https://pdfsam.org/download-pdfsam-enhanced/)
+  PDFSam Enhanced does however give a few parts away for free, the 'View and Create modules to read any PDF file and convert to PDF from Word, Excel, PowerPoint and many other file formats. You can download [PDFSam Enhanced here](https://pdfsam.org/download-pdfsam-enhanced/)
 
 * [Krop](https://www.xxxx)
 
