@@ -37,6 +37,34 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
   2D animation software designed to be relatively simple to use
 
+* [Master PDF editor](https://code-industry.net/free-pdf-editor/)
+
+  Master PDF Editor is the optimal solution for editing PDF files in Linux.
+It enables you to create, edit, view, encrypt, sign and print interactive PDF documents.
+Master PDF is NOT FOSS, but you can download a minimal version for free, or buy a paid pro-version for around $70 USD for 1 licence.
+
+* [PDF Studio 2018](https://www.qoppa.com/pdfstudio/)
+
+  An easy to use, full-featured PDF editing software that is a reliable alternative to Adobe Acrobat and provides all PDF functions needed at a fraction of the cost. PDF Studio maintains full compatibility with the PDF Standard.
+Its NOT FOSS and there is no free version. The basic version is around $89 USD as of 2018.
+
+
+* [PDF Mix Tool](https://www.xxxx)
+
+  A simple and lightweight application that allows you to split, merge, rotate and mix PDF files and is available as a [Snap](https://snapcraft.io/pdfmixtool as well as the traditional Linux repository.
+
+* [PDFsam Basic ](https://pdfsam.org/download-pdfsam-basic/)
+
+  Split, merge, rotate, mix and extract pages from PDF files with PDFsam Basic, free and open source, at home or at work. Your PDF documents stay private on your computer, no need to upload them to a third party service. Typically Available from your Linux repository. 
+
+* [Krop](https://www.xxxx)
+
+  krop is a simple graphical tool to crop the pages of PDF files. It's unique feature is its ability to automatically split pages into sub-pages to fit the limited screen size of devices such as eReaders. This is particularly useful, if your eReader does not support convenient scrolling. Typically available in the your Linux repository its also available as a [snap](https://snapcraft.io/krop)
+
+* [PDF-Shuffler ](https://snapcraft.io/pdfmixtool)
+
+  PDF Mix Tool is a simple and lightweight application that allows you to split, merge, rotate and mix PDF files. Written by Marco Scarpetta it's also available as a [snap](https://snapcraft.io/pdfmixtool)
+
 * [SimpleNote](https://simplenote.com/)
 
   Note-taking application with markdown support, it can be accessed via most web browsers as well as via an app
