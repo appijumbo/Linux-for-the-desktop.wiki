@@ -41,7 +41,9 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
   Master PDF Editor is the optimal solution for editing PDF files in Linux.
 It enables you to create, edit, view, encrypt, sign and print interactive PDF documents.
-Master PDF is NOT FOSS, but you can download a minimal version for free, or buy a paid pro-version for around $70 USD for 1 licence.
+Master PDF is NOT FOSS, but you can download a minimal version for free.
+
+  The a paid Master PDF [pro-version](https://code-industry.net/free-pdf-editor/) for around $70 USD for 1 licence, include Edit PDF text and images, Create PDF Form, Optimize PDFs, "Paste to Multiple Pages", Add/Edit Document Action, Manage Document JavaScript ,Page Properties options,digital signature, Add Headers and Footers, Watermarks, Backgrounds 256 bit AES encryption
 
 * [PDF Studio 2018](https://www.qoppa.com/pdfstudio/)
 
