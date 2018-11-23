@@ -59,7 +59,7 @@ Its NOT FOSS and there is no free version. The basic version is around $89 USD a
 
   PDFsam Basic is Foss but there are also a 'Enhanced' version. PDFsam Enhanced is a professional PDF editor to convert, review, fill forms, OCR, sign, secure and edit PDF files and is $59 to $129 USD (as of Nov 2018) though they are not an Open Source license.
 
-  PDFsam Enhanced does however give a few parts away for free, the 'View and Create modules to read any PDF file and convert to PDF from Word, Excel, PowerPoint and many other file formats. You can download [PDFSam Enhanced here](https://pdfsam.org/download-pdfsam-enhanced/)
+  PDFsam Enhanced does however give a few parts away for free, the 'View and Create' modules to read any PDF file and convert to PDF from Word, Excel, PowerPoint and many other file formats. You can download [PDFSam Enhanced here](https://pdfsam.org/download-pdfsam-enhanced/)
 
 * [Krop](https://www.xxxx)
 
