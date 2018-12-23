@@ -194,15 +194,15 @@ Its NOT FOSS and there is no free version. The basic version is around $89 USD a
 
 * [Buttercup](https://buttercup.pw/)
 
-  Password manager designed to help manage your credentials using very strong encryption to protect your sensitive details under a single master password. Free to download and use and is available for Windows, Mac and Linux. Use it alongside the browser extension and mobile app for a completely portable experience.
+  Password manager: to manage your credentials using very strong encryption to protect your sensitive details under a single master password. Free to download and use and is available for Windows, Mac and Linux. Use it alongside the browser extension and mobile app for a completely portable experience.
 
   [Discussion about Buttercup](https://changelog.com/podcast/325)
 
 * [Bitwarden](https://bitwarden.com/)
   
-  Password manager designed to help manage your credentials using very strong encryption. Provides an "easiest and safest way for individuals, teams, and business organizations to store, share, and sync sensitive data." 
+  Password manager: to manage your credentials using very strong encryption. Provides an "easiest and safest way for individuals, teams, and business organizations to store, share, and sync sensitive data." 
 
-  Free for two sharing users,  families $1 /month, Business $5 /month and other options available
+  Free for two sharing users, families $1 /month, business $5 /month and other options available
 
   Available for Chrome, Chromium, Firefox, Opera, Edge, Safari, Vivaldi, Brave and Tor web browsers
 
@@ -223,8 +223,6 @@ Its NOT FOSS and there is no free version. The basic version is around $89 USD a
 * [Shutter](http://shutter-project.org/)
 
   " a feature-rich screenshot program for Linux based operating systems such as Ubuntu. You can take a screenshot of a specific area, window, your whole screen, or even of a website – apply different effects to it, draw on it to highlight points, and then upload to an image hosting site, all within one window. Shutter is free, open-source, and licensed under GPL v3."
-
-![](https://github.com/lupoDharkael/flameshot/blob/master/img/preview/animatedUsage.gif)
 
 * [Kazam](https://github.com/hzbd/kazam)
 
