@@ -7,7 +7,12 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
 * [LibreOffice](https://www.libreoffice.org/) 
 
-  A professional office suite used by governments eg UK and businesses around the world
+  A professional office suite used by governments eg UK and businesses around the world. 
+
+  "[The Municipality of Tirana moves to open source software and open standards by migrating to LibreOffice](https://blog.documentfoundation.org/blog/2018/11/22/municipality-of-tirana/)
+  ... the biggest in Albania, is moving to open source software and open standards by migrating to LibreOffice. The project is a further step in a large deployment of open source technologies in the city’s IT infrastructure, and follows the successful migration to Nextcloud.
+
+  The migration to LibreOffice is managed by the ICT Department, which has been following an open source approach when implementing many IT solutions, based on the strong belief that public IT infrastructure should use free and open source technologies (https://publiccode.eu). Thanks to LibreOffice, documents can now be exchanged and stored in the ISO standard Open Document Format, managed by OASIS, which represents the best solution to avoid proprietary lock-in..."
 
 * [LaTeX](https://www.latex-project.org/) 
 
