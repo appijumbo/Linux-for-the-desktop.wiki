@@ -202,9 +202,9 @@ Its NOT FOSS and there is no free version. The basic version is around $89 USD a
   
   Password manager designed to help manage your credentials using very strong encryption. Provides an "easiest and safest way for individuals, teams, and business organizations to store, share, and sync sensitive data." 
 
- Free for two sharing users,  families $1 /month, Business $5 /month and other options available
+  Free for two sharing users,  families $1 /month, Business $5 /month and other options available
 
-Available for Google Chrome, Mozilla Firefox, Opera, Microsoft Edge, Safari, Vivaldi, Brave ad Tor Browser
+  Available for Google Chrome, Mozilla Firefox, Opera, Microsoft Edge, Safari, Vivaldi, Brave ad Tor Browser
 
   Audited in 2018, Bitwarden is 100% open source software "being open source is one of the most important features of Bitwarden. Source code transparency is an absolute requirement for software solutions like Bitwarden. "
 
