@@ -192,6 +192,22 @@ Its NOT FOSS and there is no free version. The basic version is around $89 USD a
 
   a web browser that automaticity blocks trackers that slow you up, use bandwidth, and invade privacy
 
+* [Buttercup](https://buttercup.pw/)
+
+  Password manager designed to help manage your credentials using very strong encryption to protect your sensitive details under a single master password. Free to download and use and is available for Windows, Mac and Linux. Use it alongside the browser extension and mobile app for a completely portable experience.
+
+  [Discussion about Buttercup](https://changelog.com/podcast/325)
+
+* [Bitwarden](https://bitwarden.com/)
+  
+  Password manager designed to help manage your credentials using very strong encryption. Provides an "easiest and safest way for individuals, teams, and business organizations to store, share, and sync sensitive data." 
+
+ Free for two sharing users,  families $1 /month, Business $5 /month and other options available
+
+Available for Google Chrome, Mozilla Firefox, Opera, Microsoft Edge, Safari, Vivaldi, Brave ad Tor Browser
+
+  Audited in 2018, Bitwarden is 100% open source software "being open source is one of the most important features of Bitwarden. Source code transparency is an absolute requirement for software solutions like Bitwarden. "
+
 * [Calibre](https://calibre-ebook.com/)
 
   e-book manager:  users can read and convert 18 popular ebook formats including epub, mobi, docx and pdf.  
@@ -213,8 +229,6 @@ Its NOT FOSS and there is no free version. The basic version is around $89 USD a
 * [Kazam](https://github.com/hzbd/kazam)
 
   Kazam is a simple screen recording program that will capture the content of your screen and record a video file or image.
-
-
 
 * [Inkscape](https://inkscape.org/en/) 
    
@@ -255,7 +269,6 @@ The conversion from Photoshop to Gimp's xcf is particularity valuable to Linux u
 
   Digital painting program, very popular with professional artists
 
-
 * [Kdenlive](https://kdenlive.org/) 
 
   Video editor very popular with Linux you-tubers
@@ -283,7 +296,6 @@ The conversion from Photoshop to Gimp's xcf is particularity valuable to Linux u
 * [Peertube](https://joinpeertube.org/en/#getting-started)
 
   Plays videos like Youtube but unlike Youtube is not a single centralized controlled platform, paid for by ads and data leakage, (as YouTube, Dailymotion or Vimeo can be), but a software that brings together many PeerTube installations of the PeerTube software in whats known as a a 'federation'. Peertube allows you to watch videos and if several people are watching the same video at the same time, they download small pieces of the video from your server, but also from the devices of other people who are watching the same video in the same time. 
-
 
 * [GnuCash](http://www.gnucash.org/)
 
