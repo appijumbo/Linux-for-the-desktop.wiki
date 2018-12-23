@@ -197,17 +197,17 @@ Its NOT FOSS and there is no free version. The basic version is around $89 USD a
 
 * [Flameshot](https://github.com/lupoDharkael/flameshot/)
 
-Powerful yet simple to use screenshot software, open source for Linux.
+  Powerful yet simple to use screenshot software, open source for Linux.
 
 * [Shutter](http://shutter-project.org/)
 
-" a feature-rich screenshot program for Linux based operating systems such as Ubuntu. You can take a screenshot of a specific area, window, your whole screen, or even of a website – apply different effects to it, draw on it to highlight points, and then upload to an image hosting site, all within one window. Shutter is free, open-source, and licensed under GPL v3."
+  " a feature-rich screenshot program for Linux based operating systems such as Ubuntu. You can take a screenshot of a specific area, window, your whole screen, or even of a website – apply different effects to it, draw on it to highlight points, and then upload to an image hosting site, all within one window. Shutter is free, open-source, and licensed under GPL v3."
 
 ![](https://github.com/lupoDharkael/flameshot/blob/master/img/preview/animatedUsage.gif)
 
 * [Kazam](https://github.com/hzbd/kazam)
 
-Kazam is a simple screen recording program that will capture the content of your screen and record a video file or image.
+  Kazam is a simple screen recording program that will capture the content of your screen and record a video file or image.
 
 
 
