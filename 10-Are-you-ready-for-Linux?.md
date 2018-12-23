@@ -204,7 +204,7 @@ Its NOT FOSS and there is no free version. The basic version is around $89 USD a
 
   Free for two sharing users,  families $1 /month, Business $5 /month and other options available
 
-  Available for Google Chrome, Mozilla Firefox, Opera, Microsoft Edge, Safari, Vivaldi, Brave ad Tor Browser
+  Available for Chrome, Firefox, Opera, Edge, Safari, Vivaldi, Brave and Tor web browsers
 
   Audited in 2018, Bitwarden is 100% open source software "being open source is one of the most important features of Bitwarden. Source code transparency is an absolute requirement for software solutions like Bitwarden. "
 
