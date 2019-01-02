@@ -186,19 +186,21 @@ Its NOT FOSS and there is no free version. The basic version is around $89 USD a
 
 * [Strawberry Music Player](https://www.strawbs.org/)
   An audio player and music collection organizer for Linux released in 2018 aimed at music collectors, audio enthusiasts and audiophiles.
-  Features include:
+
+  Features:
+
     * Play and organize music
-*     Supports WAV, FLAC, WavPack, DSF, DSDIFF, Ogg Vorbis, Speex, MPC, TrueAudio, AIFF, MP4, MP3 and ASF
-*     Audio CD playback
-*     Native desktop notifications
-*     Playlists in multiple formats
-*     Advanced audio output and device configuration for bit-perfect playback on Linux
-*     Edit tags on music files
-*     Fetch tags from MusicBrainz
-*     Album cover art from Last.fm, Musicbrainz and Discogs
-*     Audio analyzer
-*     Audio equalizer
-*     Transfer music to iPod, iPhone, MTP or mass-storage USB player
+  Supports WAV, FLAC, WavPack, DSF, DSDIFF, Ogg Vorbis, Speex, MPC, TrueAudio, AIFF, MP4, MP3 and ASF
+  Audio CD playback
+  Native desktop notifications
+  Playlists in multiple formats
+  Advanced audio output and device configuration for bit-perfect playback on Linux
+  Edit tags on music files
+  Fetch tags from MusicBrainz
+  Album cover art from Last.fm, Musicbrainz and Discogs
+  Audio analyzer
+  Audio equalizer
+  Transfer music to iPod, iPhone, MTP or mass-storage USB player
 
 [Lollypop](https://wiki.gnome.org/Apps/Lollypop)
 
