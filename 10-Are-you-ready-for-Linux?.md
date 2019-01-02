@@ -117,7 +117,9 @@ Its NOT FOSS and there is no free version. The basic version is around $89 USD a
 
 * [Jami](https://jami.net/)
 
-  Formerly known as Ring, Jami is a messaging app for desktop and mobile, seen as a open source rival to Skype or Google hangouts, it uses a distributed network which respects users confidentiality that, unlike Signal or Telegram, does not having any centralised servers. It may ultimately prove to be the most secure and reliable way given its distributed nature as there is no need to register personal data with a third party.
+  Formerly known as Ring, Jami is a messaging app for desktop and mobile, often portrayed as an open source rival to Skype or Google hangouts, it uses a distributed network which respects users confidentiality unlike Signal or Telegram
+
+  > "Designed for the general public as well as the industry, Jami aims to provide all of its users a universal communication tool, free, secure and built on a distributed architecture requiring no authority nor central server to operate."
 
 * [Audacity](http://www.audacityteam.org/) 
 
