@@ -190,19 +190,30 @@ Its NOT FOSS and there is no free version. The basic version is around $89 USD a
   Features:
 
   Play and organize music
+
   Supports wide range of formats
+
   Audio CD playback
+
   Native desktop notifications
+
   Playlists in multiple formats
+
   Advanced audio output and device configuration for bit-perfect playback on Linux
+
   Edit tags on music files
+
   Fetch tags from MusicBrainz
+
   Album cover art from Last.fm, Musicbrainz and Discogs
+
   Audio analyzer
+
   Audio equalizer
+
   Transfer music to iPod, iPhone, MTP or mass-storage USB player
 
-[Lollypop](https://wiki.gnome.org/Apps/Lollypop)
+* [Lollypop](https://wiki.gnome.org/Apps/Lollypop)
 
   Lollypop is a modern music player for GNOME (but should work well in other desktops nowdays)
   Aimed at Fedora, Ubuntu, OpenSUSE, Arch and Linux also FreeBSD operating systems
@@ -210,12 +221,19 @@ Its NOT FOSS and there is no free version. The basic version is around $89 USD a
   Features:
 
   Artist and tracks information from the web
+
   Intuitive browsing
+
   Play many audio formats
+
   Cover art downloaded
+
   Sync with Android and other phones
+
   Party mode: Let Lollypop choose music for you
+
   Native replay gain support
+
   Search in your collection by artist, album and title
 
 * [Firefox](https://www.mozilla.org/en-GB/firefox/new/)
