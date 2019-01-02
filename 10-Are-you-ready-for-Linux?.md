@@ -30,6 +30,12 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
   An open source note taking and to-do application with synchronisation capabilities (akin to Evernote)
 
+* [Standard Notes](https://standardnotes.org/)
+
+  Safe place for your notes, thoughts, and life's work; free, open-source, and completely encrypted.
+  Your notes are encrypted and secured so only you can decrypt them. No one but you can read your notes (not even us).
+  You'll spend less time fighting and more time writing and it's faster and lighter than most notes apps with extensions to compose any kind of note, from rich text, to Markdown and code.
+
 * [Tomboy](https://wiki.gnome.org/Apps/Tomboy) 
 
   Tomboy is a simple note-taking application for Linux, Unix, Windows, and Mac OS X, easy to use but with potential to help you organize the ideas and information you deal with every day.
