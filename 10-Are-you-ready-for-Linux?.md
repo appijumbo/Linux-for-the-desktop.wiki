@@ -189,17 +189,28 @@ Its NOT FOSS and there is no free version. The basic version is around $89 USD a
 
   Features:
 
-    * Play and organize music
-  Supports WAV, FLAC, WavPack, DSF, DSDIFF, Ogg Vorbis, Speex, MPC, TrueAudio, AIFF, MP4, MP3 and ASF
+  Play and organize music
+
+  Supports wide range of formats
+
   Audio CD playback
+
   Native desktop notifications
+
   Playlists in multiple formats
+
   Advanced audio output and device configuration for bit-perfect playback on Linux
+
   Edit tags on music files
+
   Fetch tags from MusicBrainz
+
   Album cover art from Last.fm, Musicbrainz and Discogs
+
   Audio analyzer
+
   Audio equalizer
+
   Transfer music to iPod, iPhone, MTP or mass-storage USB player
 
 [Lollypop](https://wiki.gnome.org/Apps/Lollypop)
@@ -208,18 +219,27 @@ Its NOT FOSS and there is no free version. The basic version is around $89 USD a
   Aimed at Fedora, Ubuntu, OpenSUSE, Arch and Linux also FreeBSD operating systems.
 
   Features
-    Artist and tracks information from the web.
+    Artist and tracks information from the web
+
     Intuitive browsing
+
     Play many audio formats
+
     Cover art downloader
+
     Sync with Android and other phones
-    Party mode: Let Lollypop choose music for you.
-    Native replay gain support.
-    Search in your collection by artist, album and title. 
+
+    Party mode: Let Lollypop choose music for you
+
+    Native replay gain support
+
+    Search in your collection by artist, album and title
+
 
 * [Firefox](https://www.mozilla.org/en-GB/firefox/new/)
  
   "The 100% fresh, free-range, ethical browser"
+  An excellent browser with great security add-ons such as multi-account containers to minimise your data leaking from say YouTube to a shopping website 
 
 * [Falkon](https://www.falkon.org/)
 
