@@ -447,6 +447,55 @@ letter order game, exercise fractions, geography trainer, hangman game, interact
 
 ***
 
+### Handy Terminal software
+
+This is for the user who is comfortable exploring the terminal. Honestly its not that scary! ;) On a typical Ubuntu Linux distribution click somewhere empty on the desktop space and then the keys CTRL+ALT+T ('Control' plus 'Alt' ply 't' ) alt together and a teminal should pop up.
+
+[Speed Test](https://github.com/sivel/speedtest-cli/blob/master/README.rst)
+
+An industry standard tool to test the speed of your broadband
+
+On an Ubuntu distro install by typing
+```sudo apt install speedtest-cli```
+
+To use type in terminal
+ 
+```speedtest-cli```
+Typical output looks something like
+```
+Retrieving speedtest.net configuration...
+Testing from FooBar (78.53.22.101)...
+Retrieving speedtest.net server list...
+Selecting best server based on ping...
+Hosted by ABC Ltd. (xxxxxxx) [38.37 km]: 38.442 ms
+Testing download speed................................................................................
+Download: 17.39 Mbit/s
+Testing upload speed......................................................................................................
+Upload: 13.08 Mbit/s
+```
+
+
+[Wave Mon](https://github.com/uoaerg/wavemon)
+
+Lets you monitor your wifi signal strength and related information, handy for trouble shooting
+
+> Wavemon is a wireless device monitoring application that allows you to watch signal and noise levels, packet statistics, device configuration and network parameters of your wireless network hardware.
+
+![A typical Wavemon display of wifi information. Note that th signal strength varies as one places their hands near the wifi antenna](https://cloud.githubusercontent.com/assets/5132989/8640926/1f8436a0-28c6-11e5-9336-a79fd002c324.png)
+
+
+Typical installation
+
+```$ sudo apt install wavemon``
+
+to use, for limited usage
+```$ wavemon```
+
+For detailed usage
+```$ sudo wavemon```
+
+
+***
 
 Changing from Windows to Linux means **there will be some programs you may be use to using that simply don't exist for Linux.** But there are **many apps that don't exist in Windows** such as [Darktable](http://www.darktable.org/about/features/) or [Flowblade](http://jliljebl.github.io/flowblade/) and some that do often work better in Linux eg [Kdenlive](https://kdenlive.org/), [Krita](https://krita.org/en/).
 
