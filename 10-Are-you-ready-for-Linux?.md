@@ -456,12 +456,15 @@ This is for the user who is comfortable exploring the terminal. Honestly its not
 An industry standard tool to test the speed of your broadband
 
 On an Ubuntu distro install by typing
+
 ```sudo apt install speedtest-cli```
 
 To use type in terminal
  
 ```speedtest-cli```
+
 Typical output looks something like
+
 ```
 Retrieving speedtest.net configuration...
 Testing from FooBar (78.53.22.101)...
