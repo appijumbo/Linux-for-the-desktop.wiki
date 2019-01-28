@@ -459,7 +459,7 @@ letter order game, exercise fractions, geography trainer, hangman game, interact
 
 ### Handy Terminal software
 
-This is for the user who is comfortable exploring the terminal. Honestly its not that scary! ;) On a typical Ubuntu Linux distribution click somewhere empty on the desktop space and then the keys CTRL+ALT+T ('Control' plus 'Alt' ply 't' ) alt together and a teminal should pop up.
+This is for the user who is comfortable exploring the terminal. Honestly its not that scary! ;) On a typical Ubuntu Linux distribution click somewhere empty on the desktop space and then the keys CTRL+ALT+T ('Control' plus 'Alt' plus 't' ) all together and a terminal should pop up. 
 
 [Speed Test](https://github.com/sivel/speedtest-cli/blob/master/README.rst)
 
