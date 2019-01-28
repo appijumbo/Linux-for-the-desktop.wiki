@@ -486,7 +486,7 @@ To monitor your wifi signal; very handy for trouble shooting.
 
 ![](https://cloud.githubusercontent.com/assets/5132989/8640926/1f8436a0-28c6-11e5-9336-a79fd002c324.png)
 
-A typical Wavemon display of wifi information. Note that the signal strength varies as one places their hands near the wifi antenna
+A typical Wavemon display of wifi information. Note that the signal level and link quality vary as one places their hands near the wifi antenna
 
 Typical installation
 
