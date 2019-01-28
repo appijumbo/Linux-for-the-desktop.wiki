@@ -453,7 +453,7 @@ This is for the user who is comfortable exploring the terminal. Honestly its not
 
 [Speed Test](https://github.com/sivel/speedtest-cli/blob/master/README.rst)
 
-An industry standard tool to test the speed of your broadband
+Test the speed of your broadband; an industry standard tool
 
 On an Ubuntu distro install by typing
 
@@ -480,7 +480,7 @@ Upload: 13.08 Mbit/s
 
 [Wavemon](https://github.com/uoaerg/wavemon)
 
-To monitor your wifi signal. Very handy for trouble shooting.
+To monitor your wifi signal; very handy for trouble shooting.
 
 > Wavemon is a wireless device monitoring application that allows you to watch signal and noise levels, packet statistics, device configuration and network parameters of your wireless network hardware.
 
