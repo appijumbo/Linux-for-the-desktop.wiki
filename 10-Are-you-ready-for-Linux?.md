@@ -484,8 +484,9 @@ To monitor your wifi signal; very handy for trouble shooting.
 
 > Wavemon is a wireless device monitoring application that allows you to watch signal and noise levels, packet statistics, device configuration and network parameters of your wireless network hardware.
 
-![A typical Wavemon display of wifi information. Note that th signal strength varies as one places their hands near the wifi antenna](https://cloud.githubusercontent.com/assets/5132989/8640926/1f8436a0-28c6-11e5-9336-a79fd002c324.png)
+![](https://cloud.githubusercontent.com/assets/5132989/8640926/1f8436a0-28c6-11e5-9336-a79fd002c324.png)
 
+A typical Wavemon display of wifi information. Note that the signal strength varies as one places their hands near the wifi antenna
 
 Typical installation
 
