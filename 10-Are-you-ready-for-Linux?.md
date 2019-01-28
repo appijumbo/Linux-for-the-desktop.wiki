@@ -457,11 +457,11 @@ An industry standard tool to test the speed of your broadband
 
 On an Ubuntu distro install by typing
 
-```sudo apt install speedtest-cli```
+```$ sudo apt install speedtest-cli```
 
 To use type in terminal
  
-```speedtest-cli```
+```$ speedtest-cli```
 
 Typical output looks something like
 
@@ -489,12 +489,14 @@ Lets you monitor your wifi signal strength and related information, handy for tr
 
 Typical installation
 
-```$ sudo apt install wavemon``
+```$ sudo apt install wavemon```
 
 to use, for limited usage
+
 ```$ wavemon```
 
 For detailed usage
+
 ```$ sudo wavemon```
 
 
