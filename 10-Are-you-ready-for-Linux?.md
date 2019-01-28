@@ -342,9 +342,7 @@ The conversion from Photoshop to Gimp's xcf is particularity valuable to Linux u
 
   > Olive is a free non-linear video editor aiming to provide a fully-featured alternative to high-end professional video editing software.
 
-  BUT
-
-  > Olive is making rapid progress and users are already producing videos with it, but it's still currently in alpha meaning it is _incomplete and not fully stable_. Regardless we invite you to download the latest build and try it out for yourself.
+  > _but it's still currently in alpha meaning it is *incomplete and not fully stable*. Regardless we invite you to download the latest build and try it out for yourself_.
 
 
 
