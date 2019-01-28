@@ -478,9 +478,9 @@ Upload: 13.08 Mbit/s
 ```
 
 
-[Wave Mon](https://github.com/uoaerg/wavemon)
+[Wavemon](https://github.com/uoaerg/wavemon)
 
-Lets you monitor your wifi signal strength and related information, handy for trouble shooting
+To monitor your wifi signal. Very handy for trouble shooting.
 
 > Wavemon is a wireless device monitoring application that allows you to watch signal and noise levels, packet statistics, device configuration and network parameters of your wireless network hardware.
 
