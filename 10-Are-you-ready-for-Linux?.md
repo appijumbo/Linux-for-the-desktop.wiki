@@ -16,27 +16,27 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
 * [LibreOffice base](https://www.libreoffice.org/discover/base/)
 
-> Base is a full-featured desktop database front end, designed to meet the needs of a broad array of users. Base caters to power users and enterprise requirements, providing native-support drivers for some of the most widely employed multi-user database engines: MySQL/MariaDB, Adabas D, MS Access and PostgreSQL. In addition, the built-in support for JDBC- and ODBC-standard drivers allows you to connect to virtually any other existing database engine as well.
+  > Base is a full-featured desktop database front end, designed to meet the needs of a broad array of users. Base caters to power users and enterprise requirements, providing native-support drivers for some of the most widely employed multi-user database engines: MySQL/MariaDB, Adabas D, MS Access and PostgreSQL. In addition, the built-in support for JDBC- and ODBC-standard drivers allows you to connect to virtually any other existing database engine as well.
 
-In short you can have [LibreOffice base as nice graphical 'front-end' to an SQL database](https://youtu.be/U1J8V9cE6QI), which could be accessed via the web too. 
+  In short you can have [LibreOffice base as nice graphical 'front-end' to an SQL database](https://youtu.be/U1J8V9cE6QI), which could be accessed via the web too. 
 
 * [DB Browser for SQLite](http://sqlitebrowser.org/)
 
-> DB Browser for SQLite (DB4S) is a high quality, visual, open source tool to create, design, and edit database files compatible with SQLite. DB4S is for users and developers who want to create, search, and edit databases. DB4S uses a familiar spreadsheet-like interface, and complicated SQL commands do not have to be learned.
+  > DB Browser for SQLite (DB4S) is a high quality, visual, open source tool to create, design, and edit database files compatible with SQLite. DB4S is for users and developers who want to create, search, and edit databases. DB4S uses a familiar spreadsheet-like interface, and complicated SQL commands do not have to be learned.
 
-> This program is not a visual shell for the sqlite command line tool, and does not require familiarity with SQL commands. It is a tool to be used by both developers and end users, and must remain as simple to use as possible in order to achieve these goals.
+  > This program is not a visual shell for the sqlite command line tool, and does not require familiarity with SQL commands. It is a tool to be used by both developers and end users, and must remain as simple to use as possible in order to achieve these goals.
 
 * [KEXI](http://www.kexi-project.org/)
 
-> KEXI is an open source visual database applications creator, a long-awaited competitor for programs like MS Access or Filemaker. Kexi supports native, dedicated, database connections for MySQL and PostgreSQL. Thus it can take advantage of engine-specific features as specifica way of handling sequences (autonumbers) or showing human-readable status messages of the recent operation. Not yet available for Windows or MacOS
+  > KEXI is an open source visual database applications creator, a long-awaited competitor for programs like MS Access or Filemaker. Kexi supports native, dedicated, database connections for MySQL and PostgreSQL. Thus it can take advantage of engine-specific features as specifica way of handling sequences (autonumbers) or showing human-readable status messages of the recent operation. Not yet available for Windows or MacOS
 
 * [nuBuilder Forte](https://www.nubuilder.com/)
 
-> A browser-based tool created by nuSoftware for developing web-based database applications. nuBuilder uses either MySQL or Maria DB databases and gives its users the ability to do database operations like.
+  > A browser-based tool created by nuSoftware for developing web-based database applications. nuBuilder uses either MySQL or Maria DB databases and gives its users the ability to do database operations like.
 
-Uses standard web technology like PHP, JavaScript, HTML with a drag-n-drop graphical front-end.
+  Uses standard web technology like PHP, JavaScript, HTML with a drag-n-drop graphical front-end.
 
-Made by [nuSoftware](https://nubuilder.blogspot.com/p/contributors.html)
+  Made by [nuSoftware](https://nubuilder.blogspot.com/p/contributors.html)
 
 
 * [LaTeX](https://www.latex-project.org/) 
