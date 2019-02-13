@@ -201,6 +201,18 @@ Its NOT FOSS and there is no free version. The basic version is around $89 USD a
 
   Music creation tool
 
+* [Jellyfin](https://jellyfin.github.io/)
+
+  The Free Software Media System
+
+  Lets you collect, control, and stream your all your favourite media.
+Holds your entire movie collection, and displays a beautiful collection of posters.
+Collect your TV Shows, and have them automatically organized by season.
+Enjoy your own music collection. Make playlists, and listen on the go.
+
+Note: Jellyfin is an open source fork of [Emby](https://emby.media/)
+
+
 * [SmPlayer](http://www.smplayer.info/en/info)
 
   Plays all audio and video formats with support for Chromecast
