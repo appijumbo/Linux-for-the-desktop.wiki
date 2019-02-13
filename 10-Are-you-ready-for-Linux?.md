@@ -47,10 +47,6 @@ There are many free and open source software (FOSS) apps available for Windows, 
 
   Email with Mailspring, the best mail client for Mac, Linux, and Windows. 
 
-* [VidCutter](https://github.com/ozmartian/vidcutter/blob/master/README.md) 
-
-  A simple video editor
-
 * [Joplin](http://joplin.cozic.net/) 
 
   An open source note taking and to-do application with synchronisation capabilities (akin to Evernote)
@@ -331,7 +327,7 @@ The conversion from Photoshop to Gimp's xcf is particularity valuable to Linux u
 
 * [Darktable](http://www.darktable.org/)  
 
-  A powerful photo editor; darktable is an open source photography workflow application and raw developer.
+  A powerful photo editor; Darktable is an open source photography workflow application and raw developer.
 
 * [RawTherapee](http://rawtherapee.com/)  
 
@@ -353,9 +349,21 @@ The conversion from Photoshop to Gimp's xcf is particularity valuable to Linux u
 
   Digital painting program, very popular with professional artists
 
+* [Akria](https://github.com/Alecaddd/Akira)
+
+  Native Linux App for UI and UX Design
+
+  This is currently in development [as of Jan 2019], but has an excellent software team around it that's very open source focused. When built it will offer a fast and intuitive tool to create Web and Mobile interfaces, more like Sketch, Figma, or Adobe XD, with a completely native experience for Linux, designing interfaces and creating mock-ups with visualizations and vector graphics.
+
 * [Kdenlive](https://kdenlive.org/) 
 
   Video editor very popular with Linux you-tubers
+
+* [Flowblade](https://jliljebl.github.io/flowblade/)
+
+  Flowblade is a multitrack non-linear video editor released under GPL3 license. From beginners to masters, Flowblade helps make your vision a reality of image and sound
+
+> "I'm a professional video editor and director who is working from more than 15 years for the main broadcasters here in Italy...[Flowblade is] already showing it's great potential because it looks like it has been thought by someone who knows what editors need for real.", M.S, Italy 
 
 * [Shotcut](https://www.shotcutapp.com/)
 
@@ -369,7 +377,15 @@ The conversion from Photoshop to Gimp's xcf is particularity valuable to Linux u
 
   > _but it's still currently in alpha meaning it is *incomplete and not fully stable*. Regardless we invite you to download the latest build and try it out for yourself_.
 
+* [VidCutter](https://github.com/ozmartian/vidcutter/blob/master/README.md) 
 
+  A simple video editor
+
+* [Cinelerra GG Infinity](https://www.cinelerra-gg.org/)
+
+> a free and open source video editing software for Linux. It handles rendering, compositing, motion tracking, video editing and much more. It is a rolling release, every month, and therefore the additional name Infinity.
+
+   Supports : 8K, LV2, multi camera, proxy clips, smart folders, 10-bit Color Space
 
 * [Natron](https://natrongithub.github.io/)
 
